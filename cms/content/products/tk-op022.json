@@ -1,6 +1,6 @@
 {
-  "sku": "TK-OP022",
-  "name": "TK-OP022 Timing Chain Kit for Opel / Vauxhall",
+  "sku": "YZ-TK-OP022",
+  "name": "YZ-TK-OP022 Timing Chain Kit for Opel / Vauxhall",
   "category": "timing-chain-kits",
   "brand": "Opel / Vauxhall",
   "oe_numbers": [
@@ -17,14 +17,14 @@
     "12636523"
   ],
   "application": "OPEL ADAM",
-  "description": "TK-OP022 Timing Chain Kit for OPEL&VAUXHALL ADAM offered by China manufacturer YepzTiming. Buy TK-OP022 Timing Chain Kit for OPEL&VAUXHALL ADAM directly with low price and high quality.",
+  "description": "YZ-TK-OP022 Timing Chain Kit for OPEL&VAUXHALL ADAM offered by China manufacturer YepzTiming. Buy YZ-TK-OP022 Timing Chain Kit for OPEL&VAUXHALL ADAM directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CRANK SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-op022.webp",
+  "image": "/assets/uploads/12660118.jpg",
   "fitment": [
     {
       "make": "Opel&Vauxhall",
