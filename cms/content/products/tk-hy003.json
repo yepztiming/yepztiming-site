@@ -1,6 +1,6 @@
 {
-  "sku": "TK-HY003",
-  "name": "TK-HY003 Timing Chain Kit for Hyundai",
+  "sku": "YZ-TK-HY003",
+  "name": "YZ-TK-HY003 Timing Chain Kit for Hyundai",
   "category": "timing-chain-kits",
   "brand": "Hyundai",
   "oe_numbers": [
@@ -20,14 +20,14 @@
     "24331-4A000"
   ],
   "application": "Hyundai",
-  "description": "TK-HY003 Timing Chain Kit for HYUNDAI H-1 Starex offered by China manufacturer YepzTiming. Buy TK-HY003 Timing Chain Kit for HYUNDAI H-1 Starex directly with low price and high quality.",
+  "description": "YZ-TK-HY003 Timing Chain Kit for HYUNDAI H-1 Starex offered by China manufacturer YepzTiming. Buy YZ-TK-HY003 Timing Chain Kit for HYUNDAI H-1 Starex directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "TENSIONER",
     "GUIDE",
     "OIL SEAL"
   ],
-  "image": "assets/products/tk-hy003.webp",
+  "image": "/assets/uploads/24300-4a000.png",
   "fitment": [
     {
       "make": "Hyundai",
