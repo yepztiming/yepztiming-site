@@ -1,6 +1,6 @@
 {
-  "sku": "TK-FD021",
-  "name": "TK-FD021 Timing Chain Kit for Ford",
+  "sku": "YZ-TK-FD021",
+  "name": "YZ-TK-FD021 Timing Chain Kit for Ford",
   "category": "timing-chain-kits",
   "brand": "Ford",
   "oe_numbers": [
@@ -17,14 +17,14 @@
     "XU2Z-6M252-AA"
   ],
   "application": "Ford",
-  "description": "TK-FD021 Timing Chain Kit for FORD Ranger/Explorer offered by China manufacturer YepzTiming. Buy TK-FD021 Timing Chain Kit for FORD Ranger/Explorer directly with low price and high quality.",
+  "description": "YZ-TK-FD021 Timing Chain Kit for FORD Ranger/Explorer offered by China manufacturer YepzTiming. Buy YZ-TK-FD021 Timing Chain Kit for FORD Ranger/Explorer directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-fd021.webp",
+  "image": "/assets/uploads/f77z-6268-ab.png",
   "fitment": [
     {
       "make": "Ford",
