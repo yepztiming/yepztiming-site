@@ -1,0 +1,86 @@
+{
+  "sku": "TK-RN007",
+  "name": "TK-RN007 Timing Chain Kit for Renault",
+  "category": "timing-chain-kits",
+  "brand": "Renault",
+  "oe_numbers": [
+    "130C12345R",
+    "130C16519R",
+    "150A08640R",
+    "130241751R",
+    "13028-ED000",
+    "1302800Q0J",
+    "13021ED000"
+  ],
+  "application": "Grand Scenic",
+  "description": "TK-RN007 Timing Chain Kit for RENAULT Grand Scenic offered by China manufacturer YepzTiming. Buy TK-RN007 Timing Chain Kit for RENAULT Grand Scenic directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CAM SPROCKET",
+    "OIL PUMP SPROCKET",
+    "CRANK SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-rn007.webp",
+  "fitment": [
+    {
+      "make": "Renault",
+      "model": "Grand Scenic",
+      "engine": "1.4Tce MK3 H4J700",
+      "year": "09-12"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane",
+      "engine": "1.4Tce MK3 H4J700",
+      "year": "09-12"
+    },
+    {
+      "make": "Renault",
+      "model": "Scenic",
+      "engine": "1.4Tce MK3 H4J700",
+      "year": "09-12"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio IV",
+      "engine": "H4B 0.9L",
+      "year": "14-"
+    },
+    {
+      "make": "Renault",
+      "model": "Twingo",
+      "engine": "SCe 70 1.0L",
+      "year": "14-"
+    },
+    {
+      "make": "Renault",
+      "model": "Twingo",
+      "engine": "TCE 110 0.9L",
+      "year": "14-"
+    },
+    {
+      "make": "Renault",
+      "model": "Dacia",
+      "engine": "TCE 90 LPG 0.9L",
+      "year": "15-"
+    },
+    {
+      "make": "Renault",
+      "model": "Dacia Logan",
+      "engine": "90HP 0.9L",
+      "year": "12-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "INA 559016310",
+    "Kolbenschmidt 400190500001",
+    "Magneti Marelli 341500001290",
+    "KAMOKA 7001642",
+    "STC T458379",
+    "GOOM TCK-0028",
+    "PartsTec PTA114-0226"
+  ]
+}

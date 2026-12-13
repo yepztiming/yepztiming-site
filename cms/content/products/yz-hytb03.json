@@ -1,0 +1,26 @@
+{
+  "sku": "YZ-HYTB03",
+  "name": "YZ-HYTB03 Belt Tensioner for Hyundai",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2528637100",
+    "532054310"
+  ],
+  "application": "Hyundai Trajet",
+  "description": "Vkm65015, 532054310,",
+  "components": [],
+  "image": "assets/products/mic-RFJtAvgdXCpV.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Hyundai Trajet",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM65015"
+  ]
+}

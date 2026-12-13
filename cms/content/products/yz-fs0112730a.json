@@ -1,0 +1,152 @@
+{
+  "sku": "YZ-FS0112730A",
+  "name": "FS01-12-730A Timing Belt Idler Pulley for Mazda Probe, 323 BJ, 626 GF, MX-6",
+  "category": "idlers",
+  "brand": "Mazda",
+  "oe_numbers": [
+    "FS01-12-730A"
+  ],
+  "application": "Probe, 323 BJ, 626 GF, MX-6",
+  "description": "Timing belt idler / guide pulley for Mazda 323 BJ, 626 GE/GF, MX-6, Protege and Ford Probe, matching OE FS01-12-730A. Interchanges include KL01-12-770B, RF2A-12-770B and Febest 0588-GF. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-idler.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Probe",
+      "engine": "2.0L L4",
+      "year": "1992-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 BJ",
+      "engine": "1.5-2.0L",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 GF",
+      "engine": "1.8-2.0L",
+      "year": "1997-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 GE",
+      "engine": "1.8-2.0L",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI Saloon (BJ10, BJ8P)",
+      "engine": "1.8 Protege",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI Saloon (BJFP)",
+      "engine": "2.0 (BJFP)",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F VI Hatchback (BJ14)",
+      "engine": "1.9 16V",
+      "year": "1998-2001"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F VI Hatchback (BJFW)",
+      "engine": "2.0 (BJFW)",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI Saloon (BJ10M)",
+      "engine": "1.9 16V",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI Saloon (BJ1_)",
+      "engine": "2.0 D",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V (GFEP)",
+      "engine": "2.0",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V (GFFP)",
+      "engine": "2.0 DI TD",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V Station Wagon (GWEW)",
+      "engine": "2.0",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV (GE8P)",
+      "engine": "1.8 i",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV (GE10S1)",
+      "engine": "2.0 i",
+      "year": "1992-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV (GE10S1)",
+      "engine": "2.0 i 4WD",
+      "year": "1992-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV Hatchback (GE8P)",
+      "engine": "1.8",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V Hatchback (GFEP)",
+      "engine": "2.0",
+      "year": "1997-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V Station Wagon (GW8W)",
+      "engine": "1.8",
+      "year": "2000-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-6",
+      "engine": "1.8L / 2.0L",
+      "year": "1993-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "Protege",
+      "engine": "2.0L",
+      "year": "2001-2003"
+    }
+  ],
+  "cross_refs": [
+    "FS01-12-730",
+    "FS0112730A",
+    "KL01-12-770B",
+    "RF2A-12-770B",
+    "NEP-52-016B-2",
+    "3396014",
+    "0588-GF"
+  ],
+  "specs": {},
+  "featured": false
+}

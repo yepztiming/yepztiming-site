@@ -1,0 +1,175 @@
+{
+  "sku": "YZ-2481027000",
+  "name": "2481027000 Timing Belt Tensioner Pulley for Hyundai Accent II, Trajet, Elantra Saloon, Santa Fe I",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2481027000",
+    "2481027250"
+  ],
+  "application": "Accent II, Trajet, Elantra Saloon, Santa Fe I",
+  "description": "OE-quality timing belt tensioner pulley for Hyundai and KIA diesel and petrol models, cross-referencing 2481027000 / 2481027250. Direct replacement with a 60 mm outer diameter and 28 mm width for reliable, quiet belt tension. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Accent II (LC)",
+      "engine": "1.5 CRDi",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Trajet (FO)",
+      "engine": "2.0 CRDi",
+      "year": "2000-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra Saloon (XD)",
+      "engine": "2.0 CRDi",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.0 CRDi",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Matrix (FC)",
+      "engine": "1.5 CRDi",
+      "year": "2001-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Getz (TB)",
+      "engine": "1.5 CRDi",
+      "year": "2002-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson (JM)",
+      "engine": "2.0 CRDi",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata V (NF)",
+      "engine": "2.0 CRDi / 2.0 CVVT",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Grandeur (TG)",
+      "engine": "2.2 CRDi",
+      "year": "2005-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe II (CM)",
+      "engine": "2.2 CRDi",
+      "year": "2005-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i30 (FD)",
+      "engine": "1.6 CRDi",
+      "year": "2007-2011"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i30 CW (FD)",
+      "engine": "1.6 CRDi",
+      "year": "2007-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Carens II (FJ)",
+      "engine": "2.0 CRDi",
+      "year": "2002-"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato Saloon (LD)",
+      "engine": "2.0 CRDi",
+      "year": "2004-"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato (LD)",
+      "engine": "2.0 CRDi",
+      "year": "2004-"
+    },
+    {
+      "make": "KIA",
+      "model": "Sportage (JE_, KM_)",
+      "engine": "2.0 CRDi",
+      "year": "2004-"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis (MG)",
+      "engine": "2.2 CRDi",
+      "year": "2005-"
+    },
+    {
+      "make": "KIA",
+      "model": "Carens III (UN)",
+      "engine": "2.0 CRDi",
+      "year": "2006-"
+    },
+    {
+      "make": "KIA",
+      "model": "Cee'd Hatchback (ED)",
+      "engine": "1.6 CRDi / 2.0 CRDi",
+      "year": "2006-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Cee'd SW (ED)",
+      "engine": "2.0 CRDi",
+      "year": "2007-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Pro Cee'd (ED)",
+      "engine": "2.0 CRDi",
+      "year": "2008-2013"
+    }
+  ],
+  "cross_refs": [
+    "2441027250",
+    "24810-27750",
+    "2441027000",
+    "24810-27000",
+    "24810-27250",
+    "24810-27210",
+    "24810-27230",
+    "V58409",
+    "T42141",
+    "532054010",
+    "VKM85146",
+    "GT10520",
+    "45-0H-024",
+    "BC2701-2",
+    "ADG07667",
+    "T1164",
+    "2051ABJDCO",
+    "J1140338",
+    "ITB-6H23",
+    "BE-H24",
+    "45H24",
+    "FI12880",
+    "DID3010",
+    "PSA-C005",
+    "13HY011",
+    "ATB2561"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "28"
+  },
+  "featured": false
+}

@@ -1,0 +1,91 @@
+{
+  "sku": "YZ-T42005",
+  "name": "T42005 Timing Belt Idler Pulley for Mazda - MX-5 Miata, Protege, MX-3",
+  "category": "pulleys",
+  "brand": "Mazda",
+  "oe_numbers": [
+    "Kia 0K93812730",
+    "Kia 248102X700",
+    "Mazda B660-12-730",
+    "Mazda B660-12-730A",
+    "Mazda B660-12-730B",
+    "Mazda B660-12-730C"
+  ],
+  "cross_refs": [
+    "Beck/Arnley 024-1163",
+    "Sealed Power 222-214BT",
+    "SKF VKM84201",
+    "Dynagear 7214",
+    "Cloyes 9-5214",
+    "Flennor FU73190",
+    "DAYCO ATB2097",
+    "FEBI BILSTEIN 17494"
+  ],
+  "application": "MX-5 Miata, Protege, MX-3",
+  "description": "Gates PowerGrip premium timing belt cam idler pulley for 1990-2005 Mazda MX-5 Miata, Protege and Kia Sephia/Spectra/Rio 1.5L-1.8L applications. Steel, smooth/backside, non-flanged 52 mm pulley with premium bearings. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "outer_diameter_mm": "52",
+    "inner_diameter_mm": "10",
+    "width_mm": "25",
+    "material": "Steel"
+  },
+  "fitment": [
+    {
+      "make": "Mazda",
+      "model": "MX-5 Miata",
+      "engine": "1.6L/1.8L L4",
+      "year": "1990-2005"
+    },
+    {
+      "make": "Mazda",
+      "model": "Protege",
+      "engine": "1.5L/1.6L/1.8L L4",
+      "year": "1990-2003"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-3",
+      "engine": "1.6L L4",
+      "year": "1994-1996"
+    },
+    {
+      "make": "Kia",
+      "model": "Sephia",
+      "engine": "1.6L/1.8L L4",
+      "year": "1995-2001"
+    },
+    {
+      "make": "Kia",
+      "model": "Spectra",
+      "engine": "1.8L L4",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Kia",
+      "model": "Rio",
+      "engine": "1.5L/1.6L L4",
+      "year": "2001-2005"
+    },
+    {
+      "make": "Ford",
+      "model": "Escort",
+      "engine": "1.8L L4",
+      "year": "1991-1996"
+    },
+    {
+      "make": "Mercury",
+      "model": "Tracer",
+      "engine": "1.8L L4",
+      "year": "1991-1996"
+    },
+    {
+      "make": "Mercury",
+      "model": "Capri",
+      "engine": "1.6L L4",
+      "year": "1991-1994"
+    }
+  ],
+  "featured": false
+}

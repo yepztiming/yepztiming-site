@@ -1,0 +1,142 @@
+{
+  "sku": "YZ-T41002",
+  "name": "T41002 Timing Belt Idler Pulley for Dodge - Neon, Stratus, Avenger",
+  "category": "pulleys",
+  "brand": "Dodge",
+  "oe_numbers": [
+    "Chrysler 4777393",
+    "Chrysler 4777394",
+    "Chrysler 04777017",
+    "Mitsubishi MO4777394"
+  ],
+  "cross_refs": [
+    "GMB 420-9011",
+    "SKF VKM51008",
+    "Carquest T41002",
+    "Cloyes 9-5405",
+    "NAPA Belts/Hose T41002",
+    "INA ZP02271",
+    "ACDelco T41002"
+  ],
+  "application": "Neon, Stratus, Avenger",
+  "description": "Gates PowerGrip premium timing belt cam tensioner/idler pulley for 1995-2002 Dodge, Chrysler and Plymouth Neon 2.0L and related 3.5L V6 applications. Steel, smooth/backside, non-flanged 62 mm pulley engineered to OE quality with premium bearings. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "outer_diameter_mm": "62",
+    "inner_diameter_mm": "10",
+    "width_mm": "35",
+    "material": "Steel"
+  },
+  "fitment": [
+    {
+      "make": "Dodge",
+      "model": "Neon",
+      "engine": "2.0L L4",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Dodge",
+      "model": "Stratus",
+      "engine": "2.0L L4",
+      "year": "1995-2000"
+    },
+    {
+      "make": "Dodge",
+      "model": "Avenger",
+      "engine": "2.0L L4",
+      "year": "1995-1999"
+    },
+    {
+      "make": "Dodge",
+      "model": "Intrepid",
+      "engine": "3.5L V6",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Neon",
+      "engine": "2.0L L4",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Sebring",
+      "engine": "2.0L L4",
+      "year": "1995-1998"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Breeze",
+      "engine": "2.0L L4",
+      "year": "1996"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Cirrus",
+      "engine": "2.0L L4",
+      "year": "2000"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Concorde",
+      "engine": "3.5L V6",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Intrepid",
+      "engine": "3.5L V6",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Chrysler",
+      "model": "LHS",
+      "engine": "3.5L V6",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Chrysler",
+      "model": "New Yorker",
+      "engine": "3.5L V6",
+      "year": "1995-1996"
+    },
+    {
+      "make": "Eagle",
+      "model": "Talon",
+      "engine": "2.0L L4",
+      "year": "1995-1998"
+    },
+    {
+      "make": "Eagle",
+      "model": "Vision",
+      "engine": "3.5L V6",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Eclipse",
+      "engine": "2.0L L4",
+      "year": "1995-1999"
+    },
+    {
+      "make": "Plymouth",
+      "model": "Breeze",
+      "engine": "2.0L L4",
+      "year": "1996-2000"
+    },
+    {
+      "make": "Plymouth",
+      "model": "Neon",
+      "engine": "2.0L L4",
+      "year": "1995-2001"
+    },
+    {
+      "make": "Plymouth",
+      "model": "Prowler",
+      "engine": "3.5L V6",
+      "year": "1997-2001"
+    }
+  ],
+  "featured": false
+}

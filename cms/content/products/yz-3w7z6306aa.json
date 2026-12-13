@@ -1,0 +1,94 @@
+{
+  "sku": "YZ-3W7Z6306AA",
+  "name": "3W7Z6306AA Crankshaft Sprocket for Ford - Crown Victoria, Mustang, F-150",
+  "category": "pulleys",
+  "brand": "Ford",
+  "oe_numbers": [
+    "Ford 3W7Z-6306-AA",
+    "Ford F1FZ-6306-A",
+    "Ford XL3Z-6306-AA"
+  ],
+  "cross_refs": [
+    "Melling S869",
+    "Cloyes S869",
+    "Sealed Power 223-869",
+    "BorgWarner S869B",
+    "SA Gear S-869"
+  ],
+  "application": "Crown Victoria, Mustang, F-150",
+  "description": "Ford engine timing crankshaft gear sprocket for 4.6L 2-valve V8 applications including Crown Victoria, Mustang, F-150 and E-Series. Cataloged under Ford OE XL3Z-6306-AA with Melling S869 and Cloyes S869 as common aftermarket cross references. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "engine": "4.6L 2V V8"
+  },
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Crown Victoria",
+      "engine": "4.6L 2V V8",
+      "year": "2007-2011"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "engine": "4.6L 2V V8",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "engine": "4.6L 2V V8",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "engine": "4.6L 2V V8",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "engine": "4.6L 2V V8",
+      "year": "2003-2004"
+    },
+    {
+      "make": "Ford",
+      "model": "E-150",
+      "engine": "4.6L V8",
+      "year": "2002-2014"
+    },
+    {
+      "make": "Ford",
+      "model": "E-250",
+      "engine": "4.6L V8",
+      "year": "2002-2014"
+    },
+    {
+      "make": "Ford",
+      "model": "Mark LT",
+      "engine": "4.6L 2V V8",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Mercury",
+      "model": "Grand Marquis",
+      "engine": "4.6L 2V V8",
+      "year": "2007-2011"
+    },
+    {
+      "make": "Mercury",
+      "model": "Mountaineer",
+      "engine": "4.6L 2V V8",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Town Car",
+      "engine": "4.6L 2V V8",
+      "year": "2004-2011"
+    }
+  ],
+  "featured": false
+}

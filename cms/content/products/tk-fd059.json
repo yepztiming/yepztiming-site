@@ -1,0 +1,53 @@
+{
+  "sku": "TK-FD059",
+  "name": "TK-FD059 Timing Chain Kit for Ford",
+  "category": "timing-chain-kits",
+  "brand": "Ford",
+  "oe_numbers": [
+    "BR3Z-6268-A",
+    "BR3Z-6268-B",
+    "BR3Z-6306-A",
+    "BR3Z-6L266-F",
+    "BR3Z-6K254-B",
+    "FR3Z-6K255-B",
+    "BR3Z-6M256-A",
+    "BR3Z-6B274-A",
+    "BR3Z-6C525-B",
+    "BR3Z-6256-G"
+  ],
+  "application": "MUSTANG F-150",
+  "description": "TK-FD059 Timing Chain Kit for FORD 5.0L offered by China manufacturer YepzTiming. Buy TK-FD059 Timing Chain Kit for FORD 5.0L directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CRANK SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-fd059.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "MUSTANG F-150",
+      "engine": "5.0L 4951CC 302CU. IN. V8 GAS DOHC",
+      "year": "2011.3-2013"
+    },
+    {
+      "make": "Ford",
+      "model": "MUSTANG F-150",
+      "engine": "5.2L",
+      "year": "16-17"
+    },
+    {
+      "make": "Ford",
+      "model": "MUSTANG F-150",
+      "engine": "5.0L",
+      "year": "15-18"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Cloyes 9-0757S",
+    "Motorcraft TCRK-14",
+    "Cloyes M396"
+  ]
+}

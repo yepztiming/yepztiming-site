@@ -1,0 +1,161 @@
+{
+  "sku": "YZ-2481026010",
+  "name": "24810-26010 Timing Belt Tensioner Pulley for Hyundai Getz, Accent II, Elantra III Saloon, Matrix",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "24810-26010",
+    "24810-26020"
+  ],
+  "application": "Getz, Accent II, Elantra III Saloon, Matrix",
+  "description": "OE-quality timing belt tensioner pulley for Hyundai and KIA 1.4-1.6 petrol models, cross-referencing 24810-26010 / 24810-26020. A 55 mm by 25 mm direct-fit pulley suited to Getz, Accent, Elantra, Matrix, Cerato and Rio applications. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Getz (TB)",
+      "engine": "1.6",
+      "year": "2003-2011"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent II (LC)",
+      "engine": "1.6",
+      "year": "2000-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent II Saloon (LC)",
+      "engine": "1.6",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent III (MC)",
+      "engine": "1.4 GL",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent III Saloon (MC)",
+      "engine": "1.4 GL",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent Saloon (X-3)",
+      "engine": "1.5 i 16V",
+      "year": "1996-2001"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra III Saloon (XD)",
+      "engine": "1.6",
+      "year": "2000-2007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra III (XD)",
+      "engine": "1.6",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Matrix (FC)",
+      "engine": "1.6",
+      "year": "2001-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Coupe II (GK)",
+      "engine": "1.6 16V",
+      "year": "2002-2009"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson (TL, TLE)",
+      "engine": "1.6 GDi",
+      "year": "2015-2020"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato I Hatchback (LD)",
+      "engine": "1.6",
+      "year": "2004-2007"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato I Saloon (LD)",
+      "engine": "1.6",
+      "year": "2004-2009"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio II (JB)",
+      "engine": "1.4 16V",
+      "year": "2005-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio II (JB)",
+      "engine": "1.6 CVVT",
+      "year": "2005-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio II Saloon (JB)",
+      "engine": "1.4 16V",
+      "year": "2005-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio II Saloon (JB)",
+      "engine": "1.6 16V",
+      "year": "2005-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio III Saloon (UB)",
+      "engine": "1.4 CVVT",
+      "year": "2011-2017"
+    }
+  ],
+  "cross_refs": [
+    "24810-26000",
+    "2481026010",
+    "2481026020",
+    "45-0H-002",
+    "BE-H02",
+    "ADG07665",
+    "ATB2437",
+    "24551",
+    "T42016",
+    "GT10170",
+    "J1140501",
+    "VKM85145",
+    "VKM75006",
+    "VKMS95632",
+    "GE38401",
+    "532031420",
+    "DID-3003",
+    "RKT1876",
+    "58404",
+    "RT58404",
+    "45H02",
+    "MTT-5H02",
+    "13HY016",
+    "0342-1050",
+    "CR 5147",
+    "1288-GETZ",
+    "ITB-6H02",
+    "PT85145",
+    "U167",
+    "03-40170-SX"
+  ],
+  "specs": {
+    "outer_diameter_mm": "55",
+    "width_mm": "25"
+  },
+  "featured": false
+}

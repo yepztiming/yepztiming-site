@@ -1,0 +1,46 @@
+{
+  "sku": "TBK-271",
+  "name": "TBK-271 Timing Belt Kit for Toyota",
+  "category": "timing-belt-kits",
+  "brand": "Toyota",
+  "oe_numbers": [
+    "13568-69095",
+    "13503-62040",
+    "9-5470",
+    "13505-62070",
+    "9-5469"
+  ],
+  "application": "TOYOTA 4RUNNER",
+  "description": "TBK-271 Timing Belt Kit for TOYOTA offered by China manufacturer YepzTiming. Buy TBK-271 Timing Belt Kit for TOYOTA directly with low price and high quality.",
+  "components": [
+    "BELT: 13568-69095 (TB-271) IDLER LEFT: 13503-62040 (9-5470) IDLER RIGHT: 13505-62070 (9-5469)"
+  ],
+  "image": "assets/products/tbk-271.webp",
+  "fitment": [
+    {
+      "make": "Toyota",
+      "model": "TOYOTA 4RUNNER",
+      "engine": "3.4L DOHC 24V V6 5VZFE",
+      "year": "96-02"
+    },
+    {
+      "make": "Toyota",
+      "model": "TOYOTA T100",
+      "engine": "3.4L DOHC 24V V6 5VZFE",
+      "year": "95-98"
+    },
+    {
+      "make": "Toyota",
+      "model": "TOYOTA TACOMA",
+      "engine": "3.4L DOHC 24V V6 5VZFE",
+      "year": "95-04"
+    },
+    {
+      "make": "Toyota",
+      "model": "TOYOTA TUNDRA",
+      "engine": "3.4L DOHC 24V V6 5VZFE",
+      "year": "00-04"
+    }
+  ],
+  "featured": false
+}

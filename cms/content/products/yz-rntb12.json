@@ -1,0 +1,100 @@
+{
+  "sku": "YZ-RNTB12",
+  "name": "YZ-RNTB12 Belt Tensioner for Renault",
+  "category": "tensioners",
+  "brand": "Renault",
+  "oe_numbers": [
+    "21404578",
+    "21422767"
+  ],
+  "application": "Renault Volvo",
+  "description": "21404578 21422767 Engine Tensioner Fit for Renault Volvo,",
+  "components": [],
+  "image": "assets/products/sharp-aEspLXfvgCkA.webp",
+  "fitment": [
+    {
+      "make": "Volvo",
+      "model": "FH12 FH 12/340",
+      "engine": "D12 diesel",
+      "year": "1993-"
+    },
+    {
+      "make": "Volvo",
+      "model": "FH16",
+      "engine": "D16 diesel",
+      "year": "1993-"
+    },
+    {
+      "make": "Volvo",
+      "model": "FH 500 / FH II 500",
+      "engine": "D13 diesel",
+      "year": "2005-"
+    },
+    {
+      "make": "Volvo",
+      "model": "FM12",
+      "engine": "diesel",
+      "year": "1998-2008"
+    },
+    {
+      "make": "Volvo",
+      "model": "FM9",
+      "engine": "diesel",
+      "year": "2001-2005"
+    },
+    {
+      "make": "Volvo",
+      "model": "FM",
+      "engine": "diesel",
+      "year": "2005-"
+    },
+    {
+      "make": "Volvo",
+      "model": "FMX",
+      "engine": "diesel",
+      "year": "2010-"
+    },
+    {
+      "make": "Renault Trucks",
+      "model": "Magnum DXi 12 440 / 480",
+      "engine": "DXi 12 diesel",
+      "year": "2004-2006"
+    },
+    {
+      "make": "Renault Trucks",
+      "model": "Magnum AE 385ti / AE 420ti / AE 520",
+      "engine": "diesel",
+      "year": "1990-1996"
+    },
+    {
+      "make": "Fendt",
+      "model": "Vario 922 / 924",
+      "engine": "diesel",
+      "year": "2013-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "GATES T38585",
+    "GATES 38585",
+    "DAYCO APV1117",
+    "DAYCO APV2400",
+    "DAYCO APV2471",
+    "SKF VKMCV 53005",
+    "Schaeffler INA 534 0091 20",
+    "RUVILLE 58861",
+    "RUVILLE 542730",
+    "Febi Bilstein 23328",
+    "Febi Bilstein 30648",
+    "DT Spare Parts 2.21121",
+    "DT Spare Parts 2.15229",
+    "HUTCHINSON TK030",
+    "HUTCHINSON TK031",
+    "MEYLE 534 000 0005",
+    "MEYLE 534 000 0009",
+    "OPTIBELT 2008SN",
+    "FLENNOR FA99398",
+    "IPD 15-3170",
+    "BTA B05-01-071"
+  ]
+}

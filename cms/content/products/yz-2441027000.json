@@ -1,0 +1,201 @@
+{
+  "sku": "YZ-2441027000",
+  "name": "2441027000 Timing Belt Tensioner Pulley for Hyundai Accent II, Elantra III, Getz, Grandeur",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2441027000",
+    "2441027250"
+  ],
+  "application": "Accent II, Elantra III, Getz, Grandeur",
+  "description": "Timing belt tensioner pulley (58 mm OD, 32 mm width) for Hyundai CRDi diesel models including Santa Fe, Tucson, Sonata, Grandeur, Trajet, i30 and KIA Sportage, Carens, Ceed and Cerato. OE 2441027000 / 2441027250 matches SNR GT370.24, INA 531 0582 10 and SKF VKM75628. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Accent II (LC)",
+      "engine": "1.5 CRDi",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent II Saloon (LC)",
+      "engine": "1.5 CRDi",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra III (XD)",
+      "engine": "2.0 CRDi",
+      "year": "2001-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra III Saloon (XD)",
+      "engine": "2.0 CRDi",
+      "year": "2001-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Getz (TB)",
+      "engine": "1.5 CRDi",
+      "year": "2003-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Grandeur (TG)",
+      "engine": "2.2 CRDi",
+      "year": "2006-2011"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Highway Van",
+      "engine": "2.0 CRDi",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Matrix (FC)",
+      "engine": "1.5 CRDi",
+      "year": "2001-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.0 CRDi",
+      "year": "2001-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.0 CRDi 4x4",
+      "year": "2001-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe II (CM)",
+      "engine": "2.2 CRDi",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe II (CM)",
+      "engine": "2.2 CRDi GLS 4x4",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata V (NF)",
+      "engine": "2.0 CRDi",
+      "year": "2006-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Trajet (FO)",
+      "engine": "2.0 CRDi",
+      "year": "2001-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson (JM)",
+      "engine": "2.0 CRDi",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson (JM)",
+      "engine": "2.0 CRDi 4WD",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i30 Mk1 (FD)",
+      "engine": "1.6 CRDi",
+      "year": "2007-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Carens II",
+      "engine": "2.0 CRDi",
+      "year": "2002-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Carens III (UN)",
+      "engine": "2.0 CRDi",
+      "year": "2009-2013"
+    },
+    {
+      "make": "KIA",
+      "model": "Ceed (ED)",
+      "engine": "1.6 CRDi",
+      "year": "2007-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Ceed SW (ED)",
+      "engine": "2.0 CRDi",
+      "year": "2007-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato (LD)",
+      "engine": "1.5 CRDi",
+      "year": "2004-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis",
+      "engine": "2.0 CRDi",
+      "year": "2005-2010"
+    },
+    {
+      "make": "KIA",
+      "model": "Sportage (JE)",
+      "engine": "2.0 CRDi",
+      "year": "2004-2010"
+    },
+    {
+      "make": "KIA",
+      "model": "Sportage (SL)",
+      "engine": "2.0 CRDi",
+      "year": "2010-2015"
+    },
+    {
+      "make": "KIA",
+      "model": "Pro Ceed (ED)",
+      "engine": "1.6 CRDi",
+      "year": "2008-2012"
+    }
+  ],
+  "cross_refs": [
+    "24410-27000",
+    "24410-27250",
+    "ADG07647",
+    "V58408",
+    "V58432",
+    "ATB2604",
+    "31196",
+    "34312",
+    "T43133",
+    "T43134",
+    "GT10510",
+    "J1140337",
+    "HTG334",
+    "QTT1141",
+    "58408",
+    "58432",
+    "VKM75628",
+    "531058210",
+    "531084310",
+    "CR 5245",
+    "93-1507",
+    "DTE-3007"
+  ],
+  "specs": {
+    "outer_diameter_mm": "58",
+    "width_mm": "32"
+  },
+  "featured": false
+}

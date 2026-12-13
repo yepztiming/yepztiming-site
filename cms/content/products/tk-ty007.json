@@ -1,0 +1,105 @@
+{
+  "sku": "TK-TY007",
+  "name": "TK-TY007 Timing Chain Kit for Toyota",
+  "category": "timing-chain-kits",
+  "brand": "Toyota",
+  "oe_numbers": [
+    "13506-22030",
+    "13506-0D020",
+    "13540-22022",
+    "13540-22020",
+    "13540-0D020",
+    "13559-22011",
+    "13561-22020",
+    "13521-22020",
+    "13523-22020",
+    "13050-22011"
+  ],
+  "application": "Toyota",
+  "description": "TK-TY007 Timing Chain Kit for TOYOTA AVENSIS offered by China manufacturer YepzTiming. Buy TK-TY007 Timing Chain Kit for TOYOTA AVENSIS directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CAM SPROCKET",
+    "CRANK SPROCKET",
+    "TENSIONER(28MM)",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-ty007.webp",
+  "fitment": [
+    {
+      "make": "Toyota",
+      "model": "",
+      "engine": "1ZZ-FE / 3ZZ-FE / 4ZZ-FE",
+      "year": ""
+    },
+    {
+      "make": "Toyota",
+      "model": "",
+      "engine": "DOHC16V1.4L / 1.6L / 1.8L",
+      "year": "1999-2006"
+    },
+    {
+      "make": "Toyota",
+      "model": "COROLLA, MR2, CELICA",
+      "engine": "4ZZ-FE(1794CC)4CYL",
+      "year": "1997-2002"
+    },
+    {
+      "make": "Toyota",
+      "model": "",
+      "engine": "1ZZ-FE/3ZZ-FE/4ZZ-FE1.4L/1.6L/1.8L",
+      "year": ""
+    },
+    {
+      "make": "Toyota",
+      "model": "AVENSIS(_T22_)",
+      "engine": "1.8 VVT-I 1ZZ-FE 1794CC",
+      "year": "00.10-03.2"
+    },
+    {
+      "make": "Toyota",
+      "model": "CELICA(ZZT23_)",
+      "engine": "1.8 16VVT-i(ZZT230_) 1ZZFE 1794CC",
+      "year": "99.11-"
+    },
+    {
+      "make": "Toyota",
+      "model": "COROLLA(_E12U__E12J_)",
+      "engine": "1.8 1ZZFE 1794CC",
+      "year": "04.6-"
+    },
+    {
+      "make": "Toyota",
+      "model": "COROLLA(_E12U__E12J_)",
+      "engine": "1.8 All-wheel Drive 1ZZFE 1794CC",
+      "year": "01.12-"
+    },
+    {
+      "make": "Toyota",
+      "model": "MR2III(_W3_)",
+      "engine": "1.8 16V VT-i(ZZW30) 1ZZFE 1794CC",
+      "year": "00.4-"
+    },
+    {
+      "make": "Toyota",
+      "model": "",
+      "engine": "1ZZ-FE 1794CC 4CYL",
+      "year": "2000-"
+    },
+    {
+      "make": "Toyota",
+      "model": "",
+      "engine": "2ZZ-FE",
+      "year": "1998-2003"
+    }
+  ],
+  "featured": true,
+  "cross_refs": [
+    "INA 559 1805 20",
+    "INA 559 1805 10",
+    "SKF VKML 91000",
+    "Febi Bilstein 32692",
+    "JAPANPARTS KDK-201",
+    "KAMOKA 7001547"
+  ]
+}

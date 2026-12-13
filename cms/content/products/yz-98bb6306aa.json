@@ -1,0 +1,54 @@
+{
+  "sku": "YZ-98BB6306AA",
+  "name": "98BB6306AA Timing Chain Sprocket for Ford - Fiesta III, Fiesta Van, Escort IV",
+  "category": "pulleys",
+  "brand": "Ford",
+  "oe_numbers": [
+    "Ford 98BB-6306-AA",
+    "Ford XS6E-6306-AA",
+    "Ford 1089823"
+  ],
+  "cross_refs": [
+    "INA 554 0006 10"
+  ],
+  "application": "Fiesta III, Fiesta Van, Escort IV",
+  "description": "Timing chain crankshaft sprocket referenced under Ford OE 98BB-6306-AA; INA catalogue data lists a 19-tooth sprocket (INA 554 0006 10) interchangeable with XS6E-6306-AA and 1089823. Public fitment listings cover Ford Fiesta, Escort and Orion 1.0-1.3 petrol engines; verify the number stamped on the original sprocket before ordering. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "19"
+  },
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Fiesta III",
+      "engine": "1.0",
+      "year": "1989-1995"
+    },
+    {
+      "make": "Ford",
+      "model": "Fiesta III",
+      "engine": "1.3",
+      "year": "1989-1992"
+    },
+    {
+      "make": "Ford",
+      "model": "Fiesta Van",
+      "engine": "1.0",
+      "year": "1983-1989"
+    },
+    {
+      "make": "Ford",
+      "model": "Escort IV",
+      "engine": "1.3",
+      "year": "1986-1990"
+    },
+    {
+      "make": "Ford",
+      "model": "Orion II",
+      "engine": "1.3",
+      "year": "1985-1990"
+    }
+  ],
+  "featured": false
+}

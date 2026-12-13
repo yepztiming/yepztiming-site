@@ -1,0 +1,168 @@
+{
+  "sku": "YZ-25191263",
+  "name": "25191263 Timing Belt Idler Pulley for Chevrolet Aveo / Kalos Hatchback, Cruze, Lacetti, Nubira Estate",
+  "category": "idlers",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "25191263",
+    "96103222",
+    "96350526"
+  ],
+  "application": "Aveo / Kalos Hatchback, Cruze, Lacetti, Nubira Estate",
+  "description": "Precision timing belt idler (deflection) pulley for Chevrolet and Daewoo 1.4L-1.6L engines, replacing OE 25191263 / 96103222 / 96350526. Built to OEM tolerances with a 64 mm outer diameter and 29 mm width for quiet, stable belt guidance. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-idler.webp",
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "Aveo / Kalos Hatchback (T250, T255)",
+      "engine": "1.4 16V",
+      "year": "2008-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo / Kalos Saloon (T250, T255)",
+      "engine": "1.4 16V",
+      "year": "2005-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze (J300)",
+      "engine": "1.6",
+      "year": "2009-2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze Hatchback (J305)",
+      "engine": "1.6",
+      "year": "2011-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti (J200)",
+      "engine": "1.6",
+      "year": "2005-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Saloon (J200)",
+      "engine": "1.4 16V",
+      "year": "2005-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Estate (J200)",
+      "engine": "1.6",
+      "year": "2005-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Estate",
+      "engine": "1.6",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Saloon",
+      "engine": "1.6 16V",
+      "year": "1999-2003"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Rezzo U100",
+      "engine": "1.6",
+      "year": "2005-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo T200",
+      "engine": "1.4 16V",
+      "year": "2003-2008"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Kalos T200",
+      "engine": "1.4",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Lanos KLAT",
+      "engine": "1.5 16V",
+      "year": "1997-2008"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Nubira Hatchback (J100)",
+      "engine": "1.6 16V",
+      "year": "1997-1999"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Nubira Estate (J150)",
+      "engine": "1.6 16V",
+      "year": "1999-2002"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Espero (KLEJ)",
+      "engine": "1.5 16V",
+      "year": "1995-1999"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Nexia N100",
+      "engine": "1.5 16V",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Tacuma / Rezzo (KLAU)",
+      "engine": "1.6",
+      "year": "2002-2007"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Optra Estate",
+      "engine": "1.6",
+      "year": "2004-2008"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Hatchback",
+      "engine": "1.6",
+      "year": "2005-"
+    }
+  ],
+  "cross_refs": [
+    "96350526",
+    "25191263",
+    "96103222",
+    "95103222",
+    "5094008603",
+    "P96350526",
+    "AIRTEX ID-0024",
+    "BLUE PRINT ADG07635",
+    "BOSCH 1 987 949 225",
+    "CONTINENTAL CTAM V59001",
+    "DAYCO ATB2193",
+    "FEBI BILSTEIN 15594",
+    "GATES T42170",
+    "HERTH+BUSS JAKOPARTS J1140907",
+    "HUTCHINSON HEG 306",
+    "KAVO PARTS DID-1001",
+    "Litens 9001070",
+    "NIPPARTS J1140907",
+    "QUINTON HAZELL QTT526",
+    "RUVILLE 540363",
+    "Schaeffler INA 532 0194 20",
+    "SNR GE353.15",
+    "SPIDAN 69451",
+    "SKF VKM 80000"
+  ],
+  "specs": {
+    "outer_diameter_mm": "64",
+    "width_mm": "29"
+  },
+  "featured": false
+}

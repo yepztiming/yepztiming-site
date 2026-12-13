@@ -1,0 +1,193 @@
+{
+  "sku": "YZ-90411774",
+  "name": "90411774 Timing Belt Tensioner Pulley for Opel Astra F CC, Vectra A, Kadett E CC, Calibra A",
+  "category": "tensioners",
+  "brand": "Opel",
+  "oe_numbers": [
+    "90411774",
+    "9158004"
+  ],
+  "application": "Astra F CC, Vectra A, Kadett E CC, Calibra A",
+  "description": "OE 90411774 / 9158004 is a 59 mm x 26 mm timing belt tensioner pulley for Opel and Vauxhall 1.7-2.0L engines, cross-referenced to Daewoo, Chevrolet and GM numbers. Supplied as Hutchinson HTG74, KAVO DTE-1004, Dayco ATB2204 and SKF VKM15202, it suits Astra, Vectra, Calibra, Omega, Kadett and Daewoo/Chevrolet applications. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Astra F CC (T92)",
+      "engine": "2.0 GSI 16V, 110 kW/150 hp",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F CC (T92)",
+      "engine": "1.8 i 16V, 85 kW/116 hp",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Caravan",
+      "engine": "1.7 TD, 50 kW/68 hp",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G CC (T98)",
+      "engine": "2.0 16V (F08, F48), 100 kW/136 hp",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Coupe",
+      "engine": "2.0 16V Turbo, 141 kW/192 hp",
+      "year": "2001-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Estate",
+      "engine": "1.7 TD, 50 kW/68 hp",
+      "year": "1998-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A (J89)",
+      "engine": "2.0 i 16V 4x4, 100 kW/136 hp",
+      "year": "1994-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A CC (J89)",
+      "engine": "2000/GT 16V Cat, 110 kW/150 hp",
+      "year": "1990-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B CC (J96)",
+      "engine": "2.0 i 16V (F68), 100 kW/136 hp",
+      "year": "1995-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Estate (J96)",
+      "engine": "1.8 i 16V (F35), 85 kW/116 hp",
+      "year": "1996-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E CC (T85)",
+      "engine": "2.0 GSI 16V, 110 kW/150 hp",
+      "year": "1988-1991"
+    },
+    {
+      "make": "Opel",
+      "model": "Calibra A (C89)",
+      "engine": "2.0 i Turbo 4x4, 150 kW/204 hp",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Opel",
+      "model": "Calibra A (C89)",
+      "engine": "2.0 i 16V (M07), 110 kW/150 hp",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Opel",
+      "model": "Omega B Saloon (V94)",
+      "engine": "2.0 16V, 100 kW/136 hp",
+      "year": "1994-1999"
+    },
+    {
+      "make": "Opel",
+      "model": "Omega B Caravan (V94)",
+      "engine": "2.0 16V, 100 kW/136 hp",
+      "year": "1994-1999"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira A (T98)",
+      "engine": "2.0 OPC, 141 kW/192 hp",
+      "year": "2001-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Frontera A",
+      "engine": "2.2 i, 100 kW/136 hp",
+      "year": "1995-1998"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti J200",
+      "engine": "1.8, 89 kW/121 hp",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Estate",
+      "engine": "1.8, 89 kW/121 hp",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Evanda Saloon (V200)",
+      "engine": "2.0, 96 kW/131 hp",
+      "year": "2005-2006"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Tacuma (U100)",
+      "engine": "2.0, 89 kW/121 hp",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Evanda Saloon",
+      "engine": "2.0, 96 kW/131 hp",
+      "year": "2002-present"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Leganza Saloon (V100)",
+      "engine": "2.0 16V, 97 kW/133 hp",
+      "year": "1997-2002"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Astra Mk2 CC (T85)",
+      "engine": "2.0 GTE 16V, 115 kW/156 hp",
+      "year": "1988-1991"
+    }
+  ],
+  "cross_refs": [
+    "09158004",
+    "90530125",
+    "9157004",
+    "636726",
+    "636737",
+    "5636738",
+    "90411744",
+    "90530126",
+    "90528603",
+    "92235070",
+    "HTG74",
+    "DTE-1004",
+    "ADG07640",
+    "ATB2204",
+    "V55306",
+    "VKM15202",
+    "55306",
+    "GT353",
+    "QTT291",
+    "10297",
+    "T43040",
+    "GT201",
+    "FS04191",
+    "1 987 949 361",
+    "06KD078",
+    "T9258"
+  ],
+  "specs": {
+    "outer_diameter_mm": "59",
+    "width_mm": "26"
+  },
+  "featured": false
+}

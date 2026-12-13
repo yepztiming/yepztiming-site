@@ -1,0 +1,49 @@
+{
+  "sku": "YZ-T41049",
+  "name": "T41049 Timing Belt Idler Pulley for Mitsubishi - Ram 50, Power Ram 50, Mighty Max",
+  "category": "pulleys",
+  "brand": "Mitsubishi",
+  "oe_numbers": [
+    "Mitsubishi MD050125"
+  ],
+  "cross_refs": [
+    "Carquest T41049",
+    "SKF VKM75612",
+    "85108",
+    "FS64501",
+    "9-5108",
+    "GMB 448-1130",
+    "Goodyear Belts 23032",
+    "23357-42030",
+    "23357-42010",
+    "23357-42020"
+  ],
+  "application": "Ram 50, Power Ram 50, Mighty Max",
+  "description": "Gates PowerGrip balance shaft belt tensioner pulley for 1983-1985 Dodge Ram 50, Power Ram 50 and Mitsubishi Mighty Max 2.3L diesel applications. Steel, flanged, smooth/backside spring tensioner replacing OE MD050125. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "material": "Steel"
+  },
+  "fitment": [
+    {
+      "make": "Dodge",
+      "model": "Ram 50",
+      "engine": "2.3L L4 Diesel",
+      "year": "1983-1985"
+    },
+    {
+      "make": "Dodge",
+      "model": "Power Ram 50",
+      "engine": "2.3L L4 Diesel",
+      "year": "1983-1985"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Mighty Max",
+      "engine": "2.3L L4 Diesel",
+      "year": "1983-1985"
+    }
+  ],
+  "featured": false
+}

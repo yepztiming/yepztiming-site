@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-AUTB06",
+  "name": "YZ-AUTB06 Belt Tensioner for Audi",
+  "category": "tensioners",
+  "brand": "Audi",
+  "oe_numbers": [
+    "06A109479",
+    "531020320",
+    "06A109479C",
+    "06A109479B"
+  ],
+  "application": "Audi A4 06A109479",
+  "description": "Vkm11113, 531020320, 06A109479c,",
+  "components": [],
+  "image": "assets/products/mic-lwjGoHZVyBpW.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "Audi A4 06A109479",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM11113"
+  ]
+}

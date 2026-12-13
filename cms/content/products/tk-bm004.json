@@ -1,0 +1,217 @@
+{
+  "sku": "TK-BM004",
+  "name": "TK-BM004 Timing Chain Kit for BMW",
+  "category": "timing-chain-kits",
+  "brand": "BMW",
+  "oe_numbers": [
+    "11317797897",
+    "11317797899",
+    "11318572503",
+    "11417797896",
+    "13528572504",
+    "13528575471",
+    "13527797906",
+    "11318648732"
+  ],
+  "application": "1(E81E87) 116d 118d 120d 123d",
+  "description": "TK-BM004 Timing Chain Kit for BMW MINI(R56/X1/X3) offered by China manufacturer YepzTiming. Buy TK-BM004 Timing Chain Kit for BMW MINI(R56/X1/X3) directly with low price and high quality.",
+  "components": [
+    "TIMINGCHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE",
+    "OILSPRYPIPE"
+  ],
+  "image": "assets/products/tk-bm004.webp",
+  "fitment": [
+    {
+      "make": "Bmw",
+      "model": "1(E81E87) 116d 118d 120d 123d",
+      "engine": "N47 D20A/B/C1995CC",
+      "year": "07.3-"
+    },
+    {
+      "make": "Bmw",
+      "model": "3(E90E91E92E93)320d",
+      "engine": "N47D20C/N4D20A N57D30A N57 N306D3 1995CC",
+      "year": "07.7-"
+    },
+    {
+      "make": "Bmw",
+      "model": "3(E90E91E92E93)325d330d,xd",
+      "engine": "N57D30A N57N306D3",
+      "year": "07.3-"
+    },
+    {
+      "make": "Bmw",
+      "model": "5(E60E61)520d5(F10F11)520d",
+      "engine": "N47D20A/N47D20C",
+      "year": "07.9-"
+    },
+    {
+      "make": "Bmw",
+      "model": "BMW1 1.6d",
+      "engine": "N47F21/F20Diesel114HP/94HP",
+      "year": "12-"
+    },
+    {
+      "make": "Bmw",
+      "model": "BMW1 2.0d",
+      "engine": "N47E81/E87Diesel114HP",
+      "year": "09-12"
+    },
+    {
+      "make": "Bmw",
+      "model": "BMW1 2.0d",
+      "engine": "N47E82/E88/E87/E81Diesel201HP",
+      "year": "07-12"
+    },
+    {
+      "make": "Bmw",
+      "model": "BMW1 2.0d",
+      "engine": "N47F21/F20Diesel215HP",
+      "year": "11-"
+    },
+    {
+      "make": "Bmw",
+      "model": "1'E81 116d/120d",
+      "engine": "N47 EUR",
+      "year": "06-11"
+    },
+    {
+      "make": "Bmw",
+      "model": "1'E81 1123d",
+      "engine": "N47SEUR",
+      "year": "07-13"
+    },
+    {
+      "make": "Bmw",
+      "model": "1'E88/E82118d/120d Convertible",
+      "engine": "N47EUR",
+      "year": "07-13"
+    },
+    {
+      "make": "Bmw",
+      "model": "1'F20 114d 5 doors",
+      "engine": "N47NEUR",
+      "year": "10-15"
+    },
+    {
+      "make": "Bmw",
+      "model": "2'F22 218d Coupe",
+      "engine": "N47NEUR",
+      "year": "12-17"
+    },
+    {
+      "make": "Bmw",
+      "model": "2'F23 218d Convertible",
+      "engine": "B47EUR",
+      "year": "14-17"
+    },
+    {
+      "make": "Bmw",
+      "model": "3'E92 320d Coupe",
+      "engine": "N47EUR",
+      "year": "05-10"
+    },
+    {
+      "make": "Bmw",
+      "model": "3'E92 LCI320d Coupe",
+      "engine": "N47NEUR",
+      "year": "08-13"
+    },
+    {
+      "make": "Bmw",
+      "model": "3'F30 316d Sedan",
+      "engine": "N47NEUR",
+      "year": "11-15"
+    },
+    {
+      "make": "Bmw",
+      "model": "3'F31 316d Touring",
+      "engine": "N47NEUR",
+      "year": "11-15"
+    },
+    {
+      "make": "Bmw",
+      "model": "3'F34 GT318d GranTurismo",
+      "engine": "N47NEUR",
+      "year": "12-16"
+    },
+    {
+      "make": "Bmw",
+      "model": "4'F32 418d Coupe",
+      "engine": "B47EUR",
+      "year": "12-17"
+    },
+    {
+      "make": "Bmw",
+      "model": "4'F33 420d Convertible",
+      "engine": "N47NEUR",
+      "year": "13-17"
+    },
+    {
+      "make": "Bmw",
+      "model": "4'F36 GranCoupé 418d GranCoupé",
+      "engine": "N47NEUR",
+      "year": "13-17"
+    },
+    {
+      "make": "Bmw",
+      "model": "5'E60 LCI 520d Sedan",
+      "engine": "N47EUR",
+      "year": "06-09"
+    },
+    {
+      "make": "Bmw",
+      "model": "5'F07 GT LCI 520d GranTurismo",
+      "engine": "N47NAUTOEUR",
+      "year": "12-17"
+    },
+    {
+      "make": "Bmw",
+      "model": "5'F10 LCI 518d Sedan",
+      "engine": "N47NEUR",
+      "year": "12-16"
+    },
+    {
+      "make": "Bmw",
+      "model": "5'F11 520d Touring",
+      "engine": "N47NEUR",
+      "year": "09-13"
+    },
+    {
+      "make": "Bmw",
+      "model": "5'G30 520d Sedan",
+      "engine": "B47EUR",
+      "year": "15-19"
+    },
+    {
+      "make": "Bmw",
+      "model": "6'F12 640d Convertible",
+      "engine": "N57ZEUR",
+      "year": "10-15"
+    },
+    {
+      "make": "Bmw",
+      "model": "6'F13 640d Coupe",
+      "engine": "N57ZEUR",
+      "year": "10-15"
+    },
+    {
+      "make": "Bmw",
+      "model": "7'F01 730d Sedan",
+      "engine": "N57AUTOEUR",
+      "year": "07-12"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Febi Bilstein 48775",
+    "BGA TC0900FK",
+    "Quinton Hazell QCK110",
+    "SWAG 20 10 2040",
+    "FAI AutoParts TCK133",
+    "INA 559 0031 10"
+  ]
+}

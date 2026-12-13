@@ -1,0 +1,27 @@
+{
+  "sku": "YZ-FDTB02",
+  "name": "YZ-FDTB02 Belt Tensioner for Ford",
+  "category": "tensioners",
+  "brand": "Ford",
+  "oe_numbers": [
+    "1053942",
+    "532015210",
+    "978M6M250BB"
+  ],
+  "application": "Ford Cougar",
+  "description": "Vkm24214, 532015210, 978m6m250bb, 1053942,",
+  "components": [],
+  "image": "assets/products/mic-gFnTJWGYIjpL.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Ford Cougar",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM24214"
+  ]
+}

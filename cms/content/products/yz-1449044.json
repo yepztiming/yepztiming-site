@@ -1,0 +1,162 @@
+{
+  "sku": "YZ-1449044",
+  "name": "1449044 Timing Belt Idler Pulley for Ford Ranger, BT-50 Pickup",
+  "category": "idlers",
+  "brand": "Ford",
+  "oe_numbers": [
+    "1449044",
+    "6M34-6M250-AA"
+  ],
+  "application": "Ranger, BT-50 Pickup",
+  "description": "Timing belt deflection / idler pulley (58 mm OD, 30 mm width) for Ford Ranger Mk2 and Mazda BT-50 2.5 and 3.0 TD diesel engines. Direct OE replacement for 1449044 / 6M34-6M250-AA, also cross-referenced to WE01-12-730 and INA 532 0807 10. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-idler.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "2.5 TDCi 4x4 WLAA",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "2.5 TDdi WLAA",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "2.5 TD MD25TI / WL-T",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "2.5 TDi 4x4",
+      "year": "2007-2012"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PJ)",
+      "engine": "2.5 TDdi WLAT 16V",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PJ)",
+      "engine": "2.5 TDdi 4x4 WLAT",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PJ)",
+      "engine": "3.0 TD WEAT",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PJ)",
+      "engine": "3.0 TD 4x4 WEAT",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PK)",
+      "engine": "2.5 TDdi WLAT",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PK)",
+      "engine": "3.0 TDdi 4x4 WEAT",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Platform/Chassis (PJ)",
+      "engine": "2.5 TDdi WLAT",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Platform/Chassis (PJ)",
+      "engine": "3.0 TDdi 4x4 WEAT",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Platform/Chassis (PK)",
+      "engine": "2.5 TDdi 4x4 WLAT",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Platform/Chassis (PK)",
+      "engine": "3.0 TDdi WEAT",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Ford Asia & Oceania",
+      "model": "Ranger Pickup (PK, PJ)",
+      "engine": "2.5 TDdi WLC",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Pickup (CD, UN)",
+      "engine": "2.5 MRZ-CD 4x4 (UNY0W3)",
+      "year": "2006-2015"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Pickup (CD, UN)",
+      "engine": "3.0 CDVi 4x4 (UNY0E3)",
+      "year": "2006-2015"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Platform/Chassis (CD, UN)",
+      "engine": "2.5 CDVi WLAT",
+      "year": "2006-"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Platform/Chassis (CD, UN)",
+      "engine": "3.0 CDVi WEAT",
+      "year": "2006-"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Platform/Chassis (CD, UN)",
+      "engine": "3.0 CDVi 4x4 WEAT",
+      "year": "2006-"
+    }
+  ],
+  "cross_refs": [
+    "6M346M250AA",
+    "WE01-12-730",
+    "WE0112730",
+    "532 0807 10",
+    "532080710",
+    "0-N1666",
+    "0N1666",
+    "BSG 30-615-048",
+    "T42316",
+    "GT40980",
+    "15-4236",
+    "QTT1300",
+    "57056",
+    "VKM 84610",
+    "GE370.20",
+    "ADM57653",
+    "HEG462",
+    "13MZ018",
+    "WG1780542"
+  ],
+  "specs": {
+    "outer_diameter_mm": "58",
+    "width_mm": "30"
+  },
+  "featured": false
+}

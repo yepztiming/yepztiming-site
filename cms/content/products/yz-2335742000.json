@@ -1,0 +1,183 @@
+{
+  "sku": "YZ-2335742000",
+  "name": "23357-42000 Timing Belt Tensioner Pulley for Hyundai Galloper II, H-1 / Starex Bus, H100 Van, Porter Van",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "23357-42000",
+    "23357-42010"
+  ],
+  "application": "Galloper II, H-1 / Starex Bus, H100 Van, Porter Van",
+  "description": "Timing belt tensioner pulley (58 mm OD, 28 mm width) fitting Hyundai H-1 / Starex, H100, Galloper and Terracan, KIA K2500 and Mitsubishi Pajero, L200 and Delica diesel models. OE 23357-42000 / 23357-42010 cross-references to SKF VKM75612, SNR GT373.04 and INA 531 0231 20. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Galloper II (JK-01)",
+      "engine": "2.5 TCi D D4BH",
+      "year": "1998-2003"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Galloper II (JK-01)",
+      "engine": "2.5 TD",
+      "year": "1998-2003"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Galloper II (JK-01)",
+      "engine": "2.5 TD intercooler",
+      "year": "1998-2003"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 / Starex Bus (A1)",
+      "engine": "2.5 TCi D4BH",
+      "year": "1997-2007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 / Starex Bus (A1)",
+      "engine": "2.5 CRDi",
+      "year": "2006-2007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 / Starex Bus (A1)",
+      "engine": "2.5 TD 4WD",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Van (A1)",
+      "engine": "2.5 TD",
+      "year": "2000-2007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Van (A1)",
+      "engine": "2.5 CRDi",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Platform/Chassis",
+      "engine": "2.5 D D4BH",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H100 Van",
+      "engine": "2.5 D",
+      "year": "1993-2000"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H100 Van",
+      "engine": "2.5 TDiC",
+      "year": "1998-2003"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H100 Bus (P)",
+      "engine": "2.5 TD",
+      "year": "1993-2000"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Porter Van",
+      "engine": "2.5 TD",
+      "year": "1994-2004"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Terracan (HP)",
+      "engine": "2.5 TD",
+      "year": "2001-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Terracan (HP)",
+      "engine": "2.5 TD 4WD",
+      "year": "2001-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "K2500 Platform/Chassis (SD)",
+      "engine": "2.5 CRDi D4CB",
+      "year": "2003-"
+    },
+    {
+      "make": "KIA",
+      "model": "Pregio",
+      "engine": "2.5 TCi",
+      "year": "2002-"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero II",
+      "engine": "2.5 TD",
+      "year": "1990-2000"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero Sport",
+      "engine": "2.5 TD",
+      "year": "1998-"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "L200",
+      "engine": "2.5 TD",
+      "year": "1986-2007"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "L300 / Delica",
+      "engine": "2.5 TD",
+      "year": "1983-2006"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "L400",
+      "engine": "2.5 TD",
+      "year": "1995-2005"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Galant IV (A16)",
+      "engine": "2.3 Turbo-D 4D55 T",
+      "year": "1980-1984"
+    }
+  ],
+  "cross_refs": [
+    "23357-42020",
+    "23357-42030",
+    "MD050125",
+    "VKM75612",
+    "GT373.04",
+    "531 0231 20",
+    "531023120",
+    "ADC47616",
+    "ATB2099",
+    "10620",
+    "T42130",
+    "HTG142",
+    "QTT382",
+    "QTT329",
+    "57314",
+    "BE-500",
+    "J1145009",
+    "CR 5077",
+    "V57314",
+    "DTE-5506",
+    "S199",
+    "F-124052"
+  ],
+  "specs": {
+    "outer_diameter_mm": "58",
+    "width_mm": "28"
+  },
+  "featured": false
+}

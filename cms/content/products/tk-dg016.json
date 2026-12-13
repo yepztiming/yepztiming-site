@@ -1,0 +1,98 @@
+{
+  "sku": "TK-DG016",
+  "name": "TK-DG016 Timing Chain Kit for Dodge",
+  "category": "timing-chain-kits",
+  "brand": "Dodge",
+  "oe_numbers": [
+    "5184357AE",
+    "5184356AE",
+    "5184352AF",
+    "5184359AB",
+    "6509253AA",
+    "5047886AA",
+    "5047891AA",
+    "5047885AA",
+    "5047790AA",
+    "5047792AA",
+    "68252670AB"
+  ],
+  "application": "DURANGO",
+  "description": "TK-DG016 Timing Chain Kit for DODGE Durango/Ram offered by China manufacturer YepzTiming. Buy TK-DG016 Timing Chain Kit for DODGE Durango/Ram directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE",
+    "WASHER"
+  ],
+  "image": "assets/products/tk-dg016.webp",
+  "fitment": [
+    {
+      "make": "Dodge",
+      "model": "DURANGO",
+      "engine": "3.6L",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "CHARGER",
+      "engine": "3.6L",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "CHALLENGER",
+      "engine": "3.6L",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "AVENGER",
+      "engine": "3.6L",
+      "year": "2011-2014"
+    },
+    {
+      "make": "Dodge",
+      "model": "JOURNEY",
+      "engine": "3.6L",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "GRAND CARAVAN",
+      "engine": "3.6L",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "RAM1500",
+      "engine": "3.6L",
+      "year": "2013-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "RAM PROMASTER",
+      "engine": "3.6L",
+      "year": "2014-2015"
+    },
+    {
+      "make": "Dodge",
+      "model": "MOPAR",
+      "engine": "3.6L",
+      "year": "16-19"
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango V6",
+      "engine": "3.6L",
+      "year": "16-19"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram 1500 V6",
+      "engine": "3.6L",
+      "year": "16-19"
+    }
+  ],
+  "featured": false
+}

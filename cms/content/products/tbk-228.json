@@ -1,0 +1,56 @@
+{
+  "sku": "TBK-228",
+  "name": "TBK-228 Timing Belt Kit for Multiple",
+  "category": "timing-belt-kits",
+  "brand": "Multiple",
+  "oe_numbers": [
+    "F32Z6268A",
+    "F32Z6K254A",
+    "F32Z6M250A"
+  ],
+  "application": "PROBE",
+  "description": "TBK-228 Timing Belt Kit for MAZDA/FORD offered by China manufacturer YepzTiming. Buy TBK-228 Timing Belt Kit for MAZDA/FORD directly with low price and high quality.",
+  "components": [
+    "BELT: F32Z6268A (TB-228) TENSIONER: F32Z6K254A (9902) IDLER: F32Z6M250A (9608)"
+  ],
+  "image": "assets/products/tbk-228.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "PROBE",
+      "engine": "2.0L L4 DOHC 16V VIN\"A\"",
+      "year": "93-97"
+    },
+    {
+      "make": "Mazda",
+      "model": "626",
+      "engine": "2.0L L4 DOHC 16V ENG.\"FS\"",
+      "year": "93-02"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-6",
+      "engine": "2.0L L4 DOHC 16V ENG.\"FS\"",
+      "year": "93-97"
+    },
+    {
+      "make": "Mazda",
+      "model": "PROTEGE",
+      "engine": "2.0L L4 DOHC TURBO16V ENG.\"FS\"",
+      "year": "2003"
+    },
+    {
+      "make": "Mazda",
+      "model": "PROTEGE",
+      "engine": "2.0L L4 DOHC16V ENG.\"FS\"",
+      "year": "01-03"
+    },
+    {
+      "make": "Mazda",
+      "model": "PROTEGE5 \"",
+      "engine": "2.0L L4 DOHC16V ENG.\"FS\"",
+      "year": "02-03"
+    }
+  ],
+  "featured": false
+}

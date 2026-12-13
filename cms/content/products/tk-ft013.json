@@ -1,0 +1,58 @@
+{
+  "sku": "TK-FT013",
+  "name": "TK-FT013 Timing Chain Kit for Fiat",
+  "category": "timing-chain-kits",
+  "brand": "Fiat",
+  "oe_numbers": [
+    "55267972",
+    "55267975",
+    "55267967",
+    "55267968",
+    "55267969",
+    "55267970",
+    "55267973",
+    "55267974",
+    "55283616"
+  ],
+  "application": "ARGO",
+  "description": "TK-FT013 Timing Chain Kit for FIAT ARGO/MOB offered by China manufacturer YepzTiming. Buy TK-FT013 Timing Chain Kit for FIAT ARGO/MOB directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE",
+    "BOLTS"
+  ],
+  "image": "assets/products/tk-ft013.webp",
+  "fitment": [
+    {
+      "make": "Fiat",
+      "model": "ARGO",
+      "engine": "1.0L 6V L3 SOHC GSE",
+      "year": "16-19"
+    },
+    {
+      "make": "Fiat",
+      "model": "MOB",
+      "engine": "1.0L 6V L4 SOHC GSE",
+      "year": "16-20"
+    },
+    {
+      "make": "Fiat",
+      "model": "NOVO UNO",
+      "engine": "1.0L 6V L5 SOHC GSE",
+      "year": "16-21"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "JAPKO KJK0203",
+    "ASHIKA KCK0203",
+    "Dayco KTC1493",
+    "FAI AutoParts TCK472",
+    "BGA TC2281FK",
+    "Magneti Marelli 341500001380",
+    "Japanparts KDK0203JM",
+    "FRECCIA TK08-1169"
+  ]
+}

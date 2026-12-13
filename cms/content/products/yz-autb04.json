@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-AUTB04",
+  "name": "YZ-AUTB04 Belt Tensioner for Audi",
+  "category": "tensioners",
+  "brand": "Audi",
+  "oe_numbers": [
+    "036109244C",
+    "532016710",
+    "036109244D",
+    "036109244J"
+  ],
+  "application": "Audi A2",
+  "description": "Vkm21120, 532016710, 036109244D,",
+  "components": [],
+  "image": "assets/products/mic-aFwGgiuxYKYP.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "Audi A2",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM21120"
+  ]
+}

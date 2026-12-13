@@ -1,0 +1,175 @@
+{
+  "sku": "YZ-HYTB05",
+  "name": "YZ-HYTB05 Belt Tensioner for Hyundai",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2481037100",
+    "531065220",
+    "2481037120"
+  ],
+  "application": "Hyundai Coupe",
+  "description": "Vkm75630, 531065220, 2481037120,",
+  "components": [],
+  "image": "assets/products/mic-dZxahkzlCyUY.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Tucson (JM)",
+      "engine": "2.7 V6",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.7 V6",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe II (CM)",
+      "engine": "2.7 V6",
+      "year": "2005-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Coupe (GK)",
+      "engine": "2.7 V6 GLS",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Trajet",
+      "engine": "2.7 V6",
+      "year": "2000-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata IV (EF)",
+      "engine": "2.5 V6 24V",
+      "year": "1998-2001"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Grandeur (TG)",
+      "engine": "2.7 V6",
+      "year": "2005-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tiburon Coupe",
+      "engine": "2.7 V6",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XG (XG)",
+      "engine": "2.5 V6",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XG III Saloon",
+      "engine": "2.5 V6",
+      "year": "2003-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Grandeur (LX)",
+      "engine": "2.7 i V6",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Opirus (GH)",
+      "engine": "2.7 V6",
+      "year": "2003-2012"
+    },
+    {
+      "make": "KIA",
+      "model": "Sportage (JE_, KM_)",
+      "engine": "2.7 V6",
+      "year": "2004-"
+    },
+    {
+      "make": "KIA",
+      "model": "Carnival VQ",
+      "engine": "2.7 V6",
+      "year": "2006-"
+    },
+    {
+      "make": "KIA",
+      "model": "Carnival II (GQ)",
+      "engine": "2.5 V6",
+      "year": "1998-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis II (GD)",
+      "engine": "2.7 V6",
+      "year": "2006-2010"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis (MG)",
+      "engine": "2.7 V6",
+      "year": "2005-"
+    },
+    {
+      "make": "KIA",
+      "model": "Optima I",
+      "engine": "2.5 V6",
+      "year": "2000-2004"
+    },
+    {
+      "make": "KIA",
+      "model": "Optima II",
+      "engine": "2.7 V6",
+      "year": "2004-2008"
+    },
+    {
+      "make": "KIA",
+      "model": "Sedona",
+      "engine": "2.5 V6",
+      "year": "2002-2005"
+    },
+    {
+      "make": "KIA",
+      "model": "Cadenza (VG)",
+      "engine": "2.7 V6",
+      "year": "2009-"
+    },
+    {
+      "make": "KIA",
+      "model": "Grandeur (HG)",
+      "engine": "2.7 V6",
+      "year": "2011-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "24810-37100",
+    "24810-37120",
+    "CR5214",
+    "ATB2352",
+    "26733",
+    "T42014",
+    "GT10111",
+    "J1140519",
+    "S631",
+    "14-0631",
+    "350 3906",
+    "QTT1090",
+    "531 0652 20",
+    "VKM 75630",
+    "GE384.02",
+    "ADG07633",
+    "LD0174",
+    "58407",
+    "V58407",
+    "1 987 947 424",
+    "1 987 949 224",
+    "531065220",
+    "VKM75630"
+  ]
+}

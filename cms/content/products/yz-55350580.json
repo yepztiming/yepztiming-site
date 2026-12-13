@@ -1,0 +1,199 @@
+{
+  "sku": "YZ-55350580",
+  "name": "55350580 Timing Belt Idler Pulley for Opel Corsa B, Astra F, Combo, Tigra",
+  "category": "idlers",
+  "brand": "Opel",
+  "oe_numbers": [
+    "55350580",
+    "90412730",
+    "96413863"
+  ],
+  "application": "Corsa B, Astra F, Combo, Tigra",
+  "description": "High-quality timing belt idler pulley for Opel, Chevrolet, Saab and Vauxhall 1.4L-1.8L engines, cross-referencing OE 55350580 / 90412730 / 96413863. A direct-fit replacement with a 63 mm outer diameter and 25 mm width for Corsa, Astra, Vectra, Zafira and Meriva models. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-idler.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Corsa B (73_, 78_, 79_)",
+      "engine": "1.4i / 1.6i",
+      "year": "1993-2002"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F (56_, 57_)",
+      "engine": "1.6i / 1.8i",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Hatchback (53_, 54_, 58_, 59_)",
+      "engine": "1.4i 16V",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Estate (51_, 52_)",
+      "engine": "1.6i",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Convertible (53_B)",
+      "engine": "1.6i",
+      "year": "1993-2001"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Classic",
+      "engine": "1.6i",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Combo (71_)",
+      "engine": "1.4i",
+      "year": "1994-2001"
+    },
+    {
+      "make": "Opel",
+      "model": "Tigra (95_)",
+      "engine": "1.4 16V",
+      "year": "1994-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B (36_)",
+      "engine": "1.6i / 1.8i",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Hatchback (38_)",
+      "engine": "1.6i 16V",
+      "year": "1995-2003"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Estate (31_)",
+      "engine": "1.8i 16V",
+      "year": "1996-2003"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Hatchback (F48_, F08_)",
+      "engine": "1.6 16V",
+      "year": "1998-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Estate (F35_)",
+      "engine": "1.6 16V",
+      "year": "1998-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Saloon (F69_)",
+      "engine": "1.8 16V",
+      "year": "1998-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Coupe (F07_)",
+      "engine": "1.8 16V",
+      "year": "2000-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Convertible (F67)",
+      "engine": "1.6 16V",
+      "year": "2001-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Corsa C (F08, F68)",
+      "engine": "1.4 16V",
+      "year": "2000-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira A (F75_)",
+      "engine": "1.6 16V",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H (L48)",
+      "engine": "1.6i 16V",
+      "year": "2004-"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra C",
+      "engine": "1.8i 16V",
+      "year": "2002-"
+    },
+    {
+      "make": "Opel",
+      "model": "Meriva",
+      "engine": "1.6i 16V",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Signum",
+      "engine": "1.8i 16V",
+      "year": "2003-"
+    },
+    {
+      "make": "Saab",
+      "model": "9-3 (YS3F)",
+      "engine": "1.8i",
+      "year": "2002-2015"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Astra Mk IV (G)",
+      "engine": "1.6 16V",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Corsa Mk II (C)",
+      "engine": "1.4 16V",
+      "year": "2000-2006"
+    }
+  ],
+  "cross_refs": [
+    "9128739",
+    "V55312",
+    "T42077",
+    "5636426",
+    "5536455",
+    "5636455",
+    "5636416",
+    "90412739",
+    "VKM25152",
+    "532003310",
+    "89120",
+    "FEBI 08697",
+    "INA F-224971",
+    "RUVILLE 55312",
+    "3RG 13406",
+    "13616",
+    "BREDA LORETT PDI1899",
+    "CR1899",
+    "MAXGEAR 54-0244",
+    "OPTIBELT 506UT",
+    "OPTIMAL 0-N953",
+    "QUINTON HAZELL QTT299",
+    "TRISCAN 8646 24205",
+    "VAICO V40-0174",
+    "GE353.10"
+  ],
+  "specs": {
+    "outer_diameter_mm": "63",
+    "width_mm": "25"
+  },
+  "featured": false
+}

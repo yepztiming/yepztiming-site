@@ -1,0 +1,144 @@
+{
+  "sku": "YZ-2445037100",
+  "name": "2445037100 Timing Belt Tensioner Pulley for Hyundai Optima, Magentis, Sportage, Carnival VQ",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2445037100",
+    "2445037120"
+  ],
+  "application": "Optima, Magentis, Sportage, Carnival VQ",
+  "description": "Direct-fit timing belt tensioner pulley for Hyundai and KIA 2.5 V6 and 2.7 V6 engines, cross-referencing OE 2445037100 / 2445037120. Measures 60 mm outer diameter by 35 mm width and suits Sonata, Santa Fe, Tucson, Optima, Magentis and Sportage. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "KIA",
+      "model": "Optima",
+      "engine": "2.5 V6",
+      "year": "2001"
+    },
+    {
+      "make": "KIA",
+      "model": "Optima",
+      "engine": "2.7 V6",
+      "year": "2002-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis (GD)",
+      "engine": "2.5 V6",
+      "year": "2001-2005"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis I",
+      "engine": "2.7 V6",
+      "year": "2001-2005"
+    },
+    {
+      "make": "KIA",
+      "model": "Sportage (JE_)",
+      "engine": "2.7 V6",
+      "year": "2004-2010"
+    },
+    {
+      "make": "KIA",
+      "model": "Carnival VQ",
+      "engine": "2.7 V6",
+      "year": "2006-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata IV (EF)",
+      "engine": "2.5 V6 24V",
+      "year": "1998-2001"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata EF",
+      "engine": "2.7 V6",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tiburon Coupe",
+      "engine": "2.7 V6",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.7 V6",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe II (CM)",
+      "engine": "2.7 V6",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson (JM)",
+      "engine": "2.7 V6",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Coupe (GK)",
+      "engine": "2.7 V6 GLS",
+      "year": "2001-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Trajet (FO)",
+      "engine": "2.7 V6",
+      "year": "1999-2007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XG (XG)",
+      "engine": "2.5 V6",
+      "year": "1998-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Grandeur (LX)",
+      "engine": "2.5 V6 / 2.7 i V6",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Opirus (GH)",
+      "engine": "3.5 V6",
+      "year": "2003-2012"
+    }
+  ],
+  "cross_refs": [
+    "24450-37100",
+    "24450-37120",
+    "24840-37101",
+    "24840-37110",
+    "24840-37120",
+    "GT384.04",
+    "J1140520",
+    "1287-SAN",
+    "1287SAN",
+    "ADG07633",
+    "T42014",
+    "V58407",
+    "531065220",
+    "VKM75630",
+    "GE384.02",
+    "58407",
+    "ATB2345",
+    "26733",
+    "QTT1090"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "35"
+  },
+  "featured": false
+}

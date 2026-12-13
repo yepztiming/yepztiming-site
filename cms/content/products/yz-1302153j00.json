@@ -1,0 +1,105 @@
+{
+  "sku": "YZ-1302153J00",
+  "name": "1302153J00 Timing Chain Sprocket for Nissan - 200SX, 240SX, Altima",
+  "category": "pulleys",
+  "brand": "Nissan",
+  "oe_numbers": [
+    "Nissan 13021-53J00",
+    "Nissan 13021-40F01"
+  ],
+  "cross_refs": [],
+  "application": "200SX, 240SX, Altima",
+  "description": "Genuine Nissan crankshaft sprocket OE 13021-53J00 (replaces 13021-40F01), an 18-tooth timing sprocket for 2.4L KA24E/KA24DE and 2.0L SR20DE four-cylinder engines. Public fitment covers Nissan 240SX, 200SX, Altima, Axxess, Frontier, Hardbody/D21 pickup, Sentra, Stanza, Xterra and Infiniti G20; verify against the original part before ordering. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "18"
+  },
+  "fitment": [
+    {
+      "make": "Nissan",
+      "model": "200SX",
+      "engine": "2.0L SR20DE",
+      "year": "1995-1999"
+    },
+    {
+      "make": "Nissan",
+      "model": "240SX",
+      "engine": "2.4L KA24E/KA24DE",
+      "year": "1989-1998"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "engine": "2.4L KA24DE",
+      "year": "1993-2001"
+    },
+    {
+      "make": "Nissan",
+      "model": "Axxess",
+      "engine": "2.4L KA24E",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Nissan",
+      "model": "Frontier",
+      "engine": "2.4L KA24DE",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Nissan",
+      "model": "Hardbody Pickup (D21)",
+      "engine": "2.4L KA24E",
+      "year": "1989-1997"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "engine": "2.0L SR20DE",
+      "year": "1991-2002"
+    },
+    {
+      "make": "Nissan",
+      "model": "Stanza",
+      "engine": "2.4L KA24E/KA24DE",
+      "year": "1990-1997"
+    },
+    {
+      "make": "Nissan",
+      "model": "Xterra",
+      "engine": "2.4L KA24DE",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Infiniti",
+      "model": "G20",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Nissan",
+      "model": "Almera",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Nissan",
+      "model": "Primera",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Nissan",
+      "model": "Pulsar",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Nissan",
+      "model": "Sunny",
+      "engine": "",
+      "year": ""
+    }
+  ],
+  "featured": false
+}

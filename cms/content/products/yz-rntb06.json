@@ -1,0 +1,26 @@
+{
+  "sku": "YZ-RNTB06",
+  "name": "YZ-RNTB06 Belt Tensioner for Renault",
+  "category": "tensioners",
+  "brand": "Renault",
+  "oe_numbers": [
+    "7700851321",
+    "531006610"
+  ],
+  "application": "Renault Laguna I",
+  "description": "Vkm36006, 531006610,",
+  "components": [],
+  "image": "assets/products/mic-pdyaAsKbLXRi.webp",
+  "fitment": [
+    {
+      "make": "Renault",
+      "model": "Renault Laguna I",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM36006"
+  ]
+}

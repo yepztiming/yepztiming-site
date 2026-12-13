@@ -1,0 +1,66 @@
+{
+  "sku": "TK-OP018-A",
+  "name": "TK-OP018-A Timing Chain Kit for Opel",
+  "category": "timing-chain-kits",
+  "brand": "Opel",
+  "oe_numbers": [
+    "55505562",
+    "55495936",
+    "55500071",
+    "55488244",
+    "55570036",
+    "55596894",
+    "55593776",
+    "55578429",
+    "55573868",
+    "55494321",
+    "55500069",
+    "55571672",
+    "11588728"
+  ],
+  "application": "Opel",
+  "description": "TK-OP018-A Timing Chain Kit for OPEL ZAFIRA TOURER offered by China manufacturer YepzTiming. Buy TK-OP018-A Timing Chain Kit for OPEL ZAFIRA TOURER directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE",
+    "BOLTS"
+  ],
+  "image": "assets/products/tk-op018-a.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "",
+      "engine": "B16DTH DIESEL ENGINE (Automatic)",
+      "year": ""
+    },
+    {
+      "make": "Opel",
+      "model": "",
+      "engine": "B16DTH DIESEL ENGINE (Manual)",
+      "year": ""
+    },
+    {
+      "make": "Opel&Vauxhall",
+      "model": "",
+      "engine": "B16DTH DIESEL ENGINE (Manual)",
+      "year": ""
+    },
+    {
+      "make": "Opel&Vauxhall",
+      "model": "",
+      "engine": "B16DTH DIESEL ENGINE(Automatic)",
+      "year": ""
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Febi Bilstein 108993",
+    "INA 559 1008 10",
+    "GRAF GTC045",
+    "FRECCIA TK08-1151",
+    "ET Engineteam RS0112VR1",
+    "KAMOKA 7001640"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sku": "YZ-MBTB03",
+  "name": "YZ-MBTB03 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [],
+  "application": "Mercedes-Benz",
+  "description": "Apv2817 Vkmcv51026 Fits for Mercedes-Benz Belt Tensioner, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-axPrqRgEvFcM.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "APV2817",
+    "VKMCV51026"
+  ]
+}

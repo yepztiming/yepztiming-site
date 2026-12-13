@@ -1,0 +1,27 @@
+{
+  "sku": "YZ-HDTB01",
+  "name": "YZ-HDTB01 Belt Tensioner for Honda",
+  "category": "tensioners",
+  "brand": "Honda",
+  "oe_numbers": [
+    "14510PR3003",
+    "531014020",
+    "14510PR3004"
+  ],
+  "application": "Honda Domani",
+  "description": "Vkm73201, 531014020, 14510pr3004,",
+  "components": [],
+  "image": "assets/products/mic-qwstYRUCEBrk.webp",
+  "fitment": [
+    {
+      "make": "Honda",
+      "model": "Honda Domani",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM73201"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "sku": "YZ-8942151970",
+  "name": "8942151970 Timing Belt Tensioner Pulley for Isuzu Midi Van, Trooper I Closed Off-Road Vehicle, Campo Pickup, Aska I Saloon",
+  "category": "tensioners",
+  "brand": "Isuzu",
+  "oe_numbers": [
+    "8942151970",
+    "8942151971"
+  ],
+  "application": "Midi Van, Trooper I Closed Off-Road Vehicle, Campo Pickup, Aska I Saloon",
+  "description": "OE 8942151970 / 8942151971 is a 60 mm timing belt tensioner pulley for Isuzu 1.8-2.3L petrol engines, supplied across Midi, Trooper, Campo, Aska and KB pickups. It also cross-references to Vauxhall 4294287, Opel 94215197, SKF VKM79001 and INA 531 0147 20 for Vauxhall and Holden applications. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Isuzu",
+      "model": "Midi Van (98000N)",
+      "engine": "2.0 4WD",
+      "year": "1988-1992"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Midi Van (98000N)",
+      "engine": "2.0 (98000)",
+      "year": "1988-1992"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Midi Bus",
+      "engine": "2.0 4WD (94000)",
+      "year": "1988-1992"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Trooper I Closed Off-Road Vehicle",
+      "engine": "2.3 4WD",
+      "year": "1984-1991"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Trooper I Open Off-Road Vehicle (UBS)",
+      "engine": "2.3 (UBS16)",
+      "year": "1985-1991"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Campo Pickup",
+      "engine": "2.2 4WD",
+      "year": "1988-1988"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Campo Pickup",
+      "engine": "2.0 (KB23)",
+      "year": "1983-1988"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Campo Pickup",
+      "engine": "2.0 4WD (KB43, KB48)",
+      "year": "1983-1988"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Aska I Saloon",
+      "engine": "1.8",
+      "year": "1983-1989"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Aska I Saloon",
+      "engine": "2.0 ZL",
+      "year": "1983-1989"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Aska II Saloon",
+      "engine": "1.8",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Aska III Saloon",
+      "engine": "2.3",
+      "year": "1997-2001"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "2.0",
+      "year": "1983-1988"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "2.3",
+      "year": "1988-1988"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "2.0 KB200",
+      "year": "1994-2000"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "2.3",
+      "year": "1990-2003"
+    },
+    {
+      "make": "Isuzu",
+      "model": "TFR/TFS Pickup",
+      "engine": "2.3 (TFR16H)",
+      "year": "1992-1993"
+    },
+    {
+      "make": "Isuzu",
+      "model": "TFR/TFS Pickup",
+      "engine": "2.3 (TFS16H) 4WD",
+      "year": "1992-1993"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Piazza Coupe",
+      "engine": "2.0 Turbo",
+      "year": "1985-1990"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Amigo SUV",
+      "engine": "2.3 4WD",
+      "year": "1988-1993"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Impulse Hatchback",
+      "engine": "2.0",
+      "year": "1984-1989"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Luv Pickup",
+      "engine": "2.3",
+      "year": "1993-2005"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Brava Pickup",
+      "engine": "2.3 (TFR16)",
+      "year": "1990-1996"
+    },
+    {
+      "make": "Holden",
+      "model": "Rodeo Pickup",
+      "engine": "2.3 i (TFR16)",
+      "year": "1991-2003"
+    },
+    {
+      "make": "Holden",
+      "model": "Jackaroo Closed Off-Road Vehicle",
+      "engine": "2.3 4x4 (UBS16)",
+      "year": "1985-1988"
+    }
+  ],
+  "cross_refs": [
+    "94215197",
+    "4294287",
+    "894215197",
+    "94215197",
+    "VKM79001",
+    "531014720",
+    "531 0147 20",
+    "GT210",
+    "GT80250",
+    "59504",
+    "69504",
+    "54029859504",
+    "ADZ97601",
+    "45-09-902",
+    "03.311",
+    "0N042",
+    "45902",
+    "EBT1546",
+    "LD0499",
+    "CR5123",
+    "QTT564",
+    "0069504",
+    "GT35333",
+    "IR9042",
+    "V400668",
+    "140643",
+    "931588",
+    "BE902"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "25"
+  },
+  "featured": false
+}

@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-AUTB03",
+  "name": "YZ-AUTB03 Belt Tensioner for Audi",
+  "category": "tensioners",
+  "brand": "Audi",
+  "oe_numbers": [
+    "028109243E",
+    "531025130",
+    "95VW6K254CA",
+    "1058458"
+  ],
+  "application": "Audi 80 Saloon",
+  "description": "Vkm11014, 531025130, 95VW6K254ca, 1058458,",
+  "components": [],
+  "image": "assets/products/mic-ZOxGmwAohCRE.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "Audi 80 Saloon",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM11014"
+  ]
+}

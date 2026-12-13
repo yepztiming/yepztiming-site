@@ -1,0 +1,26 @@
+{
+  "sku": "YZ-MBTB01",
+  "name": "YZ-MBTB01 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "531077510",
+    "51009"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "Apv1103 in a 531077510 Sk F Vkmcv 51009 Fits for Mercedes-Benz Tensioner Pulley, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-IJuYUyPKnFVB.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "APV1103"
+  ]
+}

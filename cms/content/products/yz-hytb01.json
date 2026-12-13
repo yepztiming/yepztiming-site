@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-HYTB01",
+  "name": "YZ-HYTB01 Belt Tensioner for Hyundai",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2441032000",
+    "531012420",
+    "2441032040"
+  ],
+  "application": "Hyundai H 200 Box",
+  "description": "Vkm75033, 531012420, 2441032040, MD011536,",
+  "components": [],
+  "image": "assets/products/mic-DdxfiFLlEjRs.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Hyundai H 200 Box",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM75033",
+    "MD011536"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "sku": "YZ-8971468770",
+  "name": "8971468770 Timing Belt Idler Pulley for Isuzu Trooper III Closed Off-Road Vehicle, Wizard, Vehicross, Mu",
+  "category": "idlers",
+  "brand": "Isuzu",
+  "oe_numbers": [
+    "8971468770",
+    "97146877"
+  ],
+  "application": "Trooper III Closed Off-Road Vehicle, Wizard, Vehicross, Mu",
+  "description": "OE 8971468770 / 97146877 is a 60 mm x 36 mm timing belt deflection and guide pulley used on Isuzu Trooper 3.5 V6 and a wide range of Isuzu 3.0L diesel pickups and N-Series trucks. Catalogued by Vauxhall, Opel, Holden and Chevrolet with cross-references including Dayco ATB2493, SKF VKM89006 and INA 532036520. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-idler.webp",
+  "fitment": [
+    {
+      "make": "Isuzu",
+      "model": "Trooper III Closed Off-Road Vehicle",
+      "engine": "3.5 V6 24V AWD 6VE1, 147 kW/200 hp",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Trooper III Open Off-Road Vehicle",
+      "engine": "3.5 V6 24V, 158 kW/215 hp",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Trooper II (UB) Closed Off-Road Vehicle",
+      "engine": "3.2, 142 kW/193 hp",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Wizard (U)",
+      "engine": "3.2",
+      "year": "1993-2004"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Vehicross (U)",
+      "engine": "3.2",
+      "year": "1997-2001"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Mu (U)",
+      "engine": "3.2",
+      "year": "1989-2002"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Frontier",
+      "engine": "3.2",
+      "year": "1997-2003"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "3.2",
+      "year": "1988-2004"
+    },
+    {
+      "make": "Isuzu",
+      "model": "D-MAX I (TFR, TFS)",
+      "engine": "2.5 TD / 3.0 diesel",
+      "year": "2002-2012"
+    },
+    {
+      "make": "Isuzu",
+      "model": "D-MAX II (TFR, TFS)",
+      "engine": "2.5 CRDi 4JK1-TC / 3.0 CRDi 4JJ1-TC",
+      "year": "2012-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "MU-X SUV",
+      "engine": "3.0 CRDi 4x4 4JJ1-TC/TCX, 130 kW/177 hp",
+      "year": "2013-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "MU-X SUV",
+      "engine": "2.5 CRDi 4JK1-TC/TCX",
+      "year": "2013-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "N NMR 250",
+      "engine": "3.0L, 96 kW/131 hp",
+      "year": "2008-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Grafter N35.150",
+      "engine": "3.0L, 110 kW/150 hp",
+      "year": "2008-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Forward F N55.150",
+      "engine": "3.0L, 110 kW/150 hp",
+      "year": "2006-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "N NLR 150",
+      "engine": "3.0L, 96 kW/131 hp",
+      "year": "2008-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "N NMR 85L",
+      "engine": "3.0L 4JJ1-TC, 88 kW/120 hp",
+      "year": "2007-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Elf NKR 200",
+      "engine": "3.0L, 96 kW/131 hp",
+      "year": "2003-2007"
+    },
+    {
+      "make": "Isuzu",
+      "model": "N NPR 300",
+      "engine": "3.0L, 96 kW/131 hp",
+      "year": "2022-present"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Vega Closed Off-Road Vehicle",
+      "engine": "3.0 D 4x4 4JH1-TC",
+      "year": "1999-2002"
+    },
+    {
+      "make": "Opel",
+      "model": "Monterey B (M98)",
+      "engine": "3.5 V6 24V (UBS26D, UBS26G), 215 hp",
+      "year": "1998-1999"
+    },
+    {
+      "make": "Opel",
+      "model": "Frontera B (U99)",
+      "engine": "3.2 i (6B1VF, 6B1_6), 205 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Monterey Mk II (M98)",
+      "engine": "3.5 V6 24V",
+      "year": "1998-1999"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Frontera Mk II (B) (U99)",
+      "engine": "3.2 i",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Holden",
+      "model": "Rodeo Pickup (TF)",
+      "engine": "3.2",
+      "year": "1988-2003"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "LUV",
+      "engine": "2.5 TD",
+      "year": "1978-2006"
+    }
+  ],
+  "cross_refs": [
+    "9714-6877",
+    "5636428",
+    "56 36 428",
+    "5636734",
+    "5636375",
+    "8971362560",
+    "8971362561",
+    "97136256",
+    "097146877",
+    "13568-69025",
+    "13568-62030",
+    "ATB2493",
+    "VKM89006",
+    "ADZ97609",
+    "532036520",
+    "GE35318",
+    "03.80725",
+    "CR3457",
+    "60TB0684",
+    "AST2441",
+    "A04612",
+    "FI11530",
+    "150644",
+    "T42115",
+    "J1149015",
+    "QTT1111",
+    "541419",
+    "T4419",
+    "0N1765"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "36"
+  },
+  "featured": false
+}

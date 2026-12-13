@@ -1,0 +1,199 @@
+{
+  "sku": "YZ-90411776",
+  "name": "90411776 Timing Belt Tensioner Pulley for Opel Vectra A Hatchback, Astra F Hatchback, Kadett E Saloon, Omega A Saloon",
+  "category": "tensioners",
+  "brand": "Opel",
+  "oe_numbers": [
+    "90411776",
+    "90528200",
+    "90530123",
+    "90530124"
+  ],
+  "application": "Vectra A Hatchback, Astra F Hatchback, Kadett E Saloon, Omega A Saloon",
+  "description": "OE 90411776 / 90528200 / 90530123 / 90530124 cover the Opel-Vauxhall timing belt tensioner and guide pulley family for 1.6-2.0L engines in Vectra, Astra, Kadett, Omega and Calibra models. Cross-referenced to Febi 11554, INA 531027330, SKF VKM15402 and Dayco ATB2216; note OE 90411776 is also catalogued separately as a camshaft timing gear. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (J89)",
+      "engine": "2.0 i (F68, M68) 20 NE, 85 kW/115 hp",
+      "year": "1988-1990"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (J89)",
+      "engine": "2.0 i GT (F68, M68) 20 SEH, 95 kW/129 hp",
+      "year": "1988-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Saloon (J89)",
+      "engine": "2.0 i 4x4 (F19, M19) 20 NE",
+      "year": "1989-1990"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Saloon (J89)",
+      "engine": "1.8 i Cat (F19, M19) C 18 NZ, 66 kW/90 hp",
+      "year": "1990-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (J89)",
+      "engine": "1.6 i (F68, M68), 55 kW/75 hp",
+      "year": "1993-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Hatchback (J96)",
+      "engine": "1.6 i (F68) 16 LZ2, 55 kW/75 hp",
+      "year": "1995-2003"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Saloon (J96)",
+      "engine": "2.0 i (F19), 82 kW/112 hp",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Estate (J96)",
+      "engine": "2.0 i (F35), 82 kW/112 hp",
+      "year": "1996-2002"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Hatchback (T92)",
+      "engine": "1.8 i (F08, M08, F68, M68) C 18 NZ",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Saloon (T92)",
+      "engine": "2.0 i (F19, M19) C 20 NE",
+      "year": "1992-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra F Caravan (T92)",
+      "engine": "1.6 (F35, M35) 16 NZR",
+      "year": "1995-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Saloon (T85)",
+      "engine": "1.8 i (C19, D19), 85 kW/115 hp",
+      "year": "1984-1986"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Hatchback (T85)",
+      "engine": "1.8 S (C08, C48, D08, D48), 62 kW/84 hp",
+      "year": "1987-1991"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Estate Van",
+      "engine": "1.8 i (C70, D70), 66 kW/90 hp",
+      "year": "1984-1992"
+    },
+    {
+      "make": "Opel",
+      "model": "Omega A Saloon",
+      "engine": "2.0 i (F19, M19, N19) C 20 NE",
+      "year": "1986-1994"
+    },
+    {
+      "make": "Opel",
+      "model": "Omega A Estate",
+      "engine": "2.0 (F35, M35) C 20 NEF",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Opel",
+      "model": "Omega B Saloon (V94)",
+      "engine": "2.0 (F69, M69, P69) 20 SE",
+      "year": "1994-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Omega B Estate (V94)",
+      "engine": "2.0 (F35, M35, P35) X 20 SE",
+      "year": "1994-1999"
+    },
+    {
+      "make": "Opel",
+      "model": "Calibra A Coupe (C89)",
+      "engine": "2.0 i (M07) C 20 NE",
+      "year": "1989-1996"
+    },
+    {
+      "make": "Opel",
+      "model": "Calibra A Coupe (C89)",
+      "engine": "2.0 i 4x4 (M07) C 20 NE",
+      "year": "1990-1997"
+    },
+    {
+      "make": "Opel",
+      "model": "Frontera A Sport",
+      "engine": "2.0 i (52SUD2, 55SUD2) 8060.45S TCA",
+      "year": "1992-1998"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H (L48)",
+      "engine": "2.0 timing kit application",
+      "year": "2004-present"
+    },
+    {
+      "make": "Saab",
+      "model": "9-3",
+      "engine": "timing belt tensioner application",
+      "year": "1998-2003"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti (J200)",
+      "engine": "1.8",
+      "year": "2005-present"
+    }
+  ],
+  "cross_refs": [
+    "90411769",
+    "5636429",
+    "636727",
+    "636738",
+    "636746",
+    "9158003",
+    "09158003",
+    "91580003",
+    "90530124",
+    "90530123",
+    "06 36 654",
+    "06 36 725",
+    "AG02128",
+    "R12140",
+    "GT35318",
+    "V40-0177",
+    "ADG07692",
+    "10296",
+    "11554",
+    "ATB2216",
+    "V55315",
+    "T43053",
+    "HTG96",
+    "531027330",
+    "F-234394",
+    "VKM15402",
+    "QTT686",
+    "55315",
+    "14-0455",
+    "1987949300"
+  ],
+  "specs": {
+    "outer_diameter_mm": "59",
+    "width_mm": "22"
+  },
+  "featured": false
+}

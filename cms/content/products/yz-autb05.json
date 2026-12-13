@@ -1,0 +1,27 @@
+{
+  "sku": "YZ-AUTB05",
+  "name": "YZ-AUTB05 Belt Tensioner for Audi",
+  "category": "tensioners",
+  "brand": "Audi",
+  "oe_numbers": [
+    "038109244B",
+    "532011110",
+    "038109244C"
+  ],
+  "application": "Audi A3",
+  "description": "Vkm21130, 532011110, 038109244c,",
+  "components": [],
+  "image": "assets/products/mic-bFEGpkXOfyYI.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "Audi A3",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM21130"
+  ]
+}

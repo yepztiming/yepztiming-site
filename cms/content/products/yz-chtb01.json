@@ -1,0 +1,70 @@
+{
+  "sku": "YZ-CHTB01",
+  "name": "YZ-CHTB01 Belt Tensioner for Chevrolet",
+  "category": "tensioners",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "89003343"
+  ],
+  "application": "Chevrolet",
+  "description": "89003343 Belt Tensioner Fits for Chevrolet / Gmc 6.6L Duramax,",
+  "components": [],
+  "image": "assets/products/sharp-KxIRXcEhRQYn.webp",
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 2500 HD",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2002-2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2002-2006"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 3500 HD",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2007-2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 2500 HD Classic",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2007"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 2500 HD",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2002-2016"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 3500",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2002-2006"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 3500 HD",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2007-2016"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 2500 HD Classic",
+      "engine": "6.6L Duramax V8 Diesel",
+      "year": "2007"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "ACDelco 38172",
+    "ACDelco 38153",
+    "Alliant Power AP63449",
+    "Cummins 49488"
+  ]
+}

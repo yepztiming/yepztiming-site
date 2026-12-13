@@ -1,0 +1,74 @@
+{
+  "sku": "YZ-93387488",
+  "name": "93387488 Crankshaft Sprocket for Chevrolet - Corsa, Corsa Pick-up, Tigra",
+  "category": "pulleys",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "GM 93387488",
+    "GM 94580616",
+    "GM 09129207"
+  ],
+  "cross_refs": [
+    "APPLIC RESOLIT 247",
+    "APPLIC 296",
+    "MAHLE E279",
+    "RTS 8062",
+    "RTS 8041"
+  ],
+  "application": "Corsa, Corsa Pick-up, Tigra",
+  "description": "Crankshaft timing gear for the GM Corsa family widely sold in South America, listed under GM OEs 93387488 and 94580616. Brazilian catalogues cross-reference equivalent crankshaft gears (APPLIC 247/296, MAHLE E279, RTS 8062/8041) and list fitment for Corsa, Corsa Classic, Corsa Pick-up and Wagon, Tigra, Celta and Meriva 1.0-1.8 engines. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {},
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "Corsa",
+      "engine": "1.0/1.6 16V",
+      "year": "1998-2000"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corsa Pick-up",
+      "engine": "",
+      "year": "1995-2003"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Tigra",
+      "engine": "1.6 16V",
+      "year": "1998-2000"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corsa Classic",
+      "engine": "",
+      "year": "1996-2005"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corsa Wagon",
+      "engine": "",
+      "year": "1997-2003"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Meriva",
+      "engine": "1.8 16V",
+      "year": "2002-2012"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Celta",
+      "engine": "1.0/1.4/1.6 8V",
+      "year": ""
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corsa",
+      "engine": "1.0/1.4/1.6 8V",
+      "year": ""
+    }
+  ],
+  "featured": false
+}

@@ -1,0 +1,142 @@
+{
+  "sku": "TK-HY019",
+  "name": "TK-HY019 Timing Chain Kit for Hyundai",
+  "category": "timing-chain-kits",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "24410-03000",
+    "24321-03000",
+    "24420-03000",
+    "24431-03000",
+    "24432-03000",
+    "24433-03000",
+    "24321-03000 S1",
+    "24321-03000 S2",
+    "24410-03000 S3",
+    "24410-03000 S4",
+    "23121-03AA0",
+    "24321-03100"
+  ],
+  "application": "G4LA",
+  "description": "TK-HY019 Timing Chain Kit for HYUNDAI G4LA offered by China manufacturer YepzTiming. Buy TK-HY019 Timing Chain Kit for HYUNDAI G4LA directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CRANK SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-hy019.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "G4LA",
+      "engine": "1.2L",
+      "year": ""
+    },
+    {
+      "make": "Hyundai",
+      "model": "i10 G4LA",
+      "engine": "1.2L",
+      "year": "10-16"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i10 Grand G4LA",
+      "engine": "1.2L",
+      "year": "10-13"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i20 G4L A",
+      "engine": "1.2L",
+      "year": "14-16"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i20 ELITE G4LA",
+      "engine": "1.2L",
+      "year": "14-18"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XCENT G4LA",
+      "engine": "1.2L",
+      "year": "13-18"
+    },
+    {
+      "make": "Hyundai",
+      "model": "KIA RIO III(UB)",
+      "engine": "1.2L",
+      "year": "11-16"
+    },
+    {
+      "make": "Hyundai",
+      "model": "KIA RIO III SALOON(UB)",
+      "engine": "1.2L",
+      "year": "11-16"
+    },
+    {
+      "make": "Hyundai",
+      "model": "KIA RIO III(UB)",
+      "engine": "1.25LPG",
+      "year": "11-16"
+    },
+    {
+      "make": "Hyundai",
+      "model": "KIA PICANTO(TA)",
+      "engine": "1.2L",
+      "year": "11-16"
+    },
+    {
+      "make": "Hyundai",
+      "model": "G4LC",
+      "engine": "1.4L",
+      "year": ""
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent IV(RB)",
+      "engine": "",
+      "year": "10-21"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent BLUE(RB)",
+      "engine": "1.4L",
+      "year": "10-18"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Solaris Stufenheck(HCR)",
+      "engine": "1.4L",
+      "year": "17-21"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i20(GB IB)",
+      "engine": "1.4L",
+      "year": "14-21"
+    },
+    {
+      "make": "Hyundai",
+      "model": "KIA RIO IV(FB,SC,YB)",
+      "engine": "1.4L",
+      "year": "17-21"
+    },
+    {
+      "make": "Hyundai",
+      "model": "KIA Stonic (YB)",
+      "engine": "1.4L",
+      "year": "17-21"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Febi Bilstein 177710",
+    "Febi Bilstein 184681",
+    "Blue Print ADBP730083",
+    "Blue Print ADBP730127",
+    "BGA TC2741FK",
+    "FAI AutoParts TCK347VVT"
+  ]
+}

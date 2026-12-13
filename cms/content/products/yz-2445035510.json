@@ -1,0 +1,154 @@
+{
+  "sku": "YZ-2445035510",
+  "name": "2445035510 Timing Belt Tensioner Pulley for Hyundai Santa Fe I, XG300, XG350, Equus / Centennial",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2445035510",
+    "2445035530"
+  ],
+  "application": "Santa Fe I, XG300, XG350, Equus / Centennial",
+  "description": "OE-quality timing belt tensioner pulley for Hyundai, KIA and Mitsubishi V6 models, cross-referencing 2445035510 / 2445035530. A 60 mm by 35 mm direct-fit pulley for 3.0, 3.5 and 4.5 L petrol engines including Santa Fe, XG, Amanti, Opirus and Pajero. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "3.5 V6 G6CU",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XG300",
+      "engine": "3.0 V6 G6CT-G",
+      "year": "2000-2001"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XG350",
+      "engine": "3.5 V6 G6CU",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Equus / Centennial",
+      "engine": "4.5 L / 3.5 V6 / 3.0 V6",
+      "year": "1999-2009"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Grandeur (XG)",
+      "engine": "3.0 V6 G6CT-G",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "XG",
+      "engine": "3.0 V6 G6CT-G",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Terracan (HP)",
+      "engine": "3.5 V6 G6CU",
+      "year": "2001-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Amanti (GH)",
+      "engine": "3.5 V6 G6CU",
+      "year": "2003-"
+    },
+    {
+      "make": "KIA",
+      "model": "Carnival II (GQ)",
+      "engine": "3.5 V6 G6CU",
+      "year": "2002-"
+    },
+    {
+      "make": "KIA",
+      "model": "Opirus (GH)",
+      "engine": "3.5 V6 G6CU",
+      "year": "2003-"
+    },
+    {
+      "make": "KIA",
+      "model": "Sedona II (GQ)",
+      "engine": "3.5 V6 G6CU",
+      "year": "2002-"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero II (V43W, V23W)",
+      "engine": "3.0 V6 24V 6G72",
+      "year": "1997-1999"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero II (V23W, V43W)",
+      "engine": "3.0 V6 12V 6G72",
+      "year": "1990-1997"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero Sport I (K96W)",
+      "engine": "3.0 V6",
+      "year": "1998-2000"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero Sport I (K96W)",
+      "engine": "3.0 V6",
+      "year": "2000-"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero II Canvas Top (V23C)",
+      "engine": "3.0 V6 12V 6G72",
+      "year": "1990-1995"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero II Canvas Top (V23C)",
+      "engine": "3.0 V6 24V 6G72",
+      "year": "1994-2000"
+    }
+  ],
+  "cross_refs": [
+    "24450-35510",
+    "24450-35530",
+    "24450-39810",
+    "2445039810",
+    "24810-35510",
+    "24810-35520",
+    "24810-35530",
+    "24810-35500",
+    "24810-39810",
+    "MD140071",
+    "MD307487",
+    "MD151447",
+    "MD319022",
+    "ATB2345",
+    "ADC47613",
+    "26740",
+    "PSA-B021",
+    "PSAB021",
+    "KTB634",
+    "DKT-5538",
+    "ADC47308",
+    "K015446XS",
+    "J1115051",
+    "VKMA95613",
+    "KH 524",
+    "04.5394",
+    "5732070",
+    "N1115097",
+    "90926740"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "35"
+  },
+  "featured": false
+}

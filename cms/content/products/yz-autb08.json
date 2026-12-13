@@ -1,0 +1,101 @@
+{
+  "sku": "YZ-AUTB08",
+  "name": "YZ-AUTB08 Belt Tensioner for Audi",
+  "category": "tensioners",
+  "brand": "Audi",
+  "oe_numbers": [
+    "036109181A",
+    "036109181B"
+  ],
+  "application": "Audi",
+  "description": "For Audi Engine Belt Tensioner 036109181A 036109181b,",
+  "components": [],
+  "image": "assets/products/sharp-iEHpxyLUgFcq.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "A2 (8Z0)",
+      "engine": "1.4 / 1.6 FSI",
+      "year": "2000-2005"
+    },
+    {
+      "make": "Seat",
+      "model": "Ibiza III / IV",
+      "engine": "1.4 / 1.6",
+      "year": "1999-2009"
+    },
+    {
+      "make": "Seat",
+      "model": "Cordoba",
+      "engine": "1.4 / 1.6",
+      "year": "1999-2009"
+    },
+    {
+      "make": "Seat",
+      "model": "Leon",
+      "engine": "1.4 / 1.6",
+      "year": "1999-2006"
+    },
+    {
+      "make": "Skoda",
+      "model": "Fabia",
+      "engine": "1.4 / 1.6",
+      "year": "1999-2014"
+    },
+    {
+      "make": "Skoda",
+      "model": "Octavia I (Tour)",
+      "engine": "1.4 / 1.6",
+      "year": "1997-2010"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Bora (1J2)",
+      "engine": "1.4 16V / 1.6 / 1.6 FSI",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf IV (1J1)",
+      "engine": "1.4 16V / 1.6 / 1.6 FSI",
+      "year": "1997-2006"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf V (1K1)",
+      "engine": "1.4 16V",
+      "year": "2003-2009"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Polo (6N1/6N2/9N)",
+      "engine": "1.4 16V / 1.6 16V GTI",
+      "year": "1999-2010"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "New Beetle (9C1/1C1)",
+      "engine": "1.4",
+      "year": "1998-2010"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Lupo (6X1/6E1)",
+      "engine": "1.4 16V / 1.4 FSI / 1.6 GTI",
+      "year": "1998-2005"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "SKF VKM 21121",
+    "Gates T42049",
+    "Gates T42234",
+    "INA 532 0185 10",
+    "Febi Bilstein 21766",
+    "RUVILLE 55458",
+    "DAYCO ATB2292",
+    "SNR GE357.24",
+    "SWAG 30 92 1766",
+    "CAFFARO 337-95"
+  ]
+}

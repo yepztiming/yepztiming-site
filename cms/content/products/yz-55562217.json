@@ -1,0 +1,209 @@
+{
+  "sku": "YZ-55562217",
+  "name": "55562217 Timing Belt Tensioner Pulley for Opel Astra G, Zafira A, Vectra C, Signum",
+  "category": "tensioners",
+  "brand": "Opel",
+  "oe_numbers": [
+    "55562217",
+    "55570289"
+  ],
+  "application": "Astra G, Zafira A, Vectra C, Signum",
+  "description": "OE-grade timing belt tensioner pulley for Opel, Chevrolet, Fiat and Alfa Romeo 1.4L-1.8L engines, replacing 55562217 / 55570289. Fits Astra, Zafira, Insignia, Cruze and Alfa 159 models with a 66 mm outer diameter and 29 mm width for long-lasting, precise belt tension. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Astra G (T98)",
+      "engine": "1.6 16V",
+      "year": "1998-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Estate (T98)",
+      "engine": "1.6 16V",
+      "year": "1998-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Classic",
+      "engine": "1.6 16V",
+      "year": "2006-"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H (A04)",
+      "engine": "1.6 / 1.8 / 1.6 Turbo",
+      "year": "2004-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H Estate (L35)",
+      "engine": "1.6 / 1.8",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H GTC (L08)",
+      "engine": "1.6 Turbo",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra J (P10)",
+      "engine": "1.6 / 1.6 Turbo",
+      "year": "2009-2015"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira A (T98)",
+      "engine": "1.6 16V",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira B (A05)",
+      "engine": "1.6 / 1.8 / 1.6 CNG Turbo",
+      "year": "2005-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra C (Z02)",
+      "engine": "1.6 / 1.8",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Signum (Z03)",
+      "engine": "1.8",
+      "year": "2003-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Meriva A (X03)",
+      "engine": "1.6 / 1.6 Turbo",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Corsa D (S07)",
+      "engine": "1.6 Turbo",
+      "year": "2006-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Insignia A (G09)",
+      "engine": "1.6 / 1.8 / 1.6 Turbo",
+      "year": "2008-2017"
+    },
+    {
+      "make": "Opel",
+      "model": "Mokka / Mokka X (J13)",
+      "engine": "1.6",
+      "year": "2012-2019"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze (J300)",
+      "engine": "1.6 / 1.8",
+      "year": "2009-2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze Hatchback (J305)",
+      "engine": "1.6 / 1.8",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Orlando (J309)",
+      "engine": "1.8",
+      "year": "2010-2015"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo (T300)",
+      "engine": "1.6",
+      "year": "2011-2015"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trax",
+      "engine": "1.6 / 1.8",
+      "year": "2012-"
+    },
+    {
+      "make": "Fiat",
+      "model": "Croma (194_)",
+      "engine": "1.8 16V",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Fiat",
+      "model": "Stilo",
+      "engine": "1.6 16V",
+      "year": "2005-2006"
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "159 (939_)",
+      "engine": "1.8 MPI / 1.8 TBi",
+      "year": "2005-2012"
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "159 Sportwagon (939_)",
+      "engine": "1.8 MPI / 1.8 TBi",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Kalos (KLAS)",
+      "engine": "1.4 16V",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Saab",
+      "model": "9-5 (YS3G)",
+      "engine": "1.6 Turbo",
+      "year": "2010-2012"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Astra Mk V (H)",
+      "engine": "1.6i 16V",
+      "year": "2004-2009"
+    }
+  ],
+  "cross_refs": [
+    "55560082",
+    "55574864",
+    "55562218",
+    "55555653",
+    "55570290",
+    "24447794",
+    "5636130",
+    "5636131",
+    "5636451",
+    "5636469",
+    "5636486",
+    "5636725",
+    "636160",
+    "636929",
+    "055562217",
+    "055570289",
+    "T43143",
+    "VKM15260",
+    "FEBI 27792",
+    "ADBP760099",
+    "ATB2506",
+    "V55351",
+    "QTT1148",
+    "GE353.15"
+  ],
+  "specs": {
+    "outer_diameter_mm": "66",
+    "width_mm": "29"
+  },
+  "featured": false
+}

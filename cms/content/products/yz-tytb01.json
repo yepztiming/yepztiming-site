@@ -1,0 +1,23 @@
+{
+  "sku": "YZ-TYTB01",
+  "name": "YZ-TYTB01 Belt Tensioner for Toyota",
+  "category": "tensioners",
+  "brand": "Toyota",
+  "oe_numbers": [],
+  "application": "Toyota",
+  "description": "Gate's T38216 for Toyota Belt Tensioner,",
+  "components": [],
+  "image": "assets/products/sharp-LxZpzberrFkw.webp",
+  "fitment": [
+    {
+      "make": "Toyota",
+      "model": "Toyota",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "T38216"
+  ]
+}

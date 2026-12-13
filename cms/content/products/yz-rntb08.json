@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-RNTB08",
+  "name": "YZ-RNTB08 Belt Tensioner for Renault",
+  "category": "tensioners",
+  "brand": "Renault",
+  "oe_numbers": [
+    "8200211784",
+    "531036110",
+    "7700273277",
+    "8200102612"
+  ],
+  "application": "Renault Megane I",
+  "description": "Vkm16001, 531036110, 7700273277, 8200102612,",
+  "components": [],
+  "image": "assets/products/mic-wFytasBcyvYL.webp",
+  "fitment": [
+    {
+      "make": "Renault",
+      "model": "Renault Megane I",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM16001"
+  ]
+}

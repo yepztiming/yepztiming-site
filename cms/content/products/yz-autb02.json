@@ -1,0 +1,27 @@
+{
+  "sku": "YZ-AUTB02",
+  "name": "YZ-AUTB02 Belt Tensioner for Audi",
+  "category": "tensioners",
+  "brand": "Audi",
+  "oe_numbers": [
+    "038109244J",
+    "532034910",
+    "2M216K297AA"
+  ],
+  "application": "Audi A3",
+  "description": "Vkm21147, 532034910, 2m216K297AA,",
+  "components": [],
+  "image": "assets/products/mic-QwnTZFeblyYo.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "Audi A3",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM21147"
+  ]
+}

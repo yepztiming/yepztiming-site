@@ -1,0 +1,136 @@
+{
+  "sku": "YZ-2441002510",
+  "name": "24410-02510 Timing Belt Tensioner Pulley for Hyundai Atos, Atoz / Click, Santro I, i10",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "24410-02510",
+    "24410-02550"
+  ],
+  "application": "Atos, Atoz / Click, Santro I, i10",
+  "description": "Timing belt tensioner pulley (57 mm OD, 27 mm width) for Hyundai Atos, Santro, i10 and Getz and KIA Picanto 1.0 / 1.1 petrol engines. Replaces OE 24410-02510 / 24410-02550 / 24410-02750, matching SNR GT384.02, SKF VKM75621 and Febi 24543. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Atos (MX)",
+      "engine": "1.1 G4HG",
+      "year": "1999-2013"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Atos (MX)",
+      "engine": "1.0",
+      "year": "1998-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Atos Hatchback",
+      "engine": "1.1",
+      "year": "1998-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Atoz / Click",
+      "engine": "1.1",
+      "year": "1998-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santro I (MX)",
+      "engine": "1.1",
+      "year": "1998-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santro II (AH2)",
+      "engine": "1.1",
+      "year": "2003-2011"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i10 (PA)",
+      "engine": "1.1 G4HG",
+      "year": "2007-2013"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i10 (PA)",
+      "engine": "1.0",
+      "year": "2007-2013"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i10 Hatchback",
+      "engine": "1.0 LPG",
+      "year": "2007-2013"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Getz (TB)",
+      "engine": "1.1",
+      "year": "2002-2009"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Getz (TB)",
+      "engine": "1.0",
+      "year": "2002-2009"
+    },
+    {
+      "make": "KIA",
+      "model": "Picanto I (SA)",
+      "engine": "1.1 G4HG",
+      "year": "2004-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Picanto I (SA)",
+      "engine": "1.0",
+      "year": "2004-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Picanto II (TA)",
+      "engine": "1.0",
+      "year": "2011-2017"
+    },
+    {
+      "make": "KIA",
+      "model": "Picanto II (TA)",
+      "engine": "1.1",
+      "year": "2011-2017"
+    }
+  ],
+  "cross_refs": [
+    "24410-02750",
+    "2441002510",
+    "2441002550",
+    "2441002750",
+    "VKM75621",
+    "GT384.02",
+    "ADG07621",
+    "V58410",
+    "T41241",
+    "GT10240",
+    "J1140502",
+    "HTG288",
+    "58410",
+    "531 0653 20",
+    "531065320",
+    "24543",
+    "ATB2366",
+    "T9404",
+    "BE-H08",
+    "QTT1084",
+    "S964",
+    "13HY002",
+    "V52-0218"
+  ],
+  "specs": {
+    "outer_diameter_mm": "57",
+    "width_mm": "27"
+  },
+  "featured": false
+}

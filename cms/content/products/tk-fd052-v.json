@@ -1,0 +1,73 @@
+{
+  "sku": "TK-FD052-V",
+  "name": "TK-FD052-V Timing Chain Kit for Ford",
+  "category": "timing-chain-kits",
+  "brand": "Ford",
+  "oe_numbers": [
+    "3R2Z-6A257-DA",
+    "3L3Z-6279-DA",
+    "XL1Z-6L266-AA",
+    "1L3Z-6L266-AA",
+    "F85Z-6K255-AA",
+    "4L3Z-6M256-AA",
+    "F85Z-6M274-AA",
+    "2L1Z-6K297-AA",
+    "XL3Z-6306-AA",
+    "XW4Z-6700-AA",
+    "5L3Z-6268-A",
+    "3L3Z-6020-DA"
+  ],
+  "application": "Ford",
+  "description": "TK-FD052-V Timing Chain Kit for FORD F-350 offered by China manufacturer YepzTiming. Buy TK-FD052-V Timing Chain Kit for FORD F-350 directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CAM PHASER(VVT)",
+    "CRANK SPROCKET(S-869)",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-fd052-v.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "",
+      "engine": "5.4-L,M,Z,3(330)V8",
+      "year": ""
+    },
+    {
+      "make": "Ford",
+      "model": "F-350 Super Duty",
+      "engine": "5.4L 330Cu.V8 GAS SOHC",
+      "year": "08-10"
+    },
+    {
+      "make": "Ford",
+      "model": "F-250 Super Duty",
+      "engine": "5.4L 330 Cu.V8 GAS SOHC",
+      "year": "08-10"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "engine": "5.4L 330 Cu.V8 GAS SOHC",
+      "year": "08-10"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "engine": "5.4L 330 Cu.V8 GAS SOHC",
+      "year": "08-14"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Cloyes S869",
+    "Cloyes C391",
+    "Cloyes 9-5397",
+    "Cloyes 9-5396",
+    "Cloyes 9-5431",
+    "Cloyes 9-5430",
+    "Cloyes 9-5433",
+    "Cloyes 9-5432"
+  ]
+}

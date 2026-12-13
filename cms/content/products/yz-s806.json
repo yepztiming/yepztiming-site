@@ -1,0 +1,115 @@
+{
+  "sku": "YZ-S806",
+  "name": "S806 Camshaft Sprocket for Chevrolet - C2500, C2500 Suburban, C3500",
+  "category": "pulleys",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "GM 12551401"
+  ],
+  "cross_refs": [
+    "Cloyes S806T",
+    "Cloyes C-3213"
+  ],
+  "application": "C2500, C2500 Suburban, C3500",
+  "description": "Cloyes S806 / S806T engine timing camshaft sprocket for 1996-1999 Chevrolet and GMC C/K truck and van V8 applications. Heat-treated 38-tooth steel cam gear with a 6.25 in outside diameter, replacing GM OE 12551401. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "38",
+    "material": "Steel",
+    "outside_diameter_in": "6.25"
+  },
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "C2500",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "C2500 Suburban",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "C3500",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "C3500HD",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Express 3500",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "K2500",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "K2500 Suburban",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "K3500",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "P30",
+      "engine": "V8",
+      "year": "1996-1999"
+    },
+    {
+      "make": "GMC",
+      "model": "C2500",
+      "engine": "V8",
+      "year": "1996-1998"
+    },
+    {
+      "make": "GMC",
+      "model": "C3500",
+      "engine": "V8",
+      "year": "1996-1998"
+    },
+    {
+      "make": "GMC",
+      "model": "K2500",
+      "engine": "V8",
+      "year": "1996-1998"
+    },
+    {
+      "make": "GMC",
+      "model": "K3500",
+      "engine": "V8",
+      "year": "1996-1998"
+    },
+    {
+      "make": "GMC",
+      "model": "Savana 3500",
+      "engine": "V8",
+      "year": "1996-1998"
+    },
+    {
+      "make": "GMC",
+      "model": "P3500",
+      "engine": "V8",
+      "year": "1996-1998"
+    }
+  ],
+  "featured": false
+}

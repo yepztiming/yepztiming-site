@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-FTTB01",
+  "name": "YZ-FTTB01 Belt Tensioner for FIAT",
+  "category": "tensioners",
+  "brand": "FIAT",
+  "oe_numbers": [
+    "55183497",
+    "531077810",
+    "55233759",
+    "9S516K255AA"
+  ],
+  "application": "FIAT Idea",
+  "description": "Vkm12206, 531077810, 55233759, 9s516K255AA,",
+  "components": [],
+  "image": "assets/products/mic-FONfgHTEZvRh.webp",
+  "fitment": [
+    {
+      "make": "FIAT",
+      "model": "FIAT Idea",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM12206"
+  ]
+}

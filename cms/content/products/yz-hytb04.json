@@ -1,0 +1,25 @@
+{
+  "sku": "YZ-HYTB04",
+  "name": "YZ-HYTB04 Belt Tensioner for Hyundai",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2441023050"
+  ],
+  "application": "Hyundai Trajet",
+  "description": "Belt Tensioner for Hyundai Hyundai. Aftermarket replacement part, factory-direct supply.",
+  "components": [],
+  "image": "assets/products/mic-TFsaYxiVCSRw.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Hyundai Trajet",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM75636"
+  ]
+}

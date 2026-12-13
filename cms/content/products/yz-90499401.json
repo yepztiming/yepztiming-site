@@ -1,0 +1,211 @@
+{
+  "sku": "YZ-90499401",
+  "name": "90499401 Timing Belt Tensioner Pulley for Opel Vectra A Hatchback, Kadett E, Meriva, Corsa D Hatchback",
+  "category": "tensioners",
+  "brand": "Opel",
+  "oe_numbers": [
+    "90499401",
+    "9202478"
+  ],
+  "application": "Vectra A Hatchback, Kadett E, Meriva, Corsa D Hatchback",
+  "description": "Timing belt tensioner pulley for Opel, Vauxhall, Daewoo and Chevrolet models, cross-referencing OE 90499401 and 9202478. 59 mm outer diameter, 19 mm width, automatic actuation with fastening material. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (88_, 89_)",
+      "engine": "1.6 S (16 SV)",
+      "year": "1988-1993"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (88_, 89_)",
+      "engine": "1.6 i Cat (C 16 NZ2)",
+      "year": "1988-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A (86_, 87_)",
+      "engine": "1.6 i (X 16 SZ)",
+      "year": "1993-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A (86_, 87_)",
+      "engine": "1.6 i (E 16 NZ)",
+      "year": "1988-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (88_, 89_)",
+      "engine": "1.6 i (X 16 SZ)",
+      "year": "1993-1995"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B (36_)",
+      "engine": "1.6 i (X 16 SZR)",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Hatchback (38_)",
+      "engine": "1.6 i (X 16 SZR)",
+      "year": "1995-2003"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Wagon (J96)",
+      "engine": "1.6 i (X 16 SZR)",
+      "year": "1996-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A (86_, 87_)",
+      "engine": "1.6 (16 SV)",
+      "year": "1988-1993"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A (86_, 87_)",
+      "engine": "1.4 S (14 NV)",
+      "year": "1988-1992"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (88_, 89_)",
+      "engine": "1.4 S (14 NV)",
+      "year": "1988-1992"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E (39_, 49_)",
+      "engine": "1.6 S (16 SV)",
+      "year": "1986-1991"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Hatchback (33_, 34_, 43_, 44_)",
+      "engine": "1.6 i Cat (C 16 NZ)",
+      "year": "1986-1991"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Cabrio (43B_)",
+      "engine": "1.6 i Cat (C 16 NZ)",
+      "year": "1987-1993"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Wagon (35_, 36_, 45_, 46_)",
+      "engine": "1.6 i Cat (C 16 NZ)",
+      "year": "1986-1991"
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett E Combo (38_, 48_)",
+      "engine": "1.6 i (C 16 NZ)",
+      "year": "1991-1994"
+    },
+    {
+      "make": "Opel",
+      "model": "Meriva (X03)",
+      "engine": "1.6 (Z 16 SE)",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Corsa D (S07) Hatchback",
+      "engine": "1.4 (Z 14 XEP)",
+      "year": "2006-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra A Hatchback (F68, M68)",
+      "engine": "2.0 i (20 NE)",
+      "year": "1988-1990"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Hatchback (F68)",
+      "engine": "1.8 i 16V",
+      "year": "1995-2000"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra B Estate (F35)",
+      "engine": "1.8 i 16V",
+      "year": "1996-2000"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Lanos / Sens (KLAT)",
+      "engine": "1.5 (A15SMS)",
+      "year": "1997-"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Lanos / Sens Sedan (KLAT)",
+      "engine": "1.3 (A14SMS)",
+      "year": "1997-"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Kalos (KLAS)",
+      "engine": "1.4 (F14S3)",
+      "year": "2002-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Kalos",
+      "engine": "1.4 (F14S3)",
+      "year": "2005-2008"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lanos Sedan",
+      "engine": "1.5 (A15SMS)",
+      "year": "2005-"
+    },
+    {
+      "make": "ZAZ",
+      "model": "Sens / Chance Hatchback",
+      "engine": "1.5 (A15SM)",
+      "year": "2004-"
+    }
+  ],
+  "cross_refs": [
+    "90353176",
+    "11092971",
+    "20 00 012",
+    "56 36 721",
+    "56 36 722",
+    "6 36 734",
+    "6 36 740",
+    "6 36 748",
+    "6 36 749",
+    "9117695",
+    "90570525",
+    "9192178",
+    "09202478",
+    "90202478",
+    "ATB2201",
+    "T43038",
+    "VKM 15121",
+    "QTT198",
+    "HTG55",
+    "GT353.11",
+    "ADG07315",
+    "F-232482",
+    "A5054",
+    "R0080",
+    "201 214",
+    "DTE-1001"
+  ],
+  "specs": {
+    "outer_diameter_mm": "59",
+    "width_mm": "19"
+  },
+  "featured": false
+}

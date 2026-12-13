@@ -1,0 +1,95 @@
+{
+  "sku": "YZ-8943648160",
+  "name": "8943648160 Timing Belt Tensioner Pulley for Isuzu Trooper II Closed Off-Road Vehicle, Frontier Closed Off-Road Vehicle, KB Pickup, Monterey A",
+  "category": "tensioners",
+  "brand": "Isuzu",
+  "oe_numbers": [
+    "8943648160",
+    "8943648161",
+    "8971160020"
+  ],
+  "application": "Trooper II Closed Off-Road Vehicle, Frontier Closed Off-Road Vehicle, KB Pickup, Monterey A",
+  "description": "OE 8943648160 / 8943648161 / 8971160020 is a 60 mm x 36 mm timing belt tensioner pulley for Isuzu's 3.2L 6VD1 V6, found in Trooper II, Frontier and KB pickups. The same part is catalogued for Honda and Subaru and sold as Opel/Vauxhall Monterey, with aftermarket references ADZ97603, DTE-3504 and INA 531053420. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Isuzu",
+      "model": "Trooper II (UB) Closed Off-Road Vehicle",
+      "engine": "3.2 6VD1 (SOHC), 130 kW/177 hp",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Trooper II (UB) Open Off-Road Vehicle",
+      "engine": "3.2 6VD1 (SOHC), 130 kW/177 hp",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Frontier Closed Off-Road Vehicle",
+      "engine": "3.2 D 2566 MK/280 / MKF/280, 130 kW/177 hp",
+      "year": "1997-2002"
+    },
+    {
+      "make": "Isuzu",
+      "model": "Frontier Closed Off-Road Vehicle",
+      "engine": "3.2 4x4 D 2566 MKF/280, 130 kW/177 hp",
+      "year": "1997-2002"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "3.2 KB320, 132 kW/180 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Isuzu",
+      "model": "KB Pickup",
+      "engine": "3.2 KB320 4WD, 132 kW/180 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Opel",
+      "model": "Monterey A (M92)",
+      "engine": "3.2 (UBS25D, UBS25G), 130 kW/177 hp",
+      "year": "1991-1994"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Monterey Mk1 (M92)",
+      "engine": "3.2, 130 kW/177 hp",
+      "year": "1992-1998"
+    }
+  ],
+  "cross_refs": [
+    "8971160020",
+    "0636736",
+    "636721",
+    "636736",
+    "97116002",
+    "094364816",
+    "94364816",
+    "ADZ97603",
+    "531053420",
+    "DTE-3504",
+    "ATB2372",
+    "GT90110",
+    "J1149004",
+    "I113U06",
+    "QTT1107",
+    "55347",
+    "541597",
+    "GT35335",
+    "40R9005-JPN",
+    "40R9006-JPN",
+    "T4597",
+    "10267",
+    "03.396"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "36"
+  },
+  "featured": false
+}

@@ -1,0 +1,221 @@
+{
+  "sku": "YZ-B66012700A",
+  "name": "B660-12-700A Timing Belt Tensioner Pulley for Mazda 323 III Hatchback, MX-5 II, Carens I MPV, Rio I Saloon",
+  "category": "tensioners",
+  "brand": "Mazda",
+  "oe_numbers": [
+    "B660-12-700A",
+    "B660-12-700B"
+  ],
+  "application": "323 III Hatchback, MX-5 II, Carens I MPV, Rio I Saloon",
+  "description": "Timing belt tensioner pulley matching Mazda OE B660-12-700A and B660-12-700B, also cross-referenced to Kia 0K937-12-700A. Fits Mazda 323 and MX-5 as well as Kia Carens, Rio and Shuma; 52 mm outer diameter, 25 mm width. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Mazda",
+      "model": "323 III Hatchback (BF)",
+      "engine": "1.6 GT Turbo 4WD (BF2)",
+      "year": "1987-1991"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 P V (BA)",
+      "engine": "1.5 16V",
+      "year": "1996-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S IV (BG)",
+      "engine": "1.8 16V GT (BG8P)",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S IV (BG)",
+      "engine": "1.8 16V Turbo 4WD (BG8R)",
+      "year": "1991-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG)",
+      "engine": "1.8 (BG8S)",
+      "year": "1989-1993"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 III Hatchback (BF)",
+      "engine": "1.6 4WD (BFMR)",
+      "year": "1986-1987"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S V (BA)",
+      "engine": "1.5 16V",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI Saloon (BJ)",
+      "engine": "1.6 (BJ12)",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI Saloon (BJ)",
+      "engine": "1.6 (BJ10M)",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 III Saloon (BF)",
+      "engine": "1.6 GT Turbo (BFMP)",
+      "year": "1985-1991"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG8S)",
+      "engine": "1.8 16V 4WD",
+      "year": "1991-1993"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F IV (BG)",
+      "engine": "1.8 16V (BG8S, BG8P)",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F VI Hatchback (BJ)",
+      "engine": "1.6 (BJ10M)",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S V (BA11)",
+      "engine": "1.5 16V",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S V (BA11)",
+      "engine": "1.8 16V",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 III Hatchback (BF1)",
+      "engine": "1.6 GT Turbo",
+      "year": "1985-1993"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F V (BA8P)",
+      "engine": "1.8 16V",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG8S)",
+      "engine": "1.8 16V GT",
+      "year": "1989-1993"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG8S)",
+      "engine": "1.8 16V Turbo 4WD",
+      "year": "1990-1992"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C V (BA11)",
+      "engine": "1.5 16V",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F V (BA11)",
+      "engine": "1.5 16V",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5 II (NB8C)",
+      "engine": "1.8 16V",
+      "year": "2000-2005"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5 I (NA8C)",
+      "engine": "1.8",
+      "year": "1993-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5 II (NB)",
+      "engine": "1.8 i Turbo",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5 I (NA6C)",
+      "engine": "1.6",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Kia",
+      "model": "Carens I MPV (FC, FJ)",
+      "engine": "1.6",
+      "year": "2002-2006"
+    },
+    {
+      "make": "Kia",
+      "model": "Rio I Saloon (DC)",
+      "engine": "1.5 16V",
+      "year": "2000-2005"
+    },
+    {
+      "make": "Kia",
+      "model": "Shuma II Saloon (FB)",
+      "engine": "1.6",
+      "year": "2001-2004"
+    }
+  ],
+  "cross_refs": [
+    "B660-12-700",
+    "B660-12-700C",
+    "B660-12-700D",
+    "B660-12-700E",
+    "B660-12-700F",
+    "B66012700A",
+    "B66012700B",
+    "B66012700C",
+    "B66012700D",
+    "B66012700E",
+    "B66012700F",
+    "0K937-12-700A",
+    "0K938-12-700",
+    "24410-2X700",
+    "24410-2X701",
+    "9YJ6K254A",
+    "B597-12-205",
+    "B6S7-12-205A",
+    "B6S7-12-205B",
+    "QTT332",
+    "ADM57603",
+    "17492",
+    "T9420",
+    "2287-RIO",
+    "531010620",
+    "ATB2123",
+    "T41031",
+    "VKM 74201",
+    "57002",
+    "0-N069"
+  ],
+  "specs": {
+    "outer_diameter_mm": "52",
+    "width_mm": "25"
+  },
+  "featured": false
+}

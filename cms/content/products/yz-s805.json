@@ -1,0 +1,68 @@
+{
+  "sku": "YZ-S805",
+  "name": "S805 Crankshaft Sprocket for Chevrolet - Skylark, Cavalier, Malibu",
+  "category": "pulleys",
+  "brand": "Chevrolet",
+  "oe_numbers": [],
+  "cross_refs": [
+    "Cloyes 9-0390S",
+    "Cloyes 9-0390SA",
+    "Cloyes C-3204"
+  ],
+  "application": "Skylark, Cavalier, Malibu",
+  "description": "Cloyes S805 stock replacement engine timing crankshaft sprocket for GM 2.4L L4 engines. Precision-tooled 19-tooth metal crank gear with exact bore and timing index, supplied in Cloyes timing kits 9-0390S and C-3204. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "19",
+    "material": "Steel",
+    "engine": "2.4L L4",
+    "outside_diameter_in": "2.24",
+    "inside_diameter_mm": "33.02"
+  },
+  "fitment": [
+    {
+      "make": "Buick",
+      "model": "Skylark",
+      "engine": "2.4L L4",
+      "year": "1996-1998"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cavalier",
+      "engine": "2.4L L4",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "engine": "2.4L L4",
+      "year": "1997-1999"
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Achieva",
+      "engine": "2.4L L4",
+      "year": "1996-1998"
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Alero",
+      "engine": "2.4L L4",
+      "year": "1999-2001"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Grand Am",
+      "engine": "2.4L L4",
+      "year": "1996-2001"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Sunfire",
+      "engine": "2.4L L4",
+      "year": "1996-2002"
+    }
+  ],
+  "featured": false
+}

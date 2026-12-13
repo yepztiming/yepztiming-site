@@ -1,0 +1,69 @@
+{
+  "sku": "TK-OP022",
+  "name": "TK-OP022 Timing Chain Kit for Opel / Vauxhall",
+  "category": "timing-chain-kits",
+  "brand": "Opel / Vauxhall",
+  "oe_numbers": [
+    "95528474",
+    "12660118",
+    "12636525",
+    "12636526",
+    "12636527",
+    "12636530",
+    "12655753",
+    "12664050",
+    "12666025",
+    "12636522",
+    "12636523"
+  ],
+  "application": "OPEL ADAM",
+  "description": "TK-OP022 Timing Chain Kit for OPEL&VAUXHALL ADAM offered by China manufacturer YepzTiming. Buy TK-OP022 Timing Chain Kit for OPEL&VAUXHALL ADAM directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CRANK SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-op022.webp",
+  "fitment": [
+    {
+      "make": "Opel&Vauxhall",
+      "model": "OPEL ADAM",
+      "engine": "1.0L 999cc B10XFL",
+      "year": "14-"
+    },
+    {
+      "make": "Opel&Vauxhall",
+      "model": "OPEL ASTRA",
+      "engine": "1.4L 1399cc B14XNT",
+      "year": "17-"
+    },
+    {
+      "make": "Opel&Vauxhall",
+      "model": "OPEL INSIGNIA",
+      "engine": "1.5L 1490cc B15SFT",
+      "year": "17-"
+    },
+    {
+      "make": "Opel&Vauxhall",
+      "model": "OPEL MOKKA",
+      "engine": "1.4L 1399cc B14XFT",
+      "year": "16-"
+    },
+    {
+      "make": "Opel&Vauxhall",
+      "model": "GM",
+      "engine": "1.4/1.0L New",
+      "year": "17-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "FAI AutoParts TCK336VVT",
+    "BGA TC6504FK",
+    "KAMOKA 7001638",
+    "PartsTec PTA114-0411",
+    "VAICO V40-10009",
+    "Apex ATCK336VVT"
+  ]
+}

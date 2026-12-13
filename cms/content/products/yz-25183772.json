@@ -1,0 +1,168 @@
+{
+  "sku": "YZ-25183772",
+  "name": "25183772 Timing Belt Tensioner Pulley for Chevrolet Aveo / Kalos Hatchback, Cruze Hatchback, Lacetti, Nubira Estate",
+  "category": "tensioners",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "25183772",
+    "96350550"
+  ],
+  "application": "Aveo / Kalos Hatchback, Cruze Hatchback, Lacetti, Nubira Estate",
+  "description": "Reliable timing belt tensioner pulley for Chevrolet and Daewoo 1.4L to 1.8L engines, cross-referencing OE 25183772 / 96350550. Designed for Aveo, Kalos, Lacetti, Nubira and Rezzo applications with a 60 mm outer diameter and 29 mm width. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "Aveo / Kalos Hatchback (T200)",
+      "engine": "1.4 16V",
+      "year": "2003-2008"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo / Kalos Saloon (T250, T255)",
+      "engine": "1.4",
+      "year": "2005-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo / Kalos Saloon (T200)",
+      "engine": "1.4",
+      "year": "2003-2008"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo / Kalos Hatchback (T250, T255)",
+      "engine": "1.4 16V",
+      "year": "2006-2008"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze Hatchback (J305)",
+      "engine": "1.6",
+      "year": "2012-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti (J200)",
+      "engine": "1.4 16V",
+      "year": "2005-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti (J200)",
+      "engine": "1.6",
+      "year": "2005-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Estate (J200)",
+      "engine": "1.6",
+      "year": "2005-"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Saloon (J200)",
+      "engine": "1.6",
+      "year": "2005-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Saloon (J200)",
+      "engine": "1.4",
+      "year": "2005-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Estate",
+      "engine": "1.6",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Saloon",
+      "engine": "1.4",
+      "year": "2006-2008"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Saloon",
+      "engine": "1.6",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Saloon",
+      "engine": "1.4",
+      "year": "2005-2007"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Rezzo MPV (U100)",
+      "engine": "1.6",
+      "year": "2005-"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Kalos (T200)",
+      "engine": "1.4 16V",
+      "year": "2003-2008"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Lanos",
+      "engine": "1.5 16V",
+      "year": "1997-2008"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Espero (KLEJ)",
+      "engine": "1.5 16V",
+      "year": "1993-1999"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Nexia (Kletn)",
+      "engine": "1.5 16V",
+      "year": "1995-2008"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Nubira Saloon (J100)",
+      "engine": "1.6 16V",
+      "year": "1997-2003"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Tacuma / Rezzo (KLAU)",
+      "engine": "1.6",
+      "year": "2000-2007"
+    }
+  ],
+  "cross_refs": [
+    "5094008601",
+    "AIRTEX TP-0032",
+    "CONTINENTAL CTAM V59002",
+    "DAYCO ATB2220",
+    "FEBI BILSTEIN 17460",
+    "GATES T43039",
+    "HERTH+BUSS JAKOPARTS J1140900",
+    "HUTCHINSON HTG 261",
+    "KAVO PARTS DTE-1002",
+    "QUINTON HAZELL QTT522",
+    "SKF VKM 70000",
+    "SNR GT353.22",
+    "Schaeffler INA 531 0213 30",
+    "INA F-237801",
+    "KG KR-113093T",
+    "DNT TBT309",
+    "MY_NOTA42003",
+    "13DW001",
+    "54-0102"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "29"
+  },
+  "featured": false
+}

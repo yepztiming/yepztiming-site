@@ -1,0 +1,84 @@
+{
+  "sku": "YZ-T41239",
+  "name": "T41239 Timing Belt Idler Pulley for Subaru - Impreza, Forester, Legacy",
+  "category": "pulleys",
+  "brand": "Subaru",
+  "oe_numbers": [
+    "Subaru 13073AA230",
+    "Subaru 13073AA220",
+    "Saab 32005549"
+  ],
+  "cross_refs": [
+    "Beck/Arnley 024-1428",
+    "Dayco 85521",
+    "GMB 460-3265",
+    "ACDelco T41239",
+    "Carquest T41239",
+    "NAPA Belts/Hose T41239",
+    "INA 532 0403 20",
+    "SKF VKM 88008",
+    "SPIDAN 69116",
+    "HUTCHINSON HEG 450"
+  ],
+  "application": "Impreza, Forester, Legacy",
+  "description": "Gates PowerGrip right-hand cam timing belt idler pulley for Subaru EJ20 2.0L and EJ25 2.5L interference engines. Steel, smooth/backside, non-flanged 31 mm pulley replacing OE 13073AA230 / 13073AA220. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "outer_diameter_mm": "31",
+    "inner_diameter_mm": "8",
+    "width_mm": "34",
+    "material": "Steel"
+  },
+  "fitment": [
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "engine": "2.0L/2.5L H4",
+      "year": "2003-2014"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "engine": "2.5L H4 Turbo",
+      "year": "2004-2013"
+    },
+    {
+      "make": "Subaru",
+      "model": "Legacy",
+      "engine": "2.5L H4 Turbo",
+      "year": "2005-2012"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "engine": "2.5L H4 Turbo",
+      "year": "2005-2009"
+    },
+    {
+      "make": "Subaru",
+      "model": "Baja",
+      "engine": "2.5L H4 Turbo",
+      "year": "2004-2006"
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX",
+      "engine": "2.5L H4 Turbo",
+      "year": "2012-2016"
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX STI",
+      "engine": "2.5L H4",
+      "year": "2013-2021"
+    },
+    {
+      "make": "Saab",
+      "model": "9-2X",
+      "engine": "2.0L H4 Turbo",
+      "year": "2005"
+    }
+  ],
+  "featured": false
+}

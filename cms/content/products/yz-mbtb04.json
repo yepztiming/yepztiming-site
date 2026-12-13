@@ -1,0 +1,26 @@
+{
+  "sku": "YZ-MBTB04",
+  "name": "YZ-MBTB04 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "534009910"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "For Mercedes-Benz Vkmcv51023 in a 534009910 Gate's T38567 Tensioner Lever, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-enjUfgRMCCcX.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "T38567",
+    "VKMCV51023"
+  ]
+}

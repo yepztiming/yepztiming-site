@@ -1,0 +1,199 @@
+{
+  "sku": "YZ-09240033",
+  "name": "09240033 Timing Belt Tensioner Pulley for Opel Astra G, Corsa C, Zafira A, Meriva",
+  "category": "tensioners",
+  "brand": "Opel",
+  "oe_numbers": [
+    "09240033",
+    "9240033",
+    "55352713",
+    "5636454"
+  ],
+  "application": "Astra G, Corsa C, Zafira A, Meriva",
+  "description": "Timing belt tensioner pulley for Opel, Vauxhall, Chevrolet and Saab 1.4-1.8L petrol engines. Direct replacement for OE 09240033, 9240033, 55352713 and 5636454, cross-referencing Hutchinson HTG112, SKF VKM 25156 and Gates T42122. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Astra G",
+      "engine": "1.6 16V",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G",
+      "engine": "1.8 16V",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra G Estate",
+      "engine": "1.8",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H",
+      "engine": "1.4 16V",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H",
+      "engine": "1.6 16V",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H",
+      "engine": "1.8",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H Caravan",
+      "engine": "1.6",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H TwinTop",
+      "engine": "1.8",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Corsa C",
+      "engine": "1.4 16V",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Opel",
+      "model": "Corsa C",
+      "engine": "1.8 16V",
+      "year": "2000-2009"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira A (F75)",
+      "engine": "1.6 16V",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira B",
+      "engine": "1.8",
+      "year": "2005-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Meriva",
+      "engine": "1.6 16V",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra C",
+      "engine": "1.6 16V",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra C",
+      "engine": "1.8",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra C Caravan",
+      "engine": "1.8",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Signum",
+      "engine": "1.8",
+      "year": "2003-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Combo C",
+      "engine": "1.6 16V",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Opel",
+      "model": "Tigra TwinTop",
+      "engine": "1.8",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Saab",
+      "model": "9-3 Saloon",
+      "engine": "1.8 i",
+      "year": "2004-2015"
+    },
+    {
+      "make": "Saab",
+      "model": "9-3 Estate",
+      "engine": "1.8 i",
+      "year": "2004-2015"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti (J200)",
+      "engine": "1.8",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Lacetti Saloon (J200)",
+      "engine": "1.8",
+      "year": "2005-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Estate",
+      "engine": "1.8",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nubira Saloon",
+      "engine": "1.8",
+      "year": "2005-2009"
+    },
+    {
+      "make": "Daewoo",
+      "model": "Lacetti Hatchback (KLAN)",
+      "engine": "1.8",
+      "year": "2004-"
+    }
+  ],
+  "cross_refs": [
+    "HTG112",
+    "500101",
+    "V55373",
+    "ATB2191",
+    "VKM 25156",
+    "GT30530",
+    "GT353.25",
+    "T42122",
+    "18181",
+    "GE208",
+    "MTT979",
+    "QTT979",
+    "PDI3117P",
+    "532 0180 20",
+    "532 0478 10",
+    "96413864",
+    "636420"
+  ],
+  "specs": {
+    "outer_diameter_mm": "52.5",
+    "width_mm": "26.5",
+    "inner_diameter_mm": "8"
+  },
+  "featured": false
+}

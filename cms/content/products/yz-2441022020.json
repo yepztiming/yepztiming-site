@@ -1,0 +1,175 @@
+{
+  "sku": "YZ-2441022020",
+  "name": "24410-22020 Timing Belt Tensioner Pulley for Hyundai Accent I, Elantra III, Lantra II, Coupe",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "24410-22020",
+    "24410-26000"
+  ],
+  "application": "Accent I, Elantra III, Lantra II, Coupe",
+  "description": "Timing belt tensioner pulley (60 mm OD, 28.5 mm width) for Hyundai Accent, Elantra, Coupe, Matrix and i30 plus KIA Rio and Cerato petrol engines. OE 24410-22020 / 24410-26000 cross-references to INA 531 0118 20, SKF VKM75006 and Blue Print ADG07605. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Accent I (X-3)",
+      "engine": "1.5 i 16V",
+      "year": "1994-2000"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent I (X-3)",
+      "engine": "1.3 i",
+      "year": "1994-2000"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent II (LC)",
+      "engine": "1.5 i 16V",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent II (LC)",
+      "engine": "1.6 16V",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent III (MC)",
+      "engine": "1.6 GLS",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent III Saloon (MC)",
+      "engine": "1.6 GLS",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra III (XD)",
+      "engine": "1.6 / 2.0",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra Saloon (XD)",
+      "engine": "2.0",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Lantra II (J-2)",
+      "engine": "2.0 16V",
+      "year": "1995-2000"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Coupe (RD)",
+      "engine": "1.6 i 16V",
+      "year": "1996-2002"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Coupe (GK)",
+      "engine": "2.0",
+      "year": "2001-2009"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Matrix (FC)",
+      "engine": "1.6",
+      "year": "2001-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Getz (TB)",
+      "engine": "1.5 i 16V",
+      "year": "2002-2005"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i30 Mk1 (FD)",
+      "engine": "1.6",
+      "year": "2007-2012"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Pony (X-2)",
+      "engine": "1.5 i",
+      "year": "1989-1995"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Pony / Excel Saloon (X-2)",
+      "engine": "1.5 i",
+      "year": "1989-1995"
+    },
+    {
+      "make": "Hyundai",
+      "model": "S Coupe (SLC)",
+      "engine": "1.5 i Turbo",
+      "year": "1990-1996"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio II (JB)",
+      "engine": "1.6 CVVT",
+      "year": "2005-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Rio II Saloon (JB)",
+      "engine": "1.4 16V",
+      "year": "2005-2011"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato (LD)",
+      "engine": "1.6",
+      "year": "2004-2009"
+    },
+    {
+      "make": "KIA",
+      "model": "Cerato Saloon (LD)",
+      "engine": "1.6",
+      "year": "2004-2009"
+    },
+    {
+      "make": "Proton",
+      "model": "400 (C9_S)",
+      "engine": "1.3 / 1.5",
+      "year": "1994-"
+    }
+  ],
+  "cross_refs": [
+    "24410-22000",
+    "2441022000",
+    "2441022020",
+    "2441026000",
+    "24410-22010",
+    "S2441026000",
+    "531 0118 20",
+    "531011820",
+    "VKM75006",
+    "GT10022",
+    "T41037",
+    "V58403",
+    "CR5120",
+    "ADG07605",
+    "ATB2438",
+    "130006T",
+    "ITB-6H01",
+    "NJC-0020-2",
+    "F904368V",
+    "VKMS95030"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "28.5"
+  },
+  "featured": false
+}

@@ -1,0 +1,9 @@
+# Netlify 部署配置（放在项目根目录）
+# 后台保存内容 → 触发 Git 提交 → Netlify 自动运行下面的命令 → 网站更新
+[build]
+  base = ""
+  command = "python cms/build.py && python unify_nav.py"
+  publish = "yepzparts-site"
+
+[build.environment]
+  PYTHON_VERSION = "3.11"

@@ -1,0 +1,109 @@
+{
+  "sku": "YZ-12556582",
+  "name": "12556582 Crankshaft Sprocket for Chevrolet - Corvette, Camaro, Avalanche",
+  "category": "pulleys",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "GM 12556582",
+    "ACDelco 12556582"
+  ],
+  "cross_refs": [
+    "Chevrolet Performance 12556582",
+    "INA 554 0165 10",
+    "GM 12552954",
+    "GM 12646386"
+  ],
+  "application": "Corvette, Camaro, Avalanche",
+  "description": "GM Genuine / ACDelco 12556582 engine timing crankshaft sprocket for LS1, LS6, LS2 and LS3 5.7L V8 engines. Genuine OE 22-tooth alloy steel crank gear for single-stage oil pump LS applications, also cataloged as Chevrolet Performance 12556582. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "22",
+    "material": "Alloy Steel",
+    "engine": "LS1/LS6 5.7L V8",
+    "outside_diameter_in": "2.72",
+    "inside_diameter_in": "1.49",
+    "thickness_in": "1.73"
+  },
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "engine": "5.7L V8",
+      "year": "1997-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "engine": "5.7L V8",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Avalanche",
+      "engine": "5.3L/6.0L V8",
+      "year": "2002-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Express 1500",
+      "engine": "5.3L V8",
+      "year": "2003-2020"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Express 2500",
+      "engine": "6.0L V8",
+      "year": "2003-2020"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "engine": "5.3L/6.0L V8",
+      "year": "2007-2013"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "engine": "5.3L/6.0L V8",
+      "year": "2007-2013"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Escalade",
+      "engine": "5.3L/6.0L/6.2L V8",
+      "year": "2002-2014"
+    },
+    {
+      "make": "Cadillac",
+      "model": "CTS",
+      "engine": "5.7L/6.0L/6.2L V8",
+      "year": "2004-2015"
+    },
+    {
+      "make": "Buick",
+      "model": "Rainier",
+      "engine": "5.3L V8",
+      "year": "2004-2007"
+    },
+    {
+      "make": "Buick",
+      "model": "LaCrosse",
+      "engine": "5.3L V8",
+      "year": "2008-2009"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "engine": "5.3L V8",
+      "year": "1999-2013"
+    },
+    {
+      "make": "GMC",
+      "model": "Yukon",
+      "engine": "5.3L/6.0L V8",
+      "year": "2000-2013"
+    }
+  ],
+  "featured": false
+}

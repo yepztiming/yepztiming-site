@@ -1,0 +1,68 @@
+{
+  "sku": "YZ-33004356",
+  "name": "33004356 Crankshaft Sprocket for Jeep - Wrangler TJ, Wrangler YJ, Cherokee XJ",
+  "category": "pulleys",
+  "brand": "Jeep",
+  "oe_numbers": [
+    "Jeep 33004356",
+    "Jeep 53020443"
+  ],
+  "cross_refs": [
+    "Cloyes S689",
+    "Omix 17452.19"
+  ],
+  "application": "Wrangler TJ, Wrangler YJ, Cherokee XJ",
+  "description": "Jeep 4.0L inline-six engine timing crankshaft sprocket for Cherokee XJ, Wrangler YJ/TJ and Grand Cherokee. 24-tooth steel crank gear matching OE 53020443 and Cloyes S689, listed against Jeep 33004356 in reference catalogs. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "24",
+    "material": "Steel",
+    "engine": "4.0L I6"
+  },
+  "fitment": [
+    {
+      "make": "Jeep",
+      "model": "Wrangler TJ",
+      "engine": "4.0L I6",
+      "year": "1997-2006"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler YJ",
+      "engine": "4.0L I6",
+      "year": "1987-1995"
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee XJ",
+      "engine": "4.0L I6",
+      "year": "1987-2001"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee WJ",
+      "engine": "4.0L I6",
+      "year": "1999-2004"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee ZJ",
+      "engine": "4.0L I6",
+      "year": "1993-1998"
+    },
+    {
+      "make": "Jeep",
+      "model": "Comanche",
+      "engine": "4.0L I6",
+      "year": "1987-1992"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "engine": "4.0L I6",
+      "year": "1987-1990"
+    }
+  ],
+  "featured": false
+}

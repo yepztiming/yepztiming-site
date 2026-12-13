@@ -1,0 +1,61 @@
+{
+  "sku": "YZ-1352122010",
+  "name": "1352122010 Crankshaft Sprocket for Toyota - Corolla, Starlet, Celica",
+  "category": "pulleys",
+  "brand": "Toyota",
+  "oe_numbers": [
+    "Toyota 13521-22010",
+    "Toyota 13521-0D010",
+    "Toyota 13521-0D020",
+    "Toyota 13521-22020"
+  ],
+  "cross_refs": [
+    "GEASCO 13521-22010"
+  ],
+  "application": "Corolla, Starlet, Celica",
+  "description": "Genuine Toyota crankshaft timing sprockets listed as 13521-22010 (manufacturer note N=18 teeth, for 1976-1979 Corolla and 1981-1982 Starlet) and 13521-0D010 (replaces 13521-0D020 / 13521-22020, for 1.8L Celica, Corolla, Matrix and MR2 Spyder 1998-2008). Verify the engine code before ordering, as the two numbers cover different engine families. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {
+    "teeth": "18"
+  },
+  "fitment": [
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "engine": "1.2L 2TC/3KC",
+      "year": "1976-1979"
+    },
+    {
+      "make": "Toyota",
+      "model": "Starlet",
+      "engine": "",
+      "year": "1981-1982"
+    },
+    {
+      "make": "Toyota",
+      "model": "Celica",
+      "engine": "1.8L 4-cyl VVT",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "engine": "1.8L 4-cyl",
+      "year": "1998-2008"
+    },
+    {
+      "make": "Toyota",
+      "model": "Matrix",
+      "engine": "1.8L 4-cyl",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Toyota",
+      "model": "MR2 Spyder",
+      "engine": "1.8L 4-cyl",
+      "year": "2000-2005"
+    }
+  ],
+  "featured": false
+}

@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-FDTB01",
+  "name": "YZ-FDTB01 Belt Tensioner for Ford",
+  "category": "tensioners",
+  "brand": "Ford",
+  "oe_numbers": [
+    "1004549",
+    "534012530",
+    "96BF6A228AB",
+    "1E0315980"
+  ],
+  "application": "Ford Courier Box",
+  "description": "Vkm34033, 534012530, 1004549, 96bf6a228ab, 1e0315980,",
+  "components": [],
+  "image": "assets/products/mic-VdsTXxAGCvrB.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Ford Courier Box",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM34033"
+  ]
+}

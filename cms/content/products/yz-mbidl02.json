@@ -1,0 +1,66 @@
+{
+  "sku": "YZ-MBIDL02",
+  "name": "YZ-MBIDL02 Belt Tensioner for Mercedes-Benz",
+  "category": "idlers",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "0002001070",
+    "0002001570"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "For Mercedes-Benz 0002001070 0002001570 Bearing Pulley Tensioner, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-jJmUckyoCNWf.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Actros / Antos / Arocs",
+      "engine": "OM 457 LA / OM 502 LA / OM 906 / OM 926 LA",
+      "year": "2002-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Axor / Axor 2",
+      "engine": "OM 457.937/948/980",
+      "year": "2004-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego / Econic",
+      "engine": "OM 906 LA / OM 926 LA",
+      "year": "2002-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "O 500-Series / Tourino (O 510)",
+      "engine": "OM 457 / OM 906 LA",
+      "year": "2002-"
+    },
+    {
+      "make": "Setra",
+      "model": "S 400 / S 500-Series",
+      "engine": "OM 457 LA / OM 502 LA",
+      "year": "2002-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Travego",
+      "engine": "OM 457 LA",
+      "year": "2004-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "FEBI BILSTEIN 28185",
+    "Gates T38723",
+    "SKF VKMCV 51031",
+    "INA 534 0256 10",
+    "DT Spare Parts 4.63770",
+    "RUVILLE 58892",
+    "DAYCO APV2803",
+    "IPD 15-3407",
+    "TRUCKTEC AUTOMOTIVE 01.19.145",
+    "OPTIBELT 2079SN",
+    "MAGNETI MARELLI 331316170872"
+  ]
+}

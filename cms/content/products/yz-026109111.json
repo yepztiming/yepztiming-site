@@ -1,0 +1,57 @@
+{
+  "sku": "YZ-026109111",
+  "name": "026109111 Crankshaft Sprocket for Volkswagen - Golf, Jetta, Vento",
+  "category": "pulleys",
+  "brand": "Volkswagen",
+  "oe_numbers": [
+    "VW 026109111",
+    "VW 026109111A",
+    "VAG 026109111",
+    "VAG 026109111A"
+  ],
+  "cross_refs": [],
+  "application": "Golf, Jetta, Vento",
+  "description": "Crankshaft timing gear / toothed pulley referenced under VW OE 026109111 and 026109111A for the 1.6, 1.8 and 2.0 litre VW Group engines used in Golf, Jetta, Vento, Passat, Caddy and Polo Classic. Public timing data confirms these engine families use a toothed crankshaft gear; confirm the number stamped on the original part before ordering. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-sprocket.webp",
+  "specs": {},
+  "fitment": [
+    {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "engine": "1.6/1.8/2.0",
+      "year": "1986-2001"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "engine": "1.6/1.8/2.0",
+      "year": "1986-2001"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Vento",
+      "engine": "1.6/1.8/2.0",
+      "year": "1986-2001"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Caddy",
+      "engine": "1.6/1.8",
+      "year": "1986-2001"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat",
+      "engine": "1.8/2.0",
+      "year": "1986-2001"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Polo Classic",
+      "engine": "1.6",
+      "year": "1995-2001"
+    }
+  ],
+  "featured": false
+}

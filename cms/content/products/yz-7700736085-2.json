@@ -1,0 +1,113 @@
+{
+  "sku": "YZ-7700736085-2",
+  "name": "7700736085-2 Timing Belt Tensioner Pulley for Renault - 19, 19 Chamade, Clio I",
+  "category": "pulleys",
+  "brand": "Renault",
+  "oe_numbers": [
+    "Renault 7700736085",
+    "Renault 7700747388",
+    "Dacia 7700736085",
+    "Nissan 1307700QAD"
+  ],
+  "cross_refs": [
+    "Gates T41154",
+    "Dayco ATB2091",
+    "SKF VKM16000",
+    "SNR GT35512",
+    "Continental CTAM V55500",
+    "INA 531005510",
+    "Febi Bilstein 05897",
+    "Quinton Hazell QTT117",
+    "Hutchinson HTG41",
+    "Optimal 0N863",
+    "SASIC 4000802",
+    "Procodis France GT009",
+    "GMB GT90180",
+    "Ruville 55500",
+    "SWAG 60030003"
+  ],
+  "application": "19, 19 Chamade, Clio I",
+  "description": "Timing belt tensioner pulley for Renault 19, Clio I, Megane I, Twingo I and Kangoo 1.0-1.6 8V engines, supplied under Renault OE 7700736085. Smooth steel pulley measuring 50 mm outer diameter, 22 mm width and 10.5 mm inner bore, cross-referenced to Gates T41154, Dayco ATB2091, SKF VKM16000 and INA 531005510. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "outer_diameter_mm": "50",
+    "inner_diameter_mm": "10.5",
+    "width_mm": "22"
+  },
+  "fitment": [
+    {
+      "make": "Renault",
+      "model": "19",
+      "engine": "1.4 8V",
+      "year": "1988-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "19 Chamade",
+      "engine": "1.4 8V",
+      "year": "1988-1995"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio I",
+      "engine": "1.2 8V",
+      "year": "1990-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio I",
+      "engine": "1.4 8V",
+      "year": "1990-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I",
+      "engine": "1.4 8V",
+      "year": "1995-2003"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I",
+      "engine": "1.6 8V",
+      "year": "1995-2003"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane Scenic",
+      "engine": "1.4/1.6 8V",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Twingo I",
+      "engine": "1.0",
+      "year": ""
+    },
+    {
+      "make": "Renault",
+      "model": "Kangoo",
+      "engine": "1.2/1.4",
+      "year": ""
+    },
+    {
+      "make": "Renault",
+      "model": "Rapid",
+      "engine": "1.4",
+      "year": "1988-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Express",
+      "engine": "1.4",
+      "year": ""
+    },
+    {
+      "make": "Nissan",
+      "model": "Kubistar",
+      "engine": "1.2/1.4",
+      "year": ""
+    }
+  ],
+  "featured": false
+}

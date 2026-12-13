@@ -1,0 +1,88 @@
+{
+  "sku": "TK-HY003",
+  "name": "TK-HY003 Timing Chain Kit for Hyundai",
+  "category": "timing-chain-kits",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "24300-4A000",
+    "24351-4A020",
+    "24361-4A020",
+    "23351-4A020",
+    "23351-4A600",
+    "24370-4A030",
+    "24380-4A020",
+    "23360-4A030",
+    "24386-4A020",
+    "24387-4A020",
+    "24388-4A020",
+    "24377-4A020",
+    "23367-4A030",
+    "24331-4A000"
+  ],
+  "application": "Hyundai",
+  "description": "TK-HY003 Timing Chain Kit for HYUNDAI H-1 Starex offered by China manufacturer YepzTiming. Buy TK-HY003 Timing Chain Kit for HYUNDAI H-1 Starex directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "TENSIONER",
+    "GUIDE",
+    "OIL SEAL"
+  ],
+  "image": "assets/products/tk-hy003.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "",
+      "engine": "D4CB 2.5 CRDi",
+      "year": ""
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Starex",
+      "engine": "DOHC 16V 2.5 CRDi",
+      "year": "02-07"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Box",
+      "engine": "DOHC 16V 2.5 CRDi",
+      "year": "01-04"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Flatbed/Chassis",
+      "engine": "2.5 CRDi",
+      "year": "02-05"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Cargo(TQ)",
+      "engine": "2.5 CRDi",
+      "year": "08-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Travel(TQ)",
+      "engine": "2.5 CRDi",
+      "year": "08-"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Porter Kasten/Pick-up",
+      "engine": "2.5 CRDi",
+      "year": "03-04"
+    },
+    {
+      "make": "Hyundai",
+      "model": "",
+      "engine": "D4CB 2.5 CRDi NEW",
+      "year": "2012-2017"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Febi Bilstein 100140",
+    "INA 559 0127 10",
+    "SKF VKML 95002",
+    "KTC1045"
+  ]
+}

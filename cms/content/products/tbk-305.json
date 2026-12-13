@@ -1,0 +1,38 @@
+{
+  "sku": "TBK-305",
+  "name": "TBK-305 Timing Belt Kit for Multiple",
+  "category": "timing-belt-kits",
+  "brand": "Multiple",
+  "oe_numbers": [
+    "9128722",
+    "90530126",
+    "9128738"
+  ],
+  "application": "DAEWOO LEGANZA",
+  "description": "TBK-305 Timing Belt Kit for DAEWOO/ISUZU offered by China manufacturer YepzTiming. Buy TBK-305 Timing Belt Kit for DAEWOO/ISUZU directly with low price and high quality.",
+  "components": [
+    "BELT: 9128722 (TB-305) 90530126 9128738 2PCS"
+  ],
+  "image": "assets/products/tbk-305.webp",
+  "fitment": [
+    {
+      "make": "Daewoo",
+      "model": "DAEWOO LEGANZA",
+      "engine": "2.2L L4 DOHC 16V X22SE",
+      "year": "99-02"
+    },
+    {
+      "make": "Isuzu",
+      "model": "ISUZU AMIGO",
+      "engine": "2.2L L4 DOHC 16V X22SE",
+      "year": "98-00"
+    },
+    {
+      "make": "Isuzu",
+      "model": "ISUZU RODEO",
+      "engine": "2.2L L4 DOHC 16V X22SE",
+      "year": "98-03"
+    }
+  ],
+  "featured": false
+}

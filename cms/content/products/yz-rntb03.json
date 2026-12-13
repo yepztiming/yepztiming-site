@@ -1,0 +1,27 @@
+{
+  "sku": "YZ-RNTB03",
+  "name": "YZ-RNTB03 Belt Tensioner for Renault",
+  "category": "tensioners",
+  "brand": "Renault",
+  "oe_numbers": [
+    "7700720366",
+    "531007410",
+    "33421439"
+  ],
+  "application": "Renault Trafic Bus",
+  "description": "Vkm16100, 531007410, 33421439,",
+  "components": [],
+  "image": "assets/products/mic-YwxTOFkcSNRd.webp",
+  "fitment": [
+    {
+      "make": "Renault",
+      "model": "Renault Trafic Bus",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "VKM16100"
+  ]
+}

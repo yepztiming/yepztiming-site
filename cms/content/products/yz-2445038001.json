@@ -1,0 +1,131 @@
+{
+  "sku": "YZ-2445038001",
+  "name": "2445038001 Timing Belt Tensioner Pulley for Hyundai Santa Fe I, Sonata III, Trajet, H-1 Starex",
+  "category": "tensioners",
+  "brand": "Hyundai",
+  "oe_numbers": [
+    "2445038001",
+    "2445038010"
+  ],
+  "application": "Santa Fe I, Sonata III, Trajet, H-1 Starex",
+  "description": "Timing belt tensioner pulley for Hyundai and KIA 2.0 and 2.4 petrol models, cross-referencing OE 2445038001 / 2445038010. Direct replacement measuring 60 mm outer diameter and 32 mm width for Sonata, Santa Fe, Trajet, H-1 Starex, Magentis, Optima and Sorento. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.4 16V G4JS",
+      "year": "2001-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe I (SM)",
+      "engine": "2.5 V6 24V",
+      "year": "2000-2006"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata III (EF)",
+      "engine": "2.4 16V G4BS",
+      "year": "1998-2001"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata IV (EF)",
+      "engine": "2.0 16V G4BP",
+      "year": "2001-2004"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata EF",
+      "engine": "2.4",
+      "year": "1998-2010"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Trajet (FO)",
+      "engine": "2.0 G4JP",
+      "year": "2000-2008"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Starex",
+      "engine": "2.4",
+      "year": "1997-2007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "H-1 Starex II",
+      "engine": "2.4",
+      "year": "2008-2015"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Porter",
+      "engine": "2.4",
+      "year": "1996-2004"
+    },
+    {
+      "make": "KIA",
+      "model": "Magentis (GD)",
+      "engine": "2.0 G4JP",
+      "year": "2000-2005"
+    },
+    {
+      "make": "KIA",
+      "model": "Optima",
+      "engine": "2.4",
+      "year": "2001-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento (JC)",
+      "engine": "2.4 4WD G4JS",
+      "year": "2002-2006"
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento (JC)",
+      "engine": "2.4",
+      "year": "2002-2009"
+    },
+    {
+      "make": "JAC",
+      "model": "Refine",
+      "engine": "2.4 HFC4GA1",
+      "year": "2006-2012"
+    }
+  ],
+  "cross_refs": [
+    "24450-38001",
+    "24450-38010",
+    "24450-38011",
+    "2445038011",
+    "V58406",
+    "28590",
+    "T41087",
+    "J1140330",
+    "QTT1040",
+    "58406",
+    "VKM75633",
+    "531065120",
+    "HTG337",
+    "DTE-4001",
+    "ADG07685",
+    "ATB2632",
+    "RKZ1410",
+    "FS99027",
+    "GT10061",
+    "14-0632",
+    "536ST",
+    "T9437",
+    "BS 1987 947 471",
+    "SMAMP15011"
+  ],
+  "specs": {
+    "outer_diameter_mm": "60",
+    "width_mm": "32"
+  },
+  "featured": false
+}

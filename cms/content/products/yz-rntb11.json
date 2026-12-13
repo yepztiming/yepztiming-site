@@ -1,0 +1,112 @@
+{
+  "sku": "YZ-RNTB11",
+  "name": "YZ-RNTB11 Belt Tensioner for Renault",
+  "category": "tensioners",
+  "brand": "Renault",
+  "oe_numbers": [
+    "20739751",
+    "20935521"
+  ],
+  "application": "Renault Volvo",
+  "description": "Engine Part Belt Tensioner 20739751 20935521 Fit for Renault Volvo,",
+  "components": [],
+  "image": "assets/products/sharp-RQDptbAJsOcC.webp",
+  "fitment": [
+    {
+      "make": "Volvo",
+      "model": "FH 420",
+      "engine": "D12 / D13 diesel",
+      "year": "2005-"
+    },
+    {
+      "make": "Volvo",
+      "model": "FM7 (FM 7/290)",
+      "engine": "diesel",
+      "year": "1998-2001"
+    },
+    {
+      "make": "Volvo",
+      "model": "FM9",
+      "engine": "diesel",
+      "year": "2001-2005"
+    },
+    {
+      "make": "Volvo",
+      "model": "FM",
+      "engine": "diesel",
+      "year": "2005-"
+    },
+    {
+      "make": "Volvo",
+      "model": "FMX",
+      "engine": "diesel",
+      "year": "2010-"
+    },
+    {
+      "make": "Volvo",
+      "model": "B9",
+      "engine": "diesel",
+      "year": "2005-"
+    },
+    {
+      "make": "Volvo",
+      "model": "B11 / B11R",
+      "engine": "diesel",
+      "year": "2011-"
+    },
+    {
+      "make": "Volvo",
+      "model": "B12",
+      "engine": "diesel",
+      "year": "2010-"
+    },
+    {
+      "make": "Volvo",
+      "model": "9700 / 9900",
+      "engine": "diesel",
+      "year": "1997-"
+    },
+    {
+      "make": "Volvo",
+      "model": "8500 / 8700",
+      "engine": "diesel",
+      "year": "1997-"
+    },
+    {
+      "make": "Renault Trucks",
+      "model": "Premium",
+      "engine": "diesel",
+      "year": "2005-"
+    },
+    {
+      "make": "Renault Trucks",
+      "model": "Magnum",
+      "engine": "diesel",
+      "year": "2005-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "DAYCO APV1151",
+    "DAYCO APV1054",
+    "GATES T38607",
+    "GATES T38726",
+    "SKF VKMCV 53001",
+    "Schaeffler INA 531 0485 10",
+    "Schaeffler INA 534 0259 10",
+    "RUVILLE 58894",
+    "RUVILLE 58804",
+    "Febi Bilstein 27117",
+    "Febi Bilstein 18789",
+    "DT Spare Parts 2.15522",
+    "DT Spare Parts 2.15520",
+    "IPD 15-3410",
+    "IPD 15-3122",
+    "MEYLE 534 000 0006",
+    "OPTIBELT 2000SN",
+    "AUTEX 654415",
+    "FLENNOR FA99399",
+    "LEMFÖRDER 27371 01",
+    "BTA B05-01-002"
+  ]
+}

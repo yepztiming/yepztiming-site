@@ -1,0 +1,74 @@
+{
+  "sku": "YZ-DGTB01",
+  "name": "YZ-DGTB01 Belt Tensioner for Dodge",
+  "category": "tensioners",
+  "brand": "Dodge",
+  "oe_numbers": [
+    "38285",
+    "5297324"
+  ],
+  "application": "Dodge",
+  "description": "Gate's 38285 5297324 Dodge Belt Tensioner, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-VErpveSKkNcy.webp",
+  "fitment": [
+    {
+      "make": "Dodge",
+      "model": "Ram 2500",
+      "engine": "5.9L / 6.7L Cummins L6 Diesel",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram 3500",
+      "engine": "5.9L / 6.7L Cummins L6 Diesel",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram 4500",
+      "engine": "6.7L Cummins L6 Diesel",
+      "year": "2008-2010"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram 5500",
+      "engine": "6.7L Cummins L6 Diesel",
+      "year": "2008-2010"
+    },
+    {
+      "make": "Ram",
+      "model": "2500",
+      "engine": "6.7L Cummins L6 Diesel",
+      "year": "2011-2023"
+    },
+    {
+      "make": "Ram",
+      "model": "3500",
+      "engine": "6.7L Cummins L6 Diesel",
+      "year": "2011-2023"
+    },
+    {
+      "make": "Ram",
+      "model": "4500",
+      "engine": "6.7L Cummins L6 Diesel",
+      "year": "2011-2023"
+    },
+    {
+      "make": "Ram",
+      "model": "5500",
+      "engine": "6.7L Cummins L6 Diesel",
+      "year": "2011-2023"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Continental 49544",
+    "Dayco 89362",
+    "Dayco 89094",
+    "Dorman 419-039",
+    "Mopar 05086958AA",
+    "Mopar 5086958AB",
+    "Mopar 68725107AA"
+  ]
+}

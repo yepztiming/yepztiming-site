@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>后台操作预览 — YepzTiming</title>
+<style>
+  body{margin:0;font-family:-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6f9;color:#0e3259;line-height:1.6}
+  .top{background:#fff;border-bottom:1px solid #e2e8f0;padding:14px 28px;display:flex;align-items:center;justify-content:space-between}
+  .top b{font-size:17px}
+  .badge{background:#fff3e6;color:#b26a00;font-size:12px;padding:5px 12px;border-radius:20px;border:1px solid #ffd8a8}
+  .wrap{max-width:940px;margin:28px auto;padding:0 20px}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px 28px;margin-bottom:18px}
+  h2{font-size:19px;margin:0 0 14px}
+  h3{font-size:15px;margin:22px 0 8px;color:#0c6fb3}
+  .side{display:flex;gap:14px;flex-wrap:wrap}
+  .chip{background:#eef4fb;border:1px solid #cfe0f2;border-radius:8px;padding:9px 16px;font-size:14px;color:#0c6fb3}
+  .step{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+  .num{flex:none;width:30px;height:30px;border-radius:50%;background:#0c6fb3;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .step p{margin:2px 0}
+  .mock{background:#0e3259;border-radius:10px;padding:18px;color:#fff;font-size:13px}
+  .mock .row{background:#fff;color:#0e3259;border-radius:6px;padding:10px 14px;margin:7px 0;display:flex;justify-content:space-between}
+  .btn{display:inline-block;background:#ff9a00;color:#fff;padding:9px 18px;border-radius:6px;font-size:14px;margin-top:6px}
+  code{background:#f1f3f6;padding:2px 6px;border-radius:4px;font-size:13px}
+  .note{background:#eef8f1;border-left:4px solid #2e9e5b;padding:12px 16px;border-radius:6px;font-size:14px;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="top"><b>YepzTiming · 内容管理后台</b><span class="badge">这是操作预览页，真实后台需部署后用 GitHub 登录</span></div>
+<div class="wrap">
+  <div class="card">
+    <h2>后台分两个板块</h2>
+    <div class="side">
+      <div class="chip">📦 Products — 管理所有产品</div>
+      <div class="chip">⚙️ Site settings — 修改公司信息</div>
+    </div>
+    <h3>Products 产品管理能做什么</h3>
+    <p>添加新产品、编辑已有产品（型号/OE号/适配车型/图片）、删除产品、设置是否在首页展示。<b>共 77 个产品已在后台。</b></p>
+    <h3>Site settings 能做什么</h3>
+    <p>修改公司名称、邮箱、电话、WhatsApp、微信、地址——改一次，全站自动更新。</p>
+  </div>
+
+  <div class="card">
+    <h2>添加一个新产品的完整流程</h2>
+    <div class="step"><div class="num">1</div><div><p><b>登录后台</b></p><p>打开 <code>你的网址/admin</code>，用你的 GitHub 账号登录（第一次需授权）。</p></div></div>
+    <div class="step"><div class="num">2</div><div><p><b>点 Products → Add new</b></p><p>填写表单：SKU、产品名称、分类、品牌、OE号、适配车型、描述，上传产品照片。</p></div></div>
+    <div class="step"><div class="num">3</div><div><p><b>点 Publish（发布）</b></p><p>内容保存到 GitHub，网站在几分钟内自动重新生成，新产品页面上线。</p></div></div>
+  </div>
+
+  <div class="card">
+    <h2>后台表单长这样（示意）</h2>
+    <div class="mock">
+      <div class="row"><span>SKU / part number</span><b>TK-NEW001</b></div>
+      <div class="row"><span>Product name</span><b>Timing Chain Kit for Toyota...</b></div>
+      <div class="row"><span>Category</span><b>Timing chain kits ▾</b></div>
+      <div class="row"><span>Brand</span><b>Toyota ▾</b></div>
+      <div class="row"><span>OE numbers</span><b>13568-19055 + 添加</b></div>
+      <div class="row"><span>Product photo</span><b>📷 上传图片</b></div>
+      <div class="row"><span>Vehicle fitment</span><b>+ 添加适配车型</b></div>
+      <span class="btn">Publish</span>
+    </div>
+    <div class="note">OE 号、车型适配都会写成网页纯文字，Google 能抓取——这正是带来自然流量的关键。</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "sku": "TBK-295",
+  "name": "TBK-295 Timing Belt Kit for Multiple",
+  "category": "timing-belt-kits",
+  "brand": "Multiple",
+  "oe_numbers": [
+    "4792353",
+    "4663515",
+    "9-5357"
+  ],
+  "application": "CHRYSLER CONCORDE",
+  "description": "TBK-255 Timing Belt Kit for CHRYSLER/DODGE offered by China manufacturer YepzTiming. Buy TBK-255 Timing Belt Kit for CHRYSLER/DODGE directly with low price and high quality.",
+  "components": [
+    "BELT: 4792353 (TB-295) IDLER: 4663515 (9-5357)"
+  ],
+  "image": "assets/products/tbk-295.webp",
+  "fitment": [
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER CONCORDE",
+      "engine": "3.2L SOHC 24V VIN\"J\"",
+      "year": "98-01"
+    },
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER CONCORDE",
+      "engine": "3.5L SOHC 24V VIN\"G",
+      "year": "00-04"
+    },
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER 300M",
+      "engine": "3.5L SOHC 24V VIN\"G\" \"K",
+      "year": "99-04"
+    },
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER LHS",
+      "engine": "3.5L SOHC 24V VIN\"G\"",
+      "year": "99-04"
+    },
+    {
+      "make": "Dodge",
+      "model": "DODGE INTREPRID",
+      "engine": "3.2L SOHC 24V VIN\"J\"",
+      "year": "98-01"
+    },
+    {
+      "make": "Dodge",
+      "model": "DODGE INTREPRID",
+      "engine": "3.5L SOHC 24V VIN\"G",
+      "year": "00-02"
+    }
+  ],
+  "featured": false
+}

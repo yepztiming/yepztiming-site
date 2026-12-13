@@ -1,0 +1,74 @@
+{
+  "sku": "TK-LR017",
+  "name": "TK-LR017 Timing Chain Kit for Land Rover",
+  "category": "timing-chain-kits",
+  "brand": "Land Rover",
+  "oe_numbers": [
+    "LR073745",
+    "LR073764",
+    "LR084288",
+    "JDE36923",
+    "JDE39110",
+    "JDE40592",
+    "JDE40593",
+    "JDE40737",
+    "AJ813317",
+    "G4D36M288BB",
+    "LR132675",
+    "LR132676"
+  ],
+  "application": "Discovery Sport(L550) Diesel",
+  "description": "TK-LR017 Timing Chain Kit for LAND ROVER Discovery Sport offered by China manufacturer YepzTiming. Buy TK-LR017 Timing Chain Kit for LAND ROVER Discovery Sport directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-lr017.webp",
+  "fitment": [
+    {
+      "make": "Land Rover",
+      "model": "Discovery Sport(L550) Diesel",
+      "engine": "204DTD 2.0D",
+      "year": "15-"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery Sport(L550) Diesel",
+      "engine": "204DTD 2.0D 4X4",
+      "year": "14-"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery V（L462）Diesel",
+      "engine": "204DTA 2.0Sd4/Td4 4X4",
+      "year": "06-"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Evoque(L538) Diesel",
+      "engine": "AJ200D 2.0D",
+      "year": "15-"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Evoque(L538) Diesel",
+      "engine": "AJ200D 2.0D 4X4",
+      "year": "15-"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Evoque(L551 )Diese",
+      "engine": "lAJ200D 2.0D150/D180/D240 4X4",
+      "year": "18-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "ET Engineteam RS0145",
+    "FAI AutoParts TCK357",
+    "FAI AutoParts TCK357VVT",
+    "FAI AutoParts TCK357WO"
+  ]
+}

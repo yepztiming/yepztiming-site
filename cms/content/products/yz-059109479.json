@@ -1,0 +1,69 @@
+{
+  "sku": "YZ-059109479",
+  "name": "059109479 Timing Belt Tensioner Pulley for Volkswagen - A4, A6, A8",
+  "category": "pulleys",
+  "brand": "Volkswagen",
+  "oe_numbers": [
+    "VW 059109479B",
+    "VAG 059109479B",
+    "VW 059109479",
+    "VW 038109479"
+  ],
+  "cross_refs": [
+    "SNR GT35740",
+    "Febi Bilstein 22340",
+    "Dayco ATB2286",
+    "Gates T43029",
+    "Continental CTAM V55498",
+    "INA 533002920",
+    "INA F-125044",
+    "SKF VKM11154",
+    "Ruville 55498",
+    "SWAG 30922340",
+    "Hepu 13-0268"
+  ],
+  "application": "A4, A6, A8",
+  "description": "Hydraulic timing belt tensioner / damper supplied under VAG OE 059109479B, cross-referenced to SNR GT35740, Febi Bilstein 22340, Dayco ATB2286, Gates T43029, INA 533002920 and SKF VKM11154. Public catalog fitment is Audi A4, A6, A8 and Allroad, Skoda Superb and VW Passat; verify against the vehicle before ordering. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {},
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "A4",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A6",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A8",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "Allroad",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Skoda",
+      "model": "Superb",
+      "engine": "",
+      "year": ""
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat",
+      "engine": "",
+      "year": ""
+    }
+  ],
+  "featured": false
+}

@@ -1,0 +1,52 @@
+{
+  "sku": "YZ-VLTB01",
+  "name": "YZ-VLTB01 Belt Tensioner for Volvo",
+  "category": "tensioners",
+  "brand": "Volvo",
+  "oe_numbers": [
+    "38545",
+    "8086971"
+  ],
+  "application": "Volvo",
+  "description": "Gate's 38545 8086971 For Volvo Belt Tensioner, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-xJzYbNtcYwVu.webp",
+  "fitment": [
+    {
+      "make": "Volvo",
+      "model": "VN",
+      "engine": "Cummins ISM diesel",
+      "year": "1999"
+    },
+    {
+      "make": "Volvo",
+      "model": "VNM",
+      "engine": "Cummins ISM diesel",
+      "year": "2000-2003"
+    },
+    {
+      "make": "Volvo",
+      "model": "VNL",
+      "engine": "Cummins ISM diesel",
+      "year": "2000-2003"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "DAYCO 89427",
+    "GOODYEAR 49554",
+    "CONTINENTAL AG 49554",
+    "4-SEASONS 45587",
+    "ACDelco 38545",
+    "Alliance Truck Parts GT38545",
+    "BANDO 680079",
+    "CARQUEST 38545",
+    "Litens 910545A",
+    "Tendeco 910545",
+    "NAPA Belts/Hose 38545",
+    "KIT MASTERS 689427",
+    "AutoZone 89009",
+    "Dynaflex 231086",
+    "WAGNER BH96831"
+  ]
+}

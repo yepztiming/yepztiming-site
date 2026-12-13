@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-MBTB06",
+  "name": "YZ-MBTB06 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "5412001070",
+    "5412000370",
+    "5412000770",
+    "5412001170"
+  ],
+  "application": "Mercedes Actros",
+  "description": "Auto Belt Tensioner Byt-T050 5412001070 5412000370 5412000770 5412001170 Fit for Mercedes Actros,",
+  "components": [],
+  "image": "assets/products/sharp-mnMUTSNhYKcf.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Mercedes Actros",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "BYT-T050"
+  ]
+}

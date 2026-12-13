@@ -1,0 +1,70 @@
+{
+  "sku": "YZ-FTTB03",
+  "name": "YZ-FTTB03 Belt Tensioner for FIAT",
+  "category": "tensioners",
+  "brand": "FIAT",
+  "oe_numbers": [
+    "504000412",
+    "532029810"
+  ],
+  "application": "FIAT Ducato Box Part Number",
+  "description": "Belt Tensioner for FIAT FIAT. Aftermarket replacement part, factory-direct supply.",
+  "components": [],
+  "image": "assets/products/mic-SdxagBAJaypL.webp",
+  "fitment": [
+    {
+      "make": "Fiat",
+      "model": "Ducato (250_/290_) Bus",
+      "engine": "110/120/130/150/180 Multijet 2.3 D",
+      "year": "2006-"
+    },
+    {
+      "make": "Fiat",
+      "model": "Ducato (250_/290_) Van",
+      "engine": "120/130/150/180 Multijet 2.3 D",
+      "year": "2006-"
+    },
+    {
+      "make": "Fiat",
+      "model": "Ducato (244_)",
+      "engine": "2.3 JTD 110 hp",
+      "year": "2002-2006"
+    },
+    {
+      "make": "Fiat",
+      "model": "Ducato (250_/290_) Chassis",
+      "engine": "130 Multijet 2.3 D 4x4",
+      "year": "2006-"
+    },
+    {
+      "make": "Iveco",
+      "model": "Daily III 29L10 / 35C12 / 40C14",
+      "engine": "2.3 JTD",
+      "year": "2002-2007"
+    },
+    {
+      "make": "Iveco",
+      "model": "Daily IV 29L10 / 29L12",
+      "engine": "2.3 JTD",
+      "year": "2006-2011"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "INA 532 0298 10",
+    "BGA DC2215",
+    "BOSCH 1987945840",
+    "BREDA LORETT CR3507",
+    "CONTINENTAL CTAM V85626",
+    "DAYCO APV1074",
+    "DAYCO APV2686",
+    "FEBI BILSTEIN 30168",
+    "Gates T36396",
+    "Gates 7803-21496",
+    "HUTCHINSON T0444",
+    "SKF VKM32301",
+    "RUVILLE 55884",
+    "SWAG 37 93 0168",
+    "VAICO V24-0288"
+  ]
+}

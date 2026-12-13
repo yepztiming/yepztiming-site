@@ -1,0 +1,25 @@
+{
+  "sku": "YZ-VLIDL02",
+  "name": "YZ-VLIDL02 Belt Tensioner for Volvo",
+  "category": "idlers",
+  "brand": "Volvo",
+  "oe_numbers": [
+    "30873954"
+  ],
+  "application": "Volvo",
+  "description": "For Volvo Belt Pulley Tensioner 30873954 MD169592,",
+  "components": [],
+  "image": "assets/products/sharp-nEIpwxtrsFVq.webp",
+  "fitment": [
+    {
+      "make": "Volvo",
+      "model": "Volvo",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "MD169592"
+  ]
+}

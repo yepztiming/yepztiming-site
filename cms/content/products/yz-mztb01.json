@@ -1,0 +1,28 @@
+{
+  "sku": "YZ-MZTB01",
+  "name": "YZ-MZTB01 Belt Tensioner for Mazda",
+  "category": "tensioners",
+  "brand": "Mazda",
+  "oe_numbers": [
+    "1895944",
+    "1766642"
+  ],
+  "application": "Ford Ranger T6/ Mazda Bt50 PRO",
+  "description": "1766642, Bb3q6a228ad, Bb3q6a228bh, Fb3q6a228ba,",
+  "components": [],
+  "image": "assets/products/mic-HQepROrYsCUf.webp",
+  "fitment": [
+    {
+      "make": "Mazda",
+      "model": "Ford Ranger T6/ Mazda Bt50 PRO",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "BB3Q6A228AD",
+    "BB3Q6A228BH",
+    "FB3Q6A228BA"
+  ]
+}

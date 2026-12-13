@@ -1,0 +1,79 @@
+{
+  "sku": "TK-FD021",
+  "name": "TK-FD021 Timing Chain Kit for Ford",
+  "category": "timing-chain-kits",
+  "brand": "Ford",
+  "oe_numbers": [
+    "F77Z-6268-AB",
+    "F77Z-6268-BC",
+    "1L2Z-6L266-AA",
+    "YL2Z-6L266-AA",
+    "2L2Z-6K297-AA",
+    "F77Z-6K297-BC",
+    "4L2Z-6M290-AA",
+    "7U3Z-6A257-A",
+    "7U3Z-6K254-A",
+    "7U3Z-6K254-B",
+    "XU2Z-6M252-AA"
+  ],
+  "application": "Ford",
+  "description": "TK-FD021 Timing Chain Kit for FORD Ranger/Explorer offered by China manufacturer YepzTiming. Buy TK-FD021 Timing Chain Kit for FORD Ranger/Explorer directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-fd021.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "",
+      "engine": "4.0-E 245ci 4.0L V-6",
+      "year": "97-02"
+    },
+    {
+      "make": "Ford",
+      "model": "",
+      "engine": "4.0-E,K,N 245ci 4.0L V6",
+      "year": "03-10"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "engine": "",
+      "year": "97-02"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "engine": "",
+      "year": "01-02"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "engine": "",
+      "year": "05-10"
+    },
+    {
+      "make": "Ford",
+      "model": "",
+      "engine": "4.0L V6(NEW)",
+      "year": ""
+    },
+    {
+      "make": "Ford",
+      "model": "",
+      "engine": "",
+      "year": ""
+    }
+  ],
+  "featured": true,
+  "cross_refs": [
+    "Cloyes 9-0398S",
+    "Cloyes 9-0389S",
+    "Cloyes 9-0398SB",
+    "Cloyes TK428"
+  ]
+}

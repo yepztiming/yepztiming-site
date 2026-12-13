@@ -1,0 +1,190 @@
+{
+  "sku": "YZ-24436052",
+  "name": "24436052 Timing Belt Tensioner Pulley for Opel Astra G, Corsa D, Insignia, Meriva A",
+  "category": "tensioners",
+  "brand": "Opel",
+  "oe_numbers": [
+    "24436052",
+    "5636978"
+  ],
+  "application": "Astra G, Corsa D, Insignia, Meriva A",
+  "description": "Timing belt tensioner pulley for Opel, Chevrolet, Buick and Fiat models, cross-referencing OE 24436052 / 5636978. Features a 61 mm outer diameter, 28 mm width and 8 mm inner diameter for reliable belt tension on 1.4-1.8 petrol engines. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Opel",
+      "model": "Astra G",
+      "engine": "1.6 16V",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra H",
+      "engine": "1.8",
+      "year": "2004-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra J",
+      "engine": "1.6",
+      "year": "2009-2015"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra GTC H",
+      "engine": "1.8",
+      "year": "2005-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra GTC J",
+      "engine": "1.4",
+      "year": "2011-2016"
+    },
+    {
+      "make": "Opel",
+      "model": "Astra Classic J",
+      "engine": "1.6",
+      "year": "2009-2015"
+    },
+    {
+      "make": "Opel",
+      "model": "Corsa D",
+      "engine": "1.4",
+      "year": "2006-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Insignia",
+      "engine": "1.8",
+      "year": "2008-2017"
+    },
+    {
+      "make": "Opel",
+      "model": "Meriva A",
+      "engine": "1.6",
+      "year": "2003-2010"
+    },
+    {
+      "make": "Opel",
+      "model": "Mokka",
+      "engine": "1.8",
+      "year": "2012-2019"
+    },
+    {
+      "make": "Opel",
+      "model": "Signum",
+      "engine": "1.8",
+      "year": "2003-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Vectra C",
+      "engine": "1.8",
+      "year": "2002-2008"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira A",
+      "engine": "1.6",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira B",
+      "engine": "1.8",
+      "year": "2005-2014"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira C",
+      "engine": "1.4",
+      "year": "2011-2018"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo",
+      "engine": "1.6",
+      "year": "2008-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze (J300)",
+      "engine": "1.8",
+      "year": "2008-2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Orlando (J309)",
+      "engine": "1.8",
+      "year": "2010-2018"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trax",
+      "engine": "1.8 LPG",
+      "year": "2013-2020"
+    },
+    {
+      "make": "Saab",
+      "model": "9-5 II",
+      "engine": "1.6",
+      "year": "2010-2012"
+    },
+    {
+      "make": "Fiat",
+      "model": "Croma II",
+      "engine": "1.8",
+      "year": "2005-2011"
+    },
+    {
+      "make": "Fiat",
+      "model": "Stilo",
+      "engine": "1.6",
+      "year": "2001-2008"
+    },
+    {
+      "make": "Buick",
+      "model": "Excelle / Yinglang",
+      "engine": "1.6 / 1.8",
+      "year": "2009-2015"
+    },
+    {
+      "make": "Buick",
+      "model": "Regal",
+      "engine": "1.6T",
+      "year": "2009-2013"
+    }
+  ],
+  "cross_refs": [
+    "024436052",
+    "05636978",
+    "71739801",
+    "13CV008",
+    "55356",
+    "27819",
+    "BE-W13",
+    "ATB2342",
+    "T42151",
+    "ADG076104",
+    "ADBP760126",
+    "1887-ASH",
+    "J1140919",
+    "DID-1006",
+    "PT52115",
+    "03-40435-SX",
+    "45-0W-W13",
+    "127-20101G",
+    "MTT-5W13",
+    "45W13",
+    "SWAG 40 92 7819",
+    "24 436 052",
+    "56 36 978"
+  ],
+  "specs": {
+    "outer_diameter_mm": "61",
+    "width_mm": "28"
+  },
+  "featured": false
+}

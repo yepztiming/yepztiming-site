@@ -1,0 +1,185 @@
+{
+  "sku": "YZ-7700736085",
+  "name": "7700736085 Timing Belt Tensioner Pulley for Renault Clio I, Megane I, Twingo I, Kangoo",
+  "category": "tensioners",
+  "brand": "Renault",
+  "oe_numbers": [
+    "7700736085"
+  ],
+  "application": "Clio I, Megane I, Twingo I, Kangoo",
+  "description": "OE 7700736085 timing belt tensioner pulley is a 50 mm x 22 mm metal roller for Renault E7F/E7J/K7M/D7F engines, cross-referenced to Nissan 13077-00QAD and INA 531 0055 10. Broadly applied across Clio, Megane, Twingo, Kangoo, Rapid and 19 models, making it a high-demand aftermarket replacement pulley. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Renault",
+      "model": "Clio I (B/C57_, 5/357_)",
+      "engine": "1.2 (B/C/S57A, B/C57S) E7F 700/E7F 708/E7F 750",
+      "year": "1990-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio I (B/C57_, 5/357_)",
+      "engine": "1.4 (B/C57T, B/C57Y) E7J 601/718/719/754",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio I (B/C57_, 5/357_)",
+      "engine": "1.2 (5/357Y, 5/357K) D7F 730",
+      "year": "1996-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio I (B/C57_, 5/357_)",
+      "engine": "1.4 (B57J, C57J, B57P) E6J 718 / E7J 757",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio II (BB_, CB_)",
+      "engine": "1.2 D7F 722 / D7D 760",
+      "year": "1998-2006"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I (BA0/1_)",
+      "engine": "1.6 e (BA0F, BA0S) K7M 702/703/790",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I (BA0/1_)",
+      "engine": "1.4 Eco (BA0T) E7J 624",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I Coach (DA0/1_)",
+      "engine": "1.6 e (DA0F) K7M 702/703",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I Classic (LA0/1_)",
+      "engine": "1.6 e (LA0F, LA0S) K7M 702/703/790",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I Grandtour (KA0/1_)",
+      "engine": "1.6 e (KA0F) K7M 702/703",
+      "year": "1999-2003"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane I Cabriolet (EA0/1_)",
+      "engine": "1.6 e (EA0F) K7M 702/703",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane Scenic (JA0/1_)",
+      "engine": "1.6 e (JA0F) K7M 702/703",
+      "year": "1996-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane Scenic (JA0/1_)",
+      "engine": "1.4 i (JA0E) E7J 764",
+      "year": "1997-1999"
+    },
+    {
+      "make": "Renault",
+      "model": "Twingo I (C06_)",
+      "engine": "1.2 (C067) D7F 700/701",
+      "year": "1996-2007"
+    },
+    {
+      "make": "Renault",
+      "model": "Twingo I (C06_)",
+      "engine": "1.2 (C066, C068) D7F 700/701/702/703/704",
+      "year": "1996-2007"
+    },
+    {
+      "make": "Renault",
+      "model": "Kangoo (KC0/1_)",
+      "engine": "1.2 (KC0A, KC0K, KC0F, KC01) D7F 710/720/722/726/744/746",
+      "year": "1997-2007"
+    },
+    {
+      "make": "Renault",
+      "model": "Rapid Box Body/MPV (F40_, G40_)",
+      "engine": "1.4 (F40U, F40V) E7J 720/724/773/726",
+      "year": "1991-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "Rapid Box Body/MPV (F40_, G40_)",
+      "engine": "1.4 (F40D) E7J 728",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Renault",
+      "model": "19 I (B/C53_)",
+      "engine": "1.4 E6J 700/E6J 701",
+      "year": "1988-1992"
+    },
+    {
+      "make": "Renault",
+      "model": "19 II (B/C53_)",
+      "engine": "1.4 (B/C535) E7J 742",
+      "year": "1992-1995"
+    },
+    {
+      "make": "Renault",
+      "model": "19 II Chamade (L53_)",
+      "engine": "1.4 (L535) E7J 742",
+      "year": "1993-1995"
+    },
+    {
+      "make": "Renault",
+      "model": "Thalia I (LB_)",
+      "engine": "1.6 (LB01, LB1J) K4M 740",
+      "year": "2000-2005"
+    },
+    {
+      "make": "Nissan",
+      "model": "Kubistar Van (X76)",
+      "engine": "1.2 petrol",
+      "year": "2003-2008"
+    }
+  ],
+  "cross_refs": [
+    "7700747388",
+    "13077-00QAD",
+    "1307700QAD",
+    "77014-72726",
+    "13077-00QAD",
+    "531005510",
+    "531 0055 10",
+    "VKM16000",
+    "55500",
+    "T41154",
+    "ATB2091",
+    "V55500",
+    "05897",
+    "GT35512",
+    "03.082",
+    "23150",
+    "54-0283",
+    "ADN17624",
+    "DTE-6518",
+    "J1141081",
+    "03-672",
+    "700 139",
+    "P0105015A",
+    "FS04191",
+    "QTT117"
+  ],
+  "specs": {
+    "outer_diameter_mm": "50",
+    "width_mm": "22"
+  },
+  "featured": false
+}

@@ -1,0 +1,55 @@
+{
+  "sku": "TBK-255",
+  "name": "TBK-255 Timing Belt Kit for Multiple",
+  "category": "timing-belt-kits",
+  "brand": "Multiple",
+  "oe_numbers": [
+    "4663598",
+    "4663515"
+  ],
+  "application": "CHRYSLER CONCORDE",
+  "description": "TBK-255 Timing Belt Kit for CHRYSLER/DODGE offered by China manufacturer YepzTiming. Buy TBK-255 Timing Belt Kit for CHRYSLER/DODGE directly with low price and high quality.",
+  "components": [
+    "BELT: 4663598 (TB-255) IDLER: 4663515 (9357)"
+  ],
+  "image": "assets/products/tbk-255.webp",
+  "fitment": [
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER CONCORDE",
+      "engine": "3.5L 24V VIN\"F\"",
+      "year": "95-97"
+    },
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER NEW YORKER",
+      "engine": "3.5L 24V VIN\"F",
+      "year": "95-96"
+    },
+    {
+      "make": "Chrysler",
+      "model": "CHRYSLER LHS",
+      "engine": "3.5L 24V VIN\"F\"",
+      "year": "95-97"
+    },
+    {
+      "make": "Dodge",
+      "model": "DODGE INTREPID",
+      "engine": "3.5L 24V VIN\"F\"",
+      "year": "95-97"
+    },
+    {
+      "make": "Eagle",
+      "model": "EAGLE VISION",
+      "engine": "3.5L 24V VIN\"F\"",
+      "year": "95-97"
+    },
+    {
+      "make": "Plymouth",
+      "model": "PLYMOUTH PROWLER",
+      "engine": "3.5L 24V VIN\"F",
+      "year": "95-97"
+    }
+  ],
+  "featured": false
+}

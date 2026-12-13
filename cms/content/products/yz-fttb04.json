@@ -1,0 +1,26 @@
+{
+  "sku": "YZ-FTTB04",
+  "name": "YZ-FTTB04 Belt Tensioner for FIAT",
+  "category": "tensioners",
+  "brand": "FIAT",
+  "oe_numbers": [
+    "504086948"
+  ],
+  "application": "Iveco Daily/FIAT Ducato/Citroen Jumper Bus/ Peugeo",
+  "description": "Vkmcv52013, Apv1150,",
+  "components": [],
+  "image": "assets/products/mic-TnRpZsjxhCYc.webp",
+  "fitment": [
+    {
+      "make": "FIAT",
+      "model": "Iveco Daily/FIAT Ducato/Citroen Jumper Bus/ Peugeo",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "APV1150",
+    "VKMCV52013"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "sku": "TK-LR013",
+  "name": "TK-LR013 Timing Chain Kit for Land Rover",
+  "category": "timing-chain-kits",
+  "brand": "Land Rover",
+  "oe_numbers": [
+    "LR032048",
+    "LR032087",
+    "LR051011",
+    "LR051012",
+    "LR051013",
+    "LR051008",
+    "LR095472",
+    "LR087162",
+    "LR072611",
+    "LR072638",
+    "LR011218",
+    "LR012110",
+    "LR011064",
+    "LR011272",
+    "LR010696"
+  ],
+  "application": "LR4 HSE/HSE Lux/Base Sport",
+  "description": "TK-LR013 Timing Chain Kit for LAND ROVER Range Rover Sport offered by China manufacturer YepzTiming. Buy TK-LR013 Timing Chain Kit for LAND ROVER Range Rover Sport directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKETS",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-lr013.webp",
+  "fitment": [
+    {
+      "make": "Land Rover",
+      "model": "LR4 HSE/HSE Lux/Base Sport",
+      "engine": "3.0T V6-Gas",
+      "year": "2014-2015"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Sport SE/SVR",
+      "engine": "3.0TV6-Gas",
+      "year": "2014-2015"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery HSE Sport",
+      "engine": "3.0T V6 GAS DOHC",
+      "year": "2014"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Base/HSE",
+      "engine": "3.0T V6-Gas",
+      "year": "2014-2015"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Sport",
+      "engine": "5.0L V8-Gas",
+      "year": "2010-2013"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Sport Auto biography",
+      "engine": "5.0T V8-Gas",
+      "year": "2014-2015"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Base/HSE",
+      "engine": "5.0T V8-Gas",
+      "year": "2010-2015"
+    },
+    {
+      "make": "Land Rover",
+      "model": "LR4 Base Sport/HSE",
+      "engine": "5.0L V8-Gas",
+      "year": "2010-2013"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Base/HSE",
+      "engine": "5.0L V8-Gas",
+      "year": "2010-2013"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Sport Supercharged",
+      "engine": "5.0T V8-Gas",
+      "year": "2014-2015"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "INA 553 0345 10",
+    "Febi Bilstein 179346",
+    "FAI AutoParts TCK327NG",
+    "BGA TC4202FK",
+    "Febi Bilstein 172273"
+  ]
+}

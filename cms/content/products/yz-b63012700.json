@@ -1,0 +1,146 @@
+{
+  "sku": "YZ-B63012700",
+  "name": "B630-12-700 Timing Belt Tensioner Pulley for Mazda 323, Protege, MX-3, 121 II",
+  "category": "tensioners",
+  "brand": "Mazda",
+  "oe_numbers": [
+    "B630-12-700"
+  ],
+  "application": "323, Protege, MX-3, 121 II",
+  "description": "OE-quality timing belt tensioner pulley for Mazda 323, Protege and MX-3 models with 1.3L to 1.8L engines. Replaces Mazda B630-12-700 and its supersessions B/C/D/E variants. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Mazda",
+      "model": "323",
+      "engine": "1.6L L4",
+      "year": "1986-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "Protege",
+      "engine": "1.8L L4 SOHC 2WD",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "Protege",
+      "engine": "1.8L L4 SOHC 4WD",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-3",
+      "engine": "1.6L L4",
+      "year": "1992-1993"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 III Hatchback (BF)",
+      "engine": "1.3 (BF103)",
+      "year": "1985-1993"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 III Station Wagon (BW)",
+      "engine": "1.5 (BW105)",
+      "year": "1987-1989"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S IV (BG)",
+      "engine": "1.8 16V (BG8P)",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG)",
+      "engine": "1.6 (BG6Z)",
+      "year": "1989-1991"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F IV (BG)",
+      "engine": "1.8 16V GT (BG8S, BG8P)",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "121 II (DB3PA)",
+      "engine": "1.3 i 16V (B3)",
+      "year": "1990-1996"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-3",
+      "engine": "1.6 i (B6DA)",
+      "year": "1993-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C V",
+      "engine": "1.3 16V (B3)",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5 I (NA6C)",
+      "engine": "1.6 (8AN1)",
+      "year": "1995-1998"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG8S)",
+      "engine": "1.8 16V Turbo 4WD (BP Turbo)",
+      "year": "1993-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "121 III",
+      "engine": "1.3",
+      "year": "1996-2003"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F IV (BG8R)",
+      "engine": "1.8 4WD",
+      "year": "1991-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 C IV (BG3S)",
+      "engine": "1.3 16V (B3)",
+      "year": "1989-1994"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 S VI (BJ3P)",
+      "engine": "1.3 16V",
+      "year": "1998-2001"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 III Hatchback (BF1)",
+      "engine": "1.6 GT Turbo",
+      "year": "1985-1993"
+    }
+  ],
+  "cross_refs": [
+    "B630-12-700B",
+    "B630-12-700C",
+    "B630-12-700D",
+    "B630-12-700E",
+    "B63012700",
+    "B63012700B",
+    "B63012700C",
+    "B63012700D",
+    "B63012700E",
+    "024-1156",
+    "T41030",
+    "PU245228DRRIH",
+    "10117"
+  ],
+  "specs": {},
+  "featured": false
+}

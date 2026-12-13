@@ -1,0 +1,78 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: https://YOUR-SITE.pages.dev/
+display_url: https://YOUR-SITE.pages.dev/
+logo_url: https://YOUR-SITE.pages.dev/assets/yepztiming-logo.png
+site_name: YepzTiming CMS
+
+# 界面语言：英文后台（产品字段面向海外客户）
+ui:
+  theme: light
+
+# 媒体（图片）上传到仓库，构建后发布到网站
+media_folder: "cms/assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "products"
+    label: "Products"
+    label_singular: "Product"
+    description: "Add, edit or remove products. After publishing, the website rebuilds automatically in a few minutes."
+    folder: "cms/content/products"
+    create: true
+    delete: true
+    slug: "{{sku}}"
+    extension: "json"
+    format: "json"
+    summary: "{{sku}} — {{name}}"
+    fields:
+      - { label: "SKU / part number", name: "sku", widget: "string", hint: "Unique code used in the page URL, e.g. TK-BM003" }
+      - { label: "Product name", name: "name", widget: "string", hint: "e.g. TK-BM003 Timing Chain Kit for BMW" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Timing chain kits", value: "timing-chain-kits" }
+          - { label: "Timing belt kits", value: "timing-belt-kits" }
+          - { label: "Belt tensioners", value: "tensioners" }
+          - { label: "Idler pulleys", value: "idlers" }
+          - { label: "Timing pulleys & sprockets", value: "pulleys" }
+      - label: "Brand"
+        name: "brand"
+        widget: "select"
+        options: ["Toyota", "Honda", "Nissan", "Mazda", "Hyundai", "Kia", "Ford", "Chevrolet", "Chrysler", "Jeep", "Dodge", "BMW", "Audi", "Volkswagen", "Mercedes-Benz", "Renault", "FIAT", "Opel", "Volvo", "Subaru", "Lexus", "Mazda", "Other"]
+      - { label: "OE / cross-reference numbers", name: "oe_numbers", widget: "list", field: { label: "OE number", name: "oe", widget: "string" }, hint: "Type an OE number and press Enter. These are shown as text for Google to index." }
+      - { label: "Short application", name: "application", widget: "string", hint: "e.g. Toyota Corolla 1.8L 2012-2018" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Kit components", name: "components", widget: "list", field: { label: "Component", name: "component", widget: "string" } }
+      - { label: "Product photo", name: "image", widget: "image", hint: "Upload your own white-background product photo" }
+      - label: "Vehicle fitment"
+        name: "fitment"
+        widget: "list"
+        field:
+          label: "Fitment"
+          name: "fitment"
+          widget: "object"
+          fields:
+            - { label: "Make", name: "make", widget: "string" }
+            - { label: "Model", name: "model", widget: "string" }
+            - { label: "Engine", name: "engine", widget: "string" }
+            - { label: "Year", name: "year", widget: "string" }
+      - { label: "Feature on homepage", name: "featured", widget: "boolean", default: false }
+
+  - name: "settings"
+    label: "Site settings"
+    description: "Company contact details shown across the website."
+    files:
+      - label: "Company information"
+        name: "company"
+        file: "cms/content/settings/company.json"
+        fields:
+          - { label: "Company name", name: "company_name", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Telephone", name: "telephone", widget: "string" }
+          - { label: "WhatsApp", name: "whatsapp", widget: "string" }
+          - { label: "WeChat", name: "wechat", widget: "string" }
+          - { label: "Address", name: "address", widget: "text" }

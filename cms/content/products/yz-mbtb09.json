@@ -1,0 +1,100 @@
+{
+  "sku": "YZ-MBTB09",
+  "name": "YZ-MBTB09 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "4572002270"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "For Mercedes-Benz 4572002270 Belt Tensioner, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-ymsUFznPnjhD.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 1223 K",
+      "engine": "6.4L OM 906.915 / OM 906.910, 231 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 1223 / 1223 L",
+      "engine": "6.4L, 231 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 1317 KO / 1318 LKO",
+      "engine": "4.2L, 170 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 1523 / 1523 L / 1523 K / 1523 AK",
+      "engine": "6.4L, 231 hp",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 2 1223 K / 1223 L / 1224",
+      "engine": "6.4L, 231 hp",
+      "year": "2004-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 2 1323 / 1324",
+      "engine": "6.4L, 231 hp",
+      "year": "2004-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Atego 2 1523 / 1524 / 1523 A",
+      "engine": "6.4L, 231 hp",
+      "year": "2004-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Vario 815 D (670.324/323/322/321)",
+      "engine": "4.2L, 102-177 hp",
+      "year": "1996-2024"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Vario 813 D / 814 D / 813 DA / 814 DA 4x4",
+      "engine": "4.2L",
+      "year": "1996-2024"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Vario 615 D / 616 D / 618 D / 818 D",
+      "engine": "4.2L",
+      "year": "1996-2024"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "LK/LN2 817 K / 817 LO / 1117 S",
+      "engine": "170 hp",
+      "year": "1996-1998"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "GATES 38560",
+    "GATES T38560",
+    "SKF VKMCV 51008",
+    "SKF VKMCV 51078",
+    "Schaeffler INA 531 0604 30",
+    "Febi Bilstein 26914",
+    "Febi Bilstein 30868",
+    "LEMFÖRDER 27361 01",
+    "DT Spare Parts 4.64248",
+    "RUVILLE 58883",
+    "DAYCO APV2821",
+    "CONTINENTAL CTAM V58857",
+    "IPD 15-3375",
+    "AUTEX 654380",
+    "Litens 950174",
+    "UNIPART UGCGBT8560"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "sku": "YZ-T42151",
+  "name": "T42151 Timing Belt Idler Pulley for Chevrolet - Cruze, Cruze Limited, Sonic",
+  "category": "pulleys",
+  "brand": "Chevrolet",
+  "oe_numbers": [
+    "GM 24436052"
+  ],
+  "cross_refs": [
+    "ACDelco T42151",
+    "Carquest T42151",
+    "DORMAN 419-092",
+    "GMB 430-7523",
+    "Goodyear Belts 22016",
+    "INA 532047210",
+    "INA ZP-9-5628",
+    "NAPA Belts/Hose T42151",
+    "URO GM1415835"
+  ],
+  "application": "Cruze, Cruze Limited, Sonic",
+  "description": "Gates PowerGrip premium timing belt cam idler pulley for 2011-2016 Chevrolet Cruze 1.8L and related GM 1.6L/1.8L applications. Steel, smooth/backside, non-flanged 61 mm pulley built to OE-exact fit and replaces GM OE 24436052. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "outer_diameter_mm": "61",
+    "inner_diameter_mm": "8",
+    "width_mm": "27.5",
+    "material": "Steel"
+  },
+  "fitment": [
+    {
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "engine": "1.8L L4",
+      "year": "2010-2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze Limited",
+      "engine": "1.8L L4",
+      "year": "2016"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Sonic",
+      "engine": "1.6L/1.8L L4",
+      "year": "2012-2018"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo",
+      "engine": "1.6L L4",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Aveo5",
+      "engine": "1.6L L4",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Astra",
+      "engine": "1.8L L4",
+      "year": "2007-2008"
+    },
+    {
+      "make": "Pontiac",
+      "model": "G3",
+      "engine": "1.6L L4",
+      "year": "2009-2010"
+    },
+    {
+      "make": "Pontiac",
+      "model": "G3 Wave",
+      "engine": "1.6L L4",
+      "year": "2009"
+    },
+    {
+      "make": "Saturn",
+      "model": "Astra",
+      "engine": "1.8L L4",
+      "year": "2008-2009"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Swift+",
+      "engine": "1.6L L4",
+      "year": "2009"
+    }
+  ],
+  "featured": false
+}

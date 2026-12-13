@@ -1,0 +1,178 @@
+{
+  "sku": "TK-VW003",
+  "name": "TK-VW003 Timing Chain Kit for Volkswagen",
+  "category": "timing-chain-kits",
+  "brand": "Volkswagen",
+  "oe_numbers": [
+    "03C109158",
+    "03C109158A",
+    "03C109158H",
+    "03C109507BA",
+    "03C109571F",
+    "03C109088B",
+    "03C105209AC",
+    "03C109287B",
+    "03C109509K",
+    "03C115230C",
+    "03C109469K"
+  ],
+  "application": "Touran",
+  "description": "TK-VW003 Timing Chain Kit for VOLKSWAGEN & SKODA Touran/Polo Dune offered by China manufacturer YepzTiming. Buy TK-VW003 Timing Chain Kit for VOLKSWAGEN & SKODA Touran/Polo Dune directly with low price and high quality.",
+  "components": [
+    "CRANK SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-vw003.webp",
+  "fitment": [
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Touran",
+      "engine": "BAG/BLF/BLP 1.6FSi 1598cc",
+      "year": "03-07"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Polo Dune",
+      "engine": "BBY/BUD/AUA/BKY/AUB 1.4L 1390cc",
+      "year": "06-10"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Polo",
+      "engine": "1.4FSi AXU 1.4FS i1390cc",
+      "year": "02-06"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Passat",
+      "engine": "BLF 1.6FSi 1598cc",
+      "year": "05-08"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Jetta",
+      "engine": "CAXA 1.4TSI 1390cc",
+      "year": "08-11"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Jetta",
+      "engine": "BLF 1.6FSi 1598cc",
+      "year": "06-08"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf Plus",
+      "engine": "CAX/CAXA 1.4TSI 1390cc",
+      "year": "09-13"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf Plus",
+      "engine": "BLF 1.6FSi 1598cc",
+      "year": "05-08"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf Plus",
+      "engine": "BLN 1.4FSi 1390cc",
+      "year": "05-06"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf",
+      "engine": "CAXA 1.4TSI 1390cc",
+      "year": "09-14"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf",
+      "engine": "BLF/BAG/BLP 1.6FSi 1598cc",
+      "year": "03-08"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf",
+      "engine": "BKG/BLN 1.4FSi 1390cc",
+      "year": "03-06"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Eos",
+      "engine": "BLF 1.6FSi 1598cc",
+      "year": "06-08"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Seat Altea",
+      "engine": "CAXC 1.4TSI 1390cc",
+      "year": "07-13"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Seat Leon",
+      "engine": "CAXC 1.4TSI 1390cc",
+      "year": "07-13"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Skoda Octavia",
+      "engine": "BLF 1.6FSi 1598cc",
+      "year": "04-09"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Touran",
+      "engine": "CDGA 1.4L 1390cc",
+      "year": "09-15"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Touran",
+      "engine": "BMY/CAVC 1.4TS I1390cc",
+      "year": "06-11"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Polo",
+      "engine": "CTHE/CAVE 1.4L 1390cc",
+      "year": "05-10"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Passat",
+      "engine": "CDGA 1.4TS I1390cc",
+      "year": "09-14"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Jetta",
+      "engine": "BMY/BLG 1.4TSI 1390cc",
+      "year": "07-09"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Golf/Golf Plus",
+      "engine": "BMY/BLG 1.4TSI 1390cc",
+      "year": "06-09"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Skoda Fabia",
+      "engine": "CTHE/CAVE 1.4L 1390cc",
+      "year": "10-14"
+    },
+    {
+      "make": "Volkswagen&Skoda",
+      "model": "Seat Ibiza",
+      "engine": "BXW 1.4TSI 1390cc",
+      "year": "09-12"
+    }
+  ],
+  "featured": true,
+  "cross_refs": [
+    "INA 559015410",
+    "Febi Bilstein 174963"
+  ]
+}

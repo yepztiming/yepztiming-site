@@ -1,0 +1,84 @@
+{
+  "sku": "TK-BM032-1",
+  "name": "TK-BM032-1 Timing Chain Kit for BMW",
+  "category": "timing-chain-kits",
+  "brand": "BMW",
+  "oe_numbers": [
+    "11318572504",
+    "11318506650",
+    "11318510014",
+    "11318570649",
+    "11117802665",
+    "13528572504",
+    "13528575471",
+    "13528490224"
+  ],
+  "application": "118d/120d",
+  "description": "TK-BM032-1 Timing Chain Kit for BMW X1/X3/X4/X5 offered by China manufacturer YepzTiming. Buy TK-BM032-1 Timing Chain Kit for BMW X1/X3/X4/X5 directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-bm032-1.webp",
+  "fitment": [
+    {
+      "make": "Bmw",
+      "model": "118d/120d",
+      "engine": "B47 2.0L",
+      "year": "15-19"
+    },
+    {
+      "make": "Bmw",
+      "model": "218d/220d",
+      "engine": "B47 2.0L",
+      "year": "14-21"
+    },
+    {
+      "make": "Bmw",
+      "model": "320d F30 F35",
+      "engine": "B47 2.0L",
+      "year": "14-18"
+    },
+    {
+      "make": "Bmw",
+      "model": "520d/518d F10",
+      "engine": "B47 2.0L",
+      "year": "13-16"
+    },
+    {
+      "make": "Bmw",
+      "model": "X1 F48",
+      "engine": "B47 2.0L",
+      "year": "15-21"
+    },
+    {
+      "make": "Bmw",
+      "model": "X3 F25 F26",
+      "engine": "B47 2.0L",
+      "year": "14-18"
+    },
+    {
+      "make": "Bmw",
+      "model": "X4 F98 G02",
+      "engine": "B47 2.0L",
+      "year": "18-21"
+    },
+    {
+      "make": "Bmw",
+      "model": "X5 F15 F85",
+      "engine": "B47 2.0L",
+      "year": "15-18"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "INA 559 0031 10",
+    "Febi Bilstein 48775",
+    "BGA TC0900FK",
+    "Quinton Hazell QCK110",
+    "Dayco TCH1050",
+    "Borsehung B18852"
+  ]
+}

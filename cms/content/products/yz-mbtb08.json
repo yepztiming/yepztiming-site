@@ -1,0 +1,26 @@
+{
+  "sku": "YZ-MBTB08",
+  "name": "YZ-MBTB08 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "0005500033"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "Auto Tensioner Pulley Byt-T9075 A0005500333 0005500033 Fit for Mercedes-Benz,",
+  "components": [],
+  "image": "assets/products/sharp-tJhUvzdDZjkc.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "BYT-T9075",
+    "A0005500333"
+  ]
+}

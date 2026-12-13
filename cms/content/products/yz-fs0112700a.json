@@ -1,0 +1,146 @@
+{
+  "sku": "YZ-FS0112700A",
+  "name": "FS01-12-700A Timing Belt Tensioner Pulley for Mazda 626, MX-6, Protege, Protege5",
+  "category": "tensioners",
+  "brand": "Mazda",
+  "oe_numbers": [
+    "FS01-12-700A",
+    "FS01-12-700B"
+  ],
+  "application": "626, MX-6, Protege, Protege5",
+  "description": "Timing belt tensioner pulley for Mazda 626, MX-6, Protege, Premacy and Ford Probe 1.8L/2.0L engines, replacing OE FS01-12-700A and FS01-12-700B. 62 mm outer diameter, 29 mm width; also cross-referenced to FS05-12-700B and Gates T41091. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Mazda",
+      "model": "626",
+      "engine": "2.0L L4",
+      "year": "1993-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-6",
+      "engine": "2.0L L4",
+      "year": "1993-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "Protege",
+      "engine": "2.0L L4",
+      "year": "2001-2003"
+    },
+    {
+      "make": "Mazda",
+      "model": "Protege5",
+      "engine": "2.0L L4",
+      "year": "2002-2003"
+    },
+    {
+      "make": "Ford",
+      "model": "Probe",
+      "engine": "2.0L L4",
+      "year": "1993-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV (GE)",
+      "engine": "2.0 i (GE10S1)",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV Hatchback (GE)",
+      "engine": "2.0 i 4WD (GE10S1)",
+      "year": "1992-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 IV (GE)",
+      "engine": "1.8 i (GE8P)",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V (GF)",
+      "engine": "2.0 (GFEP)",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V Hatchback (GF)",
+      "engine": "2.0 H.P. (GFEP)",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V Station Wagon (GW)",
+      "engine": "2.0 (GWEW)",
+      "year": "1998-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 V Station Wagon (GW)",
+      "engine": "1.8 (GW8W)",
+      "year": "2000-2002"
+    },
+    {
+      "make": "Mazda",
+      "model": "323 F (BJ) / Familia",
+      "engine": "2.0 / 1.8",
+      "year": "1998-2004"
+    },
+    {
+      "make": "Mazda",
+      "model": "Premacy (CP)",
+      "engine": "2.0",
+      "year": "1999-2005"
+    },
+    {
+      "make": "Mazda",
+      "model": "626 III Estate (GV)",
+      "engine": "2.0",
+      "year": "1988-1997"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-6 (GE)",
+      "engine": "2.0 16V",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Ford",
+      "model": "Probe MK2",
+      "engine": "2.0 16V",
+      "year": "1993-1997"
+    }
+  ],
+  "cross_refs": [
+    "FS0112700A",
+    "FS0112700B",
+    "FS05-12-700",
+    "FS05-12-700A",
+    "FS05-12-700B",
+    "FS0512700",
+    "FS0512700A",
+    "FS0512700B",
+    "FSY5-12-SK0",
+    "FSY5-12-SK0A",
+    "F32Z6M205A",
+    "F50112700A",
+    "F72Z6K254BA",
+    "F72Z-6K254-BA",
+    "3661243",
+    "3395996",
+    "4132488",
+    "T41091",
+    "HTG378",
+    "SKTPT-0650104",
+    "9954-10-0906"
+  ],
+  "specs": {
+    "outer_diameter_mm": "62",
+    "width_mm": "29"
+  },
+  "featured": false
+}

@@ -1,0 +1,135 @@
+{
+  "sku": "YZ-1449043",
+  "name": "1449043 Timing Belt Tensioner Pulley for Ford Ranger, BT-50 Pickup",
+  "category": "tensioners",
+  "brand": "Ford",
+  "oe_numbers": [
+    "1449043",
+    "6M34-6K254-AA",
+    "WE01-12-700"
+  ],
+  "application": "Ranger, BT-50 Pickup",
+  "description": "Hydraulic timing belt tensioner pulley for Ford Ranger and Mazda BT-50 2.5L and 3.0L diesel models from 2006. Replaces OE 1449043, 6M34-6K254-AA and WE01-12-700, cross-referencing SKF VKM 74618, Febest 0587-UN and Blue Print ADM57652. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "2.5 TDCi 4x4 (WLAA)",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "2.5 TDdi (WLAA)",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "3.0 TDCi (MD30DITC)",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger (ET)",
+      "engine": "3.0 TDCi 4x4 (MD30DITC, WEC)",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PJ)",
+      "engine": "2.5 TDdi (WLAT)",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PJ)",
+      "engine": "3.0 TD (WEAT)",
+      "year": "2006-2009"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Pickup (PK)",
+      "engine": "3.0 TDdi 4x4 (WEAT)",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Ford Australia",
+      "model": "Ranger Platform/Chassis (PK)",
+      "engine": "3.0 TDdi (WEAT)",
+      "year": "2009-2011"
+    },
+    {
+      "make": "Ford USA",
+      "model": "Ranger",
+      "engine": "2.5 / 3.0 TD",
+      "year": "2006-2012"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Pickup (CD, UN)",
+      "engine": "2.5 MRZ-CD (UNY0W3, WLAA)",
+      "year": "2006-2013"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Pickup (CD, UN)",
+      "engine": "2.5 MRZ-CD 4x4 (UNY0W3, WLAA)",
+      "year": "2006-2015"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Pickup (CD, UN)",
+      "engine": "3.0 CDVi (UNY0E3, WEAT)",
+      "year": "2006-2015"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Pickup (CD, UN)",
+      "engine": "3.0 CDVi 4x4 (UNY0E3, WEAT)",
+      "year": "2006-2015"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Platform/Chassis (CD, UN)",
+      "engine": "2.5 CDVi (WLAT)",
+      "year": "2006-"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Platform/Chassis (CD, UN)",
+      "engine": "3.0 CDVi (WEAT)",
+      "year": "2006-"
+    },
+    {
+      "make": "Mazda",
+      "model": "BT-50 Platform/Chassis (CD, UN)",
+      "engine": "3.0 CDVi 4x4 (WEAT)",
+      "year": "2006-"
+    }
+  ],
+  "cross_refs": [
+    "VKM 74618",
+    "FEBEST 0587-UN",
+    "0588-UN",
+    "ADM57652",
+    "ADM57653",
+    "ADM57327",
+    "530 0664 10",
+    "V30-2850",
+    "130135880",
+    "10 94 4974",
+    "711270",
+    "711271",
+    "T1221",
+    "WE01-12-205",
+    "6M34-6M250-AA"
+  ],
+  "specs": {
+    "outer_diameter_mm": "72",
+    "width_mm": "30"
+  },
+  "featured": false
+}

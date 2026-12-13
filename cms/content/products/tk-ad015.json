@@ -1,0 +1,169 @@
+{
+  "sku": "TK-AD015",
+  "name": "TK-AD015 Timing Chain Kit for Audi",
+  "category": "timing-chain-kits",
+  "brand": "Audi",
+  "oe_numbers": [
+    "059109229AA",
+    "059109229S",
+    "059109229SS1"
+  ],
+  "application": "Audi",
+  "description": "TK-AD015 Timing Chain Kit for AUDI A4/A5/A6/A7 etc offered by China manufacturer YepzTiming. Buy TK-AD015 Timing Chain Kit for AUDI A4/A5/A6/A7 etc directly with low price and high quality.",
+  "components": [
+    "TIMING CHAIN",
+    "CRANK SPROCKET",
+    "SPROCKET",
+    "TENSIONER",
+    "GUIDE"
+  ],
+  "image": "assets/products/tk-ad015.webp",
+  "fitment": [
+    {
+      "make": "Audi",
+      "model": "",
+      "engine": "CRCA/CJMA/CKVB/CDUC/CKVC DIESEL",
+      "year": ""
+    },
+    {
+      "make": "Volkswagen",
+      "model": "TOUAREG(7P5)",
+      "engine": "3.0V6TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "Q5(8R)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "Q7 (4L) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A4 (8K2 B8) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A4 (8K2 B8)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A4 Allroad(8KHB8) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A4 Avant(8K5 B8) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A4 Avant(8K5 B8)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A5(8T3)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A5(8T3) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A5 Convertible(8F7)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A5 Convertible(8F7) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A5 Sportback(8TA) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A5 Sportback(8TA) T",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A6(4G2 C7 4GC) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A6(4G2 C7 4GC)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A6 Allroad(4GH 4GJ) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A6 Avant(4G5 C7 4GD)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A6 Avant(4G5 C7 4GD) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A7 Sportback(4GA 4GF) quattro",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A7Sportback(4GA 4GF)",
+      "engine": "3.0TDI",
+      "year": ""
+    },
+    {
+      "make": "Audi",
+      "model": "A8(4H_)",
+      "engine": "3.0TDI",
+      "year": ""
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Febi Bilstein 45008",
+    "Gates TCK218NG",
+    "INA 559 171 020",
+    "SWAG 30 93 9965",
+    "VAICO 10-3400"
+  ]
+}

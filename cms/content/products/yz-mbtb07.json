@@ -1,0 +1,53 @@
+{
+  "sku": "YZ-MBTB07",
+  "name": "YZ-MBTB07 Belt Tensioner for Mercedes-Benz",
+  "category": "tensioners",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "4602000970"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "For Mercedes-Benz 4602000970 Tensioner Lever, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-ongYeCPOlZck.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Axor 1835/1840/1843 LS",
+      "engine": "OM457.937/948 (354-428 hp)",
+      "year": "2002-2004"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Axor 2 2535/2540/2543",
+      "engine": "OM457.937/948/980",
+      "year": "2004-"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Actros / Antos / Arocs",
+      "engine": "OM 457 LA",
+      "year": "2002-"
+    },
+    {
+      "make": "Setra",
+      "model": "S 400 / S 500-Series",
+      "engine": "OM 457 LA",
+      "year": "2002-"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "Gates T38542",
+    "INA 534 0054 10",
+    "DAYCO APV1096",
+    "SKF VKMCV 51017",
+    "FEBI BILSTEIN 23265",
+    "DT Spare Parts 4.63769",
+    "RUVILLE 58864",
+    "MEYLE 034 000 0023",
+    "TRUCKTEC AUTOMOTIVE 01.19.170",
+    "HUTCHINSON TK015",
+    "AUGER 74948"
+  ]
+}

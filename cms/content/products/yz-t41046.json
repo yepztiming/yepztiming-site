@@ -1,0 +1,105 @@
+{
+  "sku": "YZ-T41046",
+  "name": "T41046 Timing Belt Idler Pulley for Mitsubishi - Eclipse, Galant, Mirage",
+  "category": "pulleys",
+  "brand": "Mitsubishi",
+  "oe_numbers": [
+    "Hyundai 2441032553",
+    "Hyundai 2445033010",
+    "Hyundai 2445033020"
+  ],
+  "cross_refs": [
+    "Carquest T41046",
+    "SKF VKM75144",
+    "GMB 448-1060",
+    "Flennor FS64033",
+    "NAPA Belts/Hose T41046",
+    "024-1243",
+    "222-327BT"
+  ],
+  "application": "Eclipse, Galant, Mirage",
+  "description": "Gates PowerGrip premium timing belt cam tensioner pulley for 1989-1994 Eagle Talon, Mitsubishi Eclipse and DSM 2.0L applications. Flanged steel, smooth/backside 60 mm pulley engineered to OE quality for interference engines. Factory-direct from YepzTiming; OE-number sourcing and vehicle fitment data available.",
+  "components": [],
+  "image": "assets/products/yz-oe-timing-pulley.webp",
+  "specs": {
+    "outer_diameter_mm": "60",
+    "inner_diameter_mm": "10",
+    "width_mm": "33.5",
+    "material": "Steel"
+  },
+  "fitment": [
+    {
+      "make": "Mitsubishi",
+      "model": "Eclipse",
+      "engine": "2.0L L4",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Galant",
+      "engine": "2.0L L4",
+      "year": "1989-1992"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Mirage",
+      "engine": "1.6L L4",
+      "year": "1989-1992"
+    },
+    {
+      "make": "Eagle",
+      "model": "Talon",
+      "engine": "2.0L L4",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Eagle",
+      "model": "Summit",
+      "engine": "1.6L L4",
+      "year": "1989-1990"
+    },
+    {
+      "make": "Eagle",
+      "model": "2000 GTX",
+      "engine": "2.0L L4",
+      "year": "1991-1992"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata",
+      "engine": "2.0L L4",
+      "year": "1992-1998"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "engine": "1.6L/1.8L L4",
+      "year": "1992-1995"
+    },
+    {
+      "make": "Dodge",
+      "model": "2000 GTX",
+      "engine": "2.0L L4",
+      "year": "1989"
+    },
+    {
+      "make": "Dodge",
+      "model": "Colt",
+      "engine": "1.6L L4",
+      "year": "1989-1990"
+    },
+    {
+      "make": "Plymouth",
+      "model": "Laser",
+      "engine": "2.0L L4",
+      "year": "1990-1994"
+    },
+    {
+      "make": "Plymouth",
+      "model": "Colt",
+      "engine": "1.6L L4",
+      "year": "1989-1990"
+    }
+  ],
+  "featured": false
+}

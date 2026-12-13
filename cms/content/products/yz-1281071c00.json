@@ -1,0 +1,183 @@
+{
+  "sku": "YZ-1281071C00",
+  "name": "12810-71C00 Timing Belt Tensioner Pulley for Suzuki Alto IV, Baleno, Swift II Hatchback, Vitara",
+  "category": "tensioners",
+  "brand": "Suzuki",
+  "oe_numbers": [
+    "12810-71C00"
+  ],
+  "application": "Alto IV, Baleno, Swift II Hatchback, Vitara",
+  "description": "Timing belt tensioner pulley for Suzuki Swift, Baleno, Vitara, Jimny, Alto and Carry models. Replaces OE 12810-71C00 and cross-references SKF VKM76001, SNR GT377.02, GMB GT80640 and Gates T41065. Factory-direct supply from YepzTiming; sourced by OE number.",
+  "components": [],
+  "image": "assets/products/yz-oe-pulley.webp",
+  "fitment": [
+    {
+      "make": "Suzuki",
+      "model": "Alto IV (EF)",
+      "engine": "1.0 (SH410)",
+      "year": "1994-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Alto V (HA12/HA23)",
+      "engine": "1.0",
+      "year": "2000-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Alto (HA11)",
+      "engine": "1.0",
+      "year": "1994-1998"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Baleno (EG)",
+      "engine": "1.3 (SY413)",
+      "year": "1996-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Baleno (EG)",
+      "engine": "1.3 i 16V (SY413)",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Baleno (EG)",
+      "engine": "1.6 i 16V (SY416)",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Baleno Hatchback (EG)",
+      "engine": "1.3",
+      "year": "1995-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Baleno Estate (EG)",
+      "engine": "1.6 i 16V",
+      "year": "1996-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Swift II Hatchback (EA, MA)",
+      "engine": "1.3 (SF413)",
+      "year": "1989-2003"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Swift II Saloon (AH, AJ)",
+      "engine": "1.3",
+      "year": "1989-2001"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Swift III (MZ, EZ)",
+      "engine": "1.3",
+      "year": "2005-"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Vitara (ET, TA)",
+      "engine": "1.6 i 16V",
+      "year": "1990-1998"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Vitara (ET, TA)",
+      "engine": "1.6",
+      "year": "1988-1998"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Vitara Cabrio (ET, TA)",
+      "engine": "1.6",
+      "year": "1988-2002"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Grand Vitara I (FT, HT)",
+      "engine": "1.6 4x4 (SQ416)",
+      "year": "1998-2003"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Grand Vitara I (FT)",
+      "engine": "1.6",
+      "year": "1998-2005"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Jimny (SN413)",
+      "engine": "1.3 16V",
+      "year": "1998-"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Jimny (FJ)",
+      "engine": "1.3",
+      "year": "1998-"
+    },
+    {
+      "make": "Suzuki",
+      "model": "X-90 (EL)",
+      "engine": "1.6",
+      "year": "1995-1997"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Carry (DA32T)",
+      "engine": "1.3",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Wagon R+ (RB413)",
+      "engine": "1.3",
+      "year": "2000-2004"
+    },
+    {
+      "make": "Subaru",
+      "model": "Justy",
+      "engine": "1.3",
+      "year": "1987-1995"
+    },
+    {
+      "make": "Geo",
+      "model": "Tracker",
+      "engine": "1.6",
+      "year": "1989-1997"
+    },
+    {
+      "make": "Santana",
+      "model": "Samurai",
+      "engine": "1.3",
+      "year": "1988-2004"
+    }
+  ],
+  "cross_refs": [
+    "VKM76001",
+    "GT377.02",
+    "GT80640",
+    "QTT446",
+    "V57704",
+    "ATB2101",
+    "T41065",
+    "HTG240",
+    "R0552",
+    "ADK87603",
+    "F-124055",
+    "531 0169 20",
+    "T9444",
+    "NEP51-002B-6",
+    "Y008-050",
+    "S233",
+    "DTE-8502"
+  ],
+  "specs": {
+    "outer_diameter_mm": "51",
+    "width_mm": "28"
+  },
+  "featured": false
+}

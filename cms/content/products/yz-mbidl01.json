@@ -1,0 +1,25 @@
+{
+  "sku": "YZ-MBIDL01",
+  "name": "YZ-MBIDL01 Belt Tensioner for Mercedes-Benz",
+  "category": "idlers",
+  "brand": "Mercedes-Benz",
+  "oe_numbers": [
+    "0005500033"
+  ],
+  "application": "Mercedes-Benz",
+  "description": "For Mercedes-Benz 0005500033 Apv2410 Tensioner Bearing Pulley, V-Ribbed Belt,",
+  "components": [],
+  "image": "assets/products/sharp-WQPpbJzjbFkc.webp",
+  "fitment": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz",
+      "engine": "",
+      "year": "See OE reference"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "APV2410"
+  ]
+}

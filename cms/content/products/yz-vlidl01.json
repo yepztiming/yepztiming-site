@@ -1,0 +1,88 @@
+{
+  "sku": "YZ-VLIDL01",
+  "name": "YZ-VLIDL01 Belt Tensioner for Volvo",
+  "category": "idlers",
+  "brand": "Volvo",
+  "oe_numbers": [
+    "6842593",
+    "68425932"
+  ],
+  "application": "Volvo Belt Pulley Tensioner",
+  "description": "for Volvo Belt Pulley Tensioner 6842593 68425932,",
+  "components": [],
+  "image": "assets/products/sharp-kJiYuQRWvwVr.webp",
+  "fitment": [
+    {
+      "make": "Volvo",
+      "model": "850 (854/855) 2.0",
+      "engine": "B5202S / B5204F, 126-143 hp",
+      "year": "1991-1996"
+    },
+    {
+      "make": "Volvo",
+      "model": "850 (854/855) 2.0 Turbo",
+      "engine": "B5204FT / B5204T, 210 hp",
+      "year": "1993-1996"
+    },
+    {
+      "make": "Volvo",
+      "model": "850 (854/855) T5 2.3",
+      "engine": "B5234FT, 226 hp",
+      "year": "1991-1996"
+    },
+    {
+      "make": "Volvo",
+      "model": "850 (854/855) T5-R 2.3",
+      "engine": "B5234T4, 250 hp",
+      "year": "1995-1996"
+    },
+    {
+      "make": "Volvo",
+      "model": "850 (854/855) 2.3 Turbo R",
+      "engine": "B5234T5, 241 hp",
+      "year": "1994-1997"
+    },
+    {
+      "make": "Volvo",
+      "model": "850 (854/855) 2.4 / 2.5",
+      "engine": "B5254S / B5252 / B5254T, 140-193 hp",
+      "year": "1991-1997"
+    },
+    {
+      "make": "Volvo",
+      "model": "850 Estate (855) 2.4 AWD",
+      "engine": "B5254T, 193 hp",
+      "year": "1996-1997"
+    },
+    {
+      "make": "Volvo",
+      "model": "960 (964/965) 2.9",
+      "engine": "B6304F / B6304FS / B6304G, 204 hp",
+      "year": "1990-1996"
+    },
+    {
+      "make": "Volvo",
+      "model": "960 II (964/965) 2.9",
+      "engine": "B6304F, 204 hp",
+      "year": "1994-1996"
+    }
+  ],
+  "featured": false,
+  "cross_refs": [
+    "DAYCO ATB2062",
+    "GATES T41262",
+    "RUVILLE 56516",
+    "SKF VKM 16600",
+    "SKF VKMC 06601",
+    "Schaeffler INA 531 0087 20",
+    "CONTINENTAL CTAM V56516",
+    "QUINTON HAZELL QTT684",
+    "SNR GT365.07",
+    "SPIDAN 67516",
+    "HEPU 14-0614",
+    "FLENNOR FS05599",
+    "IPD 14-0614",
+    "AUTEX 641619",
+    "AUTOKIT 03.206"
+  ]
+}
