@@ -2,7 +2,7 @@
 # 后台保存内容 → 触发 Git 提交 → Netlify 自动运行下面的命令 → 网站更新
 [build]
   base = ""
-  command = "python cms/build.py && python unify_nav.py"
+  command = "pip install Pillow --quiet && python cms/build.py && python unify_nav.py"
   publish = "yepzparts-site"
 
 [build.environment]
