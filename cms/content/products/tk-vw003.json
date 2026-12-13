@@ -1,6 +1,6 @@
 {
-  "sku": "TK-VW003",
-  "name": "TK-VW003 Timing Chain Kit for Volkswagen",
+  "sku": "YZ-TK-VW003",
+  "name": "YZ-TK-VW003 Timing Chain Kit for Volkswagen",
   "category": "timing-chain-kits",
   "brand": "Volkswagen",
   "oe_numbers": [
@@ -17,13 +17,13 @@
     "03C109469K"
   ],
   "application": "Touran",
-  "description": "TK-VW003 Timing Chain Kit for VOLKSWAGEN & SKODA Touran/Polo Dune offered by China manufacturer YepzTiming. Buy TK-VW003 Timing Chain Kit for VOLKSWAGEN & SKODA Touran/Polo Dune directly with low price and high quality.",
+  "description": "YZ-TK-VW003 Timing Chain Kit for VOLKSWAGEN & SKODA Touran/Polo Dune offered by China manufacturer YepzTiming. Buy YZ-TK-VW003 Timing Chain Kit for VOLKSWAGEN & SKODA Touran/Polo Dune directly with low price and high quality.",
   "components": [
     "CRANK SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-vw003.webp",
+  "image": "/assets/uploads/03c109158.jpg",
   "fitment": [
     {
       "make": "Volkswagen&Skoda",
