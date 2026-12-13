@@ -1,6 +1,6 @@
 {
-  "sku": "TK-BM004",
-  "name": "TK-BM004 Timing Chain Kit for BMW",
+  "sku": "YZ-TK-BM004",
+  "name": "YZ-TK-BM004 Timing Chain Kit for BMW",
   "category": "timing-chain-kits",
   "brand": "BMW",
   "oe_numbers": [
@@ -14,7 +14,7 @@
     "11318648732"
   ],
   "application": "1(E81E87) 116d 118d 120d 123d",
-  "description": "TK-BM004 Timing Chain Kit for BMW MINI(R56/X1/X3) offered by China manufacturer YepzTiming. Buy TK-BM004 Timing Chain Kit for BMW MINI(R56/X1/X3) directly with low price and high quality.",
+  "description": "YZ-TK-BM004 Timing Chain Kit for BMW MINI(R56/X1/X3) offered by China manufacturer YepzTiming. Buy YZ-TK-BM004 Timing Chain Kit for BMW MINI(R56/X1/X3) directly with low price and high quality.",
   "components": [
     "TIMINGCHAIN",
     "SPROCKET",
@@ -22,7 +22,7 @@
     "GUIDE",
     "OILSPRYPIPE"
   ],
-  "image": "assets/products/tk-bm004.webp",
+  "image": "/assets/uploads/11317797897.png",
   "fitment": [
     {
       "make": "Bmw",
