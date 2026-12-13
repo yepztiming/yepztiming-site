@@ -1,6 +1,6 @@
 {
-  "sku": "TK-HY019",
-  "name": "TK-HY019 Timing Chain Kit for Hyundai",
+  "sku": "YZ-TK-HY019",
+  "name": "YZ-TK-HY019 Timing Chain Kit for Hyundai",
   "category": "timing-chain-kits",
   "brand": "Hyundai",
   "oe_numbers": [
@@ -18,14 +18,14 @@
     "24321-03100"
   ],
   "application": "G4LA",
-  "description": "TK-HY019 Timing Chain Kit for HYUNDAI G4LA offered by China manufacturer YepzTiming. Buy TK-HY019 Timing Chain Kit for HYUNDAI G4LA directly with low price and high quality.",
+  "description": "YZ-TK-HY019 Timing Chain Kit for HYUNDAI G4LA offered by China manufacturer YepzTiming. Buy YZ-TK-HY019 Timing Chain Kit for HYUNDAI G4LA directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CRANK SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-hy019.webp",
+  "image": "/assets/uploads/24410-03000.jpg",
   "fitment": [
     {
       "make": "Hyundai",
