@@ -56,10 +56,10 @@ collections:
           name: "fitment"
           widget: "object"
           fields:
-            - { label: "Make", name: "make", widget: "string" }
-            - { label: "Model", name: "model", widget: "string" }
-            - { label: "Engine", name: "engine", widget: "string" }
-            - { label: "Year", name: "year", widget: "string" }
+            - { label: "Make", name: "make", widget: "string", required: false }
+            - { label: "Model", name: "model", widget: "string", required: false }
+            - { label: "Engine", name: "engine", widget: "string", required: false }
+            - { label: "Year", name: "year", widget: "string", required: false }
       - { label: "Feature on homepage", name: "featured", widget: "boolean", default: false }
 
   - name: "settings"
