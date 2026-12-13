@@ -1,6 +1,6 @@
 {
-  "sku": "TK-FD052-V",
-  "name": "TK-FD052-V Timing Chain Kit for Ford",
+  "sku": "YZ-TK-FD052-V",
+  "name": "YZ-TK-FD052-V Timing Chain Kit for Ford",
   "category": "timing-chain-kits",
   "brand": "Ford",
   "oe_numbers": [
@@ -18,7 +18,7 @@
     "3L3Z-6020-DA"
   ],
   "application": "Ford",
-  "description": "TK-FD052-V Timing Chain Kit for FORD F-350 offered by China manufacturer YepzTiming. Buy TK-FD052-V Timing Chain Kit for FORD F-350 directly with low price and high quality.",
+  "description": "YZ-TK-FD052-V Timing Chain Kit for FORD F-350 offered by China manufacturer YepzTiming. \nBuy YZTK-FD052-V Timing Chain Kit for FORD F-350 directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CAM PHASER(VVT)",
@@ -26,7 +26,7 @@
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-fd052-v.webp",
+  "image": "/assets/uploads/3r2z-6a257-da.jpg",
   "fitment": [
     {
       "make": "Ford",
