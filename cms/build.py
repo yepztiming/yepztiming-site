@@ -262,13 +262,28 @@ if legacy:
     print(f"Removed {len(legacy)} legacy part-*.html pages")
 
 # ---------- copy uploaded media from CMS into live site ----------
+# 后台上传/管理的产品图在发布到站点时自动加居中水印（源文件保持无水印，
+# 保证重复构建不会叠加水印）。需要 Pillow：pip install Pillow。
+try:
+    from add_watermark import process_dir as _wm_process
+    _HAS_WM = True
+except Exception as _wm_err:
+    _HAS_WM = False
+    print("watermark disabled (Pillow unavailable):", _wm_err)
+
 for sub in ("products", "uploads"):
     cms_media = ROOT / "assets" / sub
     if cms_media.exists():
         dst = SITE / "assets" / sub
         dst.mkdir(parents=True, exist_ok=True)
         for f in cms_media.iterdir():
-            if f.is_file():
+            if not f.is_file():
+                continue
+            if _HAS_WM and f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".bmp"):
+                # 只处理图片：加居中水印写到发布目录
+                from add_watermark import add_watermark as _add_wm
+                _add_wm(f, dst / f.name)
+            else:
                 shutil.copy2(f, dst / f.name)
 
 # ---------- publish the admin UI into the site so /admin/ works ----------
