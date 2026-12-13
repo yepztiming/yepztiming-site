@@ -1,6 +1,6 @@
 {
-  "sku": "TK-LR013",
-  "name": "TK-LR013 Timing Chain Kit for Land Rover",
+  "sku": "YZ-TK-LR013",
+  "name": "YZ-TK-LR013 Timing Chain Kit for Land Rover",
   "category": "timing-chain-kits",
   "brand": "Land Rover",
   "oe_numbers": [
@@ -21,14 +21,14 @@
     "LR010696"
   ],
   "application": "LR4 HSE/HSE Lux/Base Sport",
-  "description": "TK-LR013 Timing Chain Kit for LAND ROVER Range Rover Sport offered by China manufacturer YepzTiming. Buy TK-LR013 Timing Chain Kit for LAND ROVER Range Rover Sport directly with low price and high quality.",
+  "description": "YZ-TK-LR013 Timing Chain Kit for LAND ROVER Range Rover Sport offered by China manufacturer YepzTiming. Buy YZ-TK-LR013 Timing Chain Kit for LAND ROVER Range Rover Sport directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "SPROCKETS",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-lr013.webp",
+  "image": "/assets/uploads/lr032048.png",
   "fitment": [
     {
       "make": "Land Rover",
