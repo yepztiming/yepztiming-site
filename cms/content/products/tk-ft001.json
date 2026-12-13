@@ -1,6 +1,6 @@
 {
-  "sku": "TK-FT001",
-  "name": "TK-FT001 Timing Chain Kit for Fiat",
+  "sku": "YZ-TK-FT001",
+  "name": "YZ-TK-FT001 Timing Chain Kit for Fiat",
   "category": "timing-chain-kits",
   "brand": "Fiat",
   "oe_numbers": [
@@ -10,7 +10,7 @@
     "55221385"
   ],
   "application": "IDEA",
-  "description": "TK-FT001 Timing Chain Kit for FIAT IDEA offered by China manufacturer YepzTiming. Buy TK-FT001 Timing Chain Kit for FIAT IDEA directly with low price and high quality.",
+  "description": "YZ-TK-FT001 Timing Chain Kit for FIAT IDEA offered by China manufacturer YepzTiming. Buy YZ-TK-FT001 Timing Chain Kit for FIAT IDEA directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CAM SPROCKET",
@@ -18,7 +18,7 @@
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-ft001.webp",
+  "image": "/assets/uploads/71776647.png",
   "fitment": [
     {
       "make": "Fiat",
