@@ -1,6 +1,6 @@
 {
-  "sku": "TK-AD015",
-  "name": "TK-AD015 Timing Chain Kit for Audi",
+  "sku": "YZ-TK-AD015",
+  "name": "YZ-TK-AD015 Timing Chain Kit for Audi",
   "category": "timing-chain-kits",
   "brand": "Audi",
   "oe_numbers": [
@@ -9,7 +9,7 @@
     "059109229SS1"
   ],
   "application": "Audi",
-  "description": "TK-AD015 Timing Chain Kit for AUDI A4/A5/A6/A7 etc offered by China manufacturer YepzTiming. Buy TK-AD015 Timing Chain Kit for AUDI A4/A5/A6/A7 etc directly with low price and high quality.",
+  "description": "YZ-TK-AD015 Timing Chain Kit for AUDI A4/A5/A6/A7 etc offered by China manufacturer YepzTiming. Buy YZ-TK-AD015 Timing Chain Kit for AUDI A4/A5/A6/A7 etc directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CRANK SPROCKET",
@@ -17,7 +17,7 @@
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-ad015.webp",
+  "image": "/assets/uploads/059109229aa.png",
   "fitment": [
     {
       "make": "Audi",
