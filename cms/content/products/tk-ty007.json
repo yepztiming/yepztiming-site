@@ -1,6 +1,6 @@
 {
-  "sku": "TK-TY007",
-  "name": "TK-TY007 Timing Chain Kit for Toyota",
+  "sku": "YZ-TK-TY007",
+  "name": "YZ-TK-TY007 Timing Chain Kit for Toyota",
   "category": "timing-chain-kits",
   "brand": "Toyota",
   "oe_numbers": [
@@ -16,7 +16,7 @@
     "13050-22011"
   ],
   "application": "Toyota",
-  "description": "TK-TY007 Timing Chain Kit for TOYOTA AVENSIS offered by China manufacturer YepzTiming. Buy TK-TY007 Timing Chain Kit for TOYOTA AVENSIS directly with low price and high quality.",
+  "description": "YZ-TK-TY007 Timing Chain Kit for TOYOTA AVENSIS offered by China manufacturer YepzTiming. Buy YZ-TK-TY007 Timing Chain Kit for TOYOTA AVENSIS directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CAM SPROCKET",
@@ -24,7 +24,7 @@
     "TENSIONER(28MM)",
     "GUIDE"
   ],
-  "image": "assets/products/tk-ty007.webp",
+  "image": "/assets/uploads/13506-22030.jpg",
   "fitment": [
     {
       "make": "Toyota",
