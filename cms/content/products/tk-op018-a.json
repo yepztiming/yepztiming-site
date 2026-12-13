@@ -1,6 +1,6 @@
 {
-  "sku": "TK-OP018-A",
-  "name": "TK-OP018-A Timing Chain Kit for Opel",
+  "sku": "YZ-TK-OP018-A",
+  "name": "YZ-TK-OP018-A Timing Chain Kit for Opel",
   "category": "timing-chain-kits",
   "brand": "Opel",
   "oe_numbers": [
@@ -19,7 +19,7 @@
     "11588728"
   ],
   "application": "Opel",
-  "description": "TK-OP018-A Timing Chain Kit for OPEL ZAFIRA TOURER offered by China manufacturer YepzTiming. Buy TK-OP018-A Timing Chain Kit for OPEL ZAFIRA TOURER directly with low price and high quality.",
+  "description": "YZ-TK-OP018-A Timing Chain Kit for OPEL ZAFIRA TOURER offered by China manufacturer YepzTiming. Buy YZ-TK-OP018-A Timing Chain Kit for OPEL ZAFIRA TOURER directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "SPROCKET",
@@ -27,7 +27,7 @@
     "GUIDE",
     "BOLTS"
   ],
-  "image": "assets/products/tk-op018-a.webp",
+  "image": "/assets/uploads/55505562.png",
   "fitment": [
     {
       "make": "Opel",
