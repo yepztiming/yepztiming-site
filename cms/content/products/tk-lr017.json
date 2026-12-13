@@ -1,6 +1,6 @@
 {
-  "sku": "TK-LR017",
-  "name": "TK-LR017 Timing Chain Kit for Land Rover",
+  "sku": "YZ-TK-LR017",
+  "name": "YZ-TK-LR017 Timing Chain Kit for Land Rover",
   "category": "timing-chain-kits",
   "brand": "Land Rover",
   "oe_numbers": [
@@ -18,14 +18,14 @@
     "LR132676"
   ],
   "application": "Discovery Sport(L550) Diesel",
-  "description": "TK-LR017 Timing Chain Kit for LAND ROVER Discovery Sport offered by China manufacturer YepzTiming. Buy TK-LR017 Timing Chain Kit for LAND ROVER Discovery Sport directly with low price and high quality.",
+  "description": "YZ-TK-LR017 Timing Chain Kit for LAND ROVER Discovery Sport offered by China manufacturer YepzTiming. Buy YZ-TK-LR017 Timing Chain Kit for LAND ROVER Discovery Sport directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-lr017.webp",
+  "image": "/assets/uploads/lr073745.png",
   "fitment": [
     {
       "make": "Land Rover",
