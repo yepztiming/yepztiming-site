@@ -2,9 +2,9 @@ backend:
   name: git-gateway
   branch: main
 
-site_url: https://YOUR-SITE.pages.dev/
-display_url: https://YOUR-SITE.pages.dev/
-logo_url: https://YOUR-SITE.pages.dev/assets/yepztiming-logo.png
+site_url: https://yepztiming-site.netlify.app/
+display_url: https://yepztiming-site.netlify.app/
+logo_url: https://yepztiming-site.netlify.app/assets/yepztiming-logo.png
 site_name: YepzTiming CMS
 
 # 界面语言：英文后台（产品字段面向海外客户）
