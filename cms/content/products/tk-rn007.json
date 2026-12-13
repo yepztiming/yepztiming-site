@@ -1,6 +1,6 @@
 {
-  "sku": "TK-RN007",
-  "name": "TK-RN007 Timing Chain Kit for Renault",
+  "sku": "YZ-TK-RN007",
+  "name": "YZ-TK-RN007 Timing Chain Kit for Renault",
   "category": "timing-chain-kits",
   "brand": "Renault",
   "oe_numbers": [
@@ -13,7 +13,7 @@
     "13021ED000"
   ],
   "application": "Grand Scenic",
-  "description": "TK-RN007 Timing Chain Kit for RENAULT Grand Scenic offered by China manufacturer YepzTiming. Buy TK-RN007 Timing Chain Kit for RENAULT Grand Scenic directly with low price and high quality.",
+  "description": "YZ-TK-RN007 Timing Chain Kit for RENAULT Grand Scenic offered by China manufacturer YepzTiming. Buy YZ-TK-RN007 Timing Chain Kit for RENAULT Grand Scenic directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CAM SPROCKET",
@@ -22,7 +22,7 @@
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-rn007.webp",
+  "image": "/assets/uploads/130c12345r.jpg",
   "fitment": [
     {
       "make": "Renault",
