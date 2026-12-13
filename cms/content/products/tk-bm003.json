@@ -1,6 +1,6 @@
 {
-  "sku": "TK-BM003",
-  "name": "TK-BM003 Timing Chain Kit for BMW",
+  "sku": "YZ-TK-BM003",
+  "name": "YZ-TK-BM003 Timing Chain Kit for BMW",
   "category": "timing-chain-kits",
   "brand": "BMW",
   "oe_numbers": [
@@ -12,7 +12,7 @@
     "11317534784"
   ],
   "application": "MINI (R56) Cooper",
-  "description": "TK-BM003 Timing Chain Kit for BMW MINI(R55/R56/R57) offered by China manufacturer YepzTiming. Buy TK-BM003 Timing Chain Kit for BMW MINI(R55/R56/R57) directly with low price and high quality.",
+  "description": "YZ-TK-BM003 Timing Chain Kit for BMW MINI(R55/R56/R57) offered by China manufacturer YepzTiming. Buy YZ-TK-BM003 Timing Chain Kit for BMW MINI(R55/R56/R57) directly with low price and high quality.",
   "components": [
     "TIMINGCHAIN",
     "CRANKSPROCKET",
@@ -21,7 +21,7 @@
     "TENSIONER",
     "SEAL"
   ],
-  "image": "assets/products/tk-bm003.webp",
+  "image": "/assets/uploads/11310150552.png",
   "fitment": [
     {
       "make": "Bmw",
