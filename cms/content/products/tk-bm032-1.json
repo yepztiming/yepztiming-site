@@ -1,6 +1,6 @@
 {
-  "sku": "TK-BM032-1",
-  "name": "TK-BM032-1 Timing Chain Kit for BMW",
+  "sku": "YZ-TK-BM032-1",
+  "name": "YZ-TK-BM032-1 Timing Chain Kit for BMW",
   "category": "timing-chain-kits",
   "brand": "BMW",
   "oe_numbers": [
@@ -14,14 +14,14 @@
     "13528490224"
   ],
   "application": "118d/120d",
-  "description": "TK-BM032-1 Timing Chain Kit for BMW X1/X3/X4/X5 offered by China manufacturer YepzTiming. Buy TK-BM032-1 Timing Chain Kit for BMW X1/X3/X4/X5 directly with low price and high quality.",
+  "description": "YZ-TK-BM032-1 Timing Chain Kit for BMW X1/X3/X4/X5 offered by China manufacturer YepzTiming. Buy YZ-TK-BM032-1 Timing Chain Kit for BMW X1/X3/X4/X5 directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-bm032-1.webp",
+  "image": "/assets/uploads/11318572504.jpg",
   "fitment": [
     {
       "make": "Bmw",
