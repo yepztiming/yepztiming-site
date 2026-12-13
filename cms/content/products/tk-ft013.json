@@ -1,6 +1,6 @@
 {
-  "sku": "TK-FT013",
-  "name": "TK-FT013 Timing Chain Kit for Fiat",
+  "sku": "YZ-TK-FT013",
+  "name": "YZ-TK-FT013 Timing Chain Kit for Fiat",
   "category": "timing-chain-kits",
   "brand": "Fiat",
   "oe_numbers": [
@@ -15,7 +15,7 @@
     "55283616"
   ],
   "application": "ARGO",
-  "description": "TK-FT013 Timing Chain Kit for FIAT ARGO/MOB offered by China manufacturer YepzTiming. Buy TK-FT013 Timing Chain Kit for FIAT ARGO/MOB directly with low price and high quality.",
+  "description": "YZ-TK-FT013 Timing Chain Kit for FIAT ARGO/MOB offered by China manufacturer YepzTiming. Buy YZ-TK-FT013 Timing Chain Kit for FIAT ARGO/MOB directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "SPROCKET",
@@ -23,7 +23,7 @@
     "GUIDE",
     "BOLTS"
   ],
-  "image": "assets/products/tk-ft013.webp",
+  "image": "/assets/uploads/55267972.png",
   "fitment": [
     {
       "make": "Fiat",
