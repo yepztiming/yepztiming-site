@@ -1,6 +1,6 @@
 {
-  "sku": "TK-FD059",
-  "name": "TK-FD059 Timing Chain Kit for Ford",
+  "sku": "YZ-TK-FD059",
+  "name": "YZ-TK-FD059 Timing Chain Kit for Ford",
   "category": "timing-chain-kits",
   "brand": "Ford",
   "oe_numbers": [
@@ -16,14 +16,14 @@
     "BR3Z-6256-G"
   ],
   "application": "MUSTANG F-150",
-  "description": "TK-FD059 Timing Chain Kit for FORD 5.0L offered by China manufacturer YepzTiming. Buy TK-FD059 Timing Chain Kit for FORD 5.0L directly with low price and high quality.",
+  "description": "YZ-TK-FD059 Timing Chain Kit for FORD 5.0L offered by China manufacturer YepzTiming. \nBuy YZ-TK-FD059 Timing Chain Kit for FORD 5.0L directly with low price and high quality.",
   "components": [
     "TIMING CHAIN",
     "CRANK SPROCKET",
     "TENSIONER",
     "GUIDE"
   ],
-  "image": "assets/products/tk-fd059.webp",
+  "image": "/assets/uploads/br3z-6268-a.jpg",
   "fitment": [
     {
       "make": "Ford",
